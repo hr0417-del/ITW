@@ -43,7 +43,33 @@ export const propertiesDb = {
         inclusions: "Organic Breakfast, Chef-led Fruit Baking Session, Orchard Walk",
         img: "./properties/luxury-farm-stay/teak-bedroom-suite.webp"
       }
-    ]
+    ],
+    pillars: {
+      stay: {
+        title: "Foothills Villa & Orchard Suites",
+        description: "Private luxury villa and teak suites nestled in fruit orchards, featuring an outdoor pool, lawn lounge, and cozy Bukhari fireplaces.",
+        image: "./properties/luxury-farm-stay/estate-twilight-villa.webp",
+        verified: true
+      },
+      explore: {
+        title: "Foothills Cycling & Orchard Trails",
+        description: "Foothills cycling routes along seasonal harvest fields, private farm estate walks, and excursions to Robber's Cave.",
+        image: "./properties/luxury-farm-stay/stone-cottage-porch.webp",
+        verified: true
+      },
+      learn: {
+        title: "Chef-Led Baking & Farmstead Culinary Arts",
+        description: "Hands-on traditional cooking classes, chef-led fruit baking sessions using estate harvest, and organic farming walks.",
+        image: "./properties/luxury-farm-stay/veranda-coffee-terrace.webp",
+        verified: true
+      },
+      celebrate: {
+        title: "Farm-to-Table Banquets & Sommelier Evenings",
+        description: "Candlelit farm-to-table dinners under orchard canopies, evening barbecues by the bonfire, and private sommelier curation.",
+        image: "./properties/luxury-farm-stay/evening-bbq-bonfire.webp",
+        verified: true
+      }
+    }
   },
   "camp-cottages": {
     name: "ITW Camp & Cottages",
@@ -88,7 +114,33 @@ export const propertiesDb = {
         inclusions: "Gourmet Dinner & Breakfast, High-Altitude Stargazing Experience",
         img: "./properties/camp-cottages/deluxe-timber-suite.webp"
       }
-    ]
+    ],
+    pillars: {
+      stay: {
+        title: "Riverside Chalets & Heated Glamping Domes",
+        description: "Handcrafted stone cottages and heated geodesic domes resting directly on the banks of the roaring Bhaga River in Jispa.",
+        image: "./properties/camp-cottages/snow-peaks-mountain-chalets.webp",
+        verified: true
+      },
+      explore: {
+        title: "Glacier Moraine Hikes & High Pass Expeditions",
+        description: "Guided treks along the Bhaga River, glacier trail hikes, river angling, and day excursions to Baralacha La and Suraj Tal.",
+        image: "./properties/camp-cottages/baralacha-pass-travelers.webp",
+        verified: true
+      },
+      learn: {
+        title: "High-Altitude Lore & Alpine Library",
+        description: "Curated local village encounters in Jispa, high-altitude desert lore, and an alpine library for mountain literature.",
+        image: "./properties/camp-cottages/red-chalets-prayer-flags.webp",
+        verified: true
+      },
+      celebrate: {
+        title: "Telescope Stargazing & Fireside Buffets",
+        description: "High-altitude astronomical stargazing sessions through telescopes, cozy fire-pit circles, and local Himachali buffet feasts.",
+        image: "./properties/camp-cottages/illuminated-chalets-night.webp",
+        verified: true
+      }
+    }
   },
   "mountain-homestay": {
     name: "ITW Mountain Homestay",
@@ -130,7 +182,33 @@ export const propertiesDb = {
         inclusions: "Traditional Bukhari Setup, Local Herbal Teas, Home Cooked Dinners",
         img: "./properties/mountain-homestay/deluxe-bedroom-suite.webp"
       }
-    ]
+    ],
+    pillars: {
+      stay: {
+        title: "Monastery Ridge Suites & Timber Lofts",
+        description: "Traditional Lahauli guest rooms and high-altitude attic suites with direct views of the Kardang Monastery, warmed by central Bukhari stoves.",
+        image: "./properties/mountain-homestay/lahauli-attic-bedroom.webp",
+        verified: true
+      },
+      explore: {
+        title: "Historic Gompa Trails & Glacial Outlooks",
+        description: "Guided strolls to Kardang and Shashur monasteries, high-ridge glacier hikes, and village walks around the Tandi river confluence.",
+        image: "./properties/mountain-homestay/valley-view-balcony.webp",
+        verified: true
+      },
+      learn: {
+        title: "Lahauli Loom Weaving & Cultural Workshops",
+        description: "Traditional woolen handloom weaving workshops, local prayer flags curation, and conversational Lahauli language introductions.",
+        image: "./properties/mountain-homestay/garden-cafe-canopy.webp",
+        verified: true
+      },
+      celebrate: {
+        title: "Rooftop Sunrise Gatherings & Tea Curation",
+        description: "Traditional herbal tea curation ceremonies on the panoramic rooftop terrace and home-cooked Lahauli communal dinners.",
+        image: "./properties/mountain-homestay/rooftop-terrace-panoramic.webp",
+        verified: true
+      }
+    }
   },
   "forest-cottages": {
     name: "ITW Forest Cottages",
@@ -174,7 +252,33 @@ export const propertiesDb = {
         inclusions: "Organic Breakfast, Riverside Walk Guided Tour",
         img: "./properties/forest-cottages/attic-loft-bedroom.webp"
       }
-    ]
+    ],
+    pillars: {
+      stay: {
+        title: "Duplex Cedar Cabins & Stone Suites",
+        description: "Handcrafted stone and cedar duplex cottages nestled inside an old-growth pine forest, with private balconies, fireplaces, and hammocks.",
+        image: "./properties/forest-cottages/duplex-loft-stairs.webp",
+        verified: true
+      },
+      explore: {
+        title: "Pine Forest Trails & Tirthan Cascades",
+        description: "Guided pine forest walks, Jibhi waterfall trekking, river angling in the Tirthan River, and day trips to Jalori Pass and Serolsar Lake.",
+        image: "./properties/forest-cottages/forest-canopy-corridor.webp",
+        verified: true
+      },
+      learn: {
+        title: "Cedar Craftsmanship & Mountain Living",
+        description: "Appreciation of traditional Kath-Kuni cedar and stone architecture and regional Himachali kitchen preparation. Formal guided syllabus: PENDING CONTENT VERIFICATION.",
+        image: "./properties/forest-cottages/pine-forest-veranda-view.webp",
+        verified: false
+      },
+      celebrate: {
+        title: "Canopy Campfires & Acoustic Evenings",
+        description: "Campfire music gatherings under tall pine branches, veranda tea lounging, and shared outdoor hearth evenings.",
+        image: "./properties/forest-cottages/forest-veranda-lounge.webp",
+        verified: true
+      }
+    }
   },
   "luxury-tree-house": {
     name: "ITW Luxury Tree House",
@@ -218,7 +322,33 @@ export const propertiesDb = {
         inclusions: "Continental Breakfast, Stargazing Telescope Use",
         img: "./properties/luxury-tree-house/cedar-loft-bedroom.webp"
       }
-    ]
+    ],
+    pillars: {
+      stay: {
+        title: "Canopy Jacuzzi Suites & Living Tree Dwellings",
+        description: "Architectural treehouse suites built around natural cedar trunks, featuring private jacuzzi decks, cedar wood bathtubs, and panoramic glass vistas.",
+        image: "./properties/luxury-tree-house/tree-trunk-canopy-bedroom.webp",
+        verified: true
+      },
+      explore: {
+        title: "Canopy Walkways & Forest Waterfalls",
+        description: "Elevated canopy strolls, forest birding trails, and wilderness excursions to Choi Waterfall and the Great Himalayan National Park.",
+        image: "./properties/luxury-tree-house/valley-view-balcony-deck.webp",
+        verified: true
+      },
+      learn: {
+        title: "Treehouse Engineering & Canopy Ecology",
+        description: "Study of living tree architectural integration and local forest craft ornamentation. Structured resident naturalist sessions: PENDING CONTENT VERIFICATION.",
+        image: "./properties/luxury-tree-house/canopy-tree-craft-ornament.webp",
+        verified: false
+      },
+      celebrate: {
+        title: "Open-Air Jacuzzi Stargazing & Deck Barbecues",
+        description: "Private jacuzzi stargazing above the forest canopy, bespoke chef-curated deck barbecues, and custom celebration planning.",
+        image: "./properties/luxury-tree-house/upper-balcony-canopy-lounge.webp",
+        verified: true
+      }
+    }
   },
   "frontier-camp": {
     name: "ITW Frontier Camp",
@@ -259,7 +389,33 @@ export const propertiesDb = {
         inclusions: "Traditional Buffet Breakfast & Dinner, Balti Culinary Curation Experience",
         img: "./properties/frontier-camp/camp-marigold-pathway.webp"
       }
-    ]
+    ],
+    pillars: {
+      stay: {
+        title: "Geodesic Glamping Domes on the Shyok",
+        description: "Insulated luxury domes with traditional floor seating, riverstone pathways, and Bukhari heating beside an organic apricot orchard.",
+        image: "./properties/frontier-camp/luxury-glamping-tent-interior.webp",
+        verified: true
+      },
+      explore: {
+        title: "Balti Border Outposts & Canyon Trails",
+        description: "Shyok riverbed trails, cycling toward Northern frontier border outposts, Turtuk monastery hikes, and Yagshoor fort exploration.",
+        image: "./properties/frontier-camp/camp-marigold-pathway.webp",
+        verified: true
+      },
+      learn: {
+        title: "Balti Culinary Curation & Cultural Walks",
+        description: "Balti culinary curation, village historical walks with native translation guides, and visits to the historic Turtuk museum.",
+        image: "./properties/frontier-camp/turtuk-camp-hospitality.webp",
+        verified: true
+      },
+      celebrate: {
+        title: "Balti Majlis Gatherings & Riverfront Bonfires",
+        description: "Evenings in the traditional Balti Majlis communal lounge on low floor carpets, riverfront stargazing decks, and fireside storytelling.",
+        image: "./properties/frontier-camp/balti-majlis-communal-lounge.webp",
+        verified: true
+      }
+    }
   },
   "mountain-huts": {
     name: "ITW Mountain Huts",
@@ -271,14 +427,14 @@ export const propertiesDb = {
     img: "./properties/mountain-huts/hero.webp",
     gallery: [
           "./properties/mountain-huts/dining-pavilion.webp",
-          "./properties/mountain-huts/img_2.jpeg",
-          "./properties/mountain-huts/img_3.jpeg",
-          "./properties/mountain-huts/img_4.jpeg",
-          "./properties/mountain-huts/img_6.jpeg",
-          "./properties/mountain-huts/img_7.jpeg",
-          "./properties/mountain-huts/img_8.jpeg",
-          "./properties/mountain-huts/img_9.jpeg",
-          "./properties/mountain-huts/img_10.jpeg"
+          "./properties/mountain-huts/chalet-pathway-valley-walk.webp",
+          "./properties/mountain-huts/veranda-dining-hall-interior.webp",
+          "./properties/mountain-huts/cottage-porch-seating.webp",
+          "./properties/mountain-huts/chalet-ridge-promenade.webp",
+          "./properties/mountain-huts/valley-view-bedroom-suite.webp",
+          "./properties/mountain-huts/chalet-bedroom-interior.webp",
+          "./properties/mountain-huts/bedroom-balcony-mountain-view.webp",
+          "./properties/mountain-huts/timber-ceiling-chalet-room.webp"
     ],
     quote: "Wake up above the clouds inside an ancient oak woodland.",
     about: "Scenic mountain retreat surrounded by forests and Himalayan views. Built using local stone and wood, these huts offer panoramic Himalayan valley views and deep quietude.",
@@ -296,15 +452,41 @@ export const propertiesDb = {
         name: "Deodar Valley Hut",
         occupancy: "2 Guests",
         inclusions: "Gourmet Breakfast, Forest walk, Telescope Session",
-        img: "./properties/mountain-huts/img_1.jpg"
+        img: "./properties/mountain-huts/ridge-stone-cottages-mist.webp"
       },
       {
         name: "Ridge View Stone Cabin",
         occupancy: "2 Guests",
         inclusions: "Gourmet Breakfast, Bukhari Heater Setup, Private Guide",
-        img: "./properties/mountain-huts/img_3.jpeg"
+        img: "./properties/mountain-huts/veranda-dining-hall-interior.webp"
       }
-    ]
+    ],
+    pillars: {
+      stay: {
+        title: "Cloud-Line Stone Huts & Deodar Cabins",
+        description: "Handcrafted stone and timber mountain huts at 8,100 feet, featuring open wood fireplaces, hot showers, and panoramic valley decks.",
+        image: "./properties/mountain-huts/dining-pavilion.webp",
+        verified: true
+      },
+      explore: {
+        title: "Ancient Cave Descents & Oak Ridge Treks",
+        description: "Nature trails through ancient oak woodlands, exploration of Budher limestone caves, Tiger Falls hikes, and mountain climbing orientation.",
+        image: "./properties/mountain-huts/hero.webp",
+        verified: true
+      },
+      learn: {
+        title: "Garhwali Woodfire Baking & Valley Birding",
+        description: "Hands-on traditional Mandua (finger millet) bread baking on charcoal Bukharis and guided valley birdwatching in old-growth forests.",
+        image: "./properties/mountain-huts/chalet-pathway-valley-walk.webp",
+        verified: true
+      },
+      celebrate: {
+        title: "Charcoal Bukhari Evenings & Ridge Stargazing",
+        description: "Warm charcoal Bukhari gatherings, telescope sessions on the stargazing deck, and shared Garhwali buffet dinners above the clouds.",
+        image: "./properties/mountain-huts/veranda-dining-hall-interior.webp",
+        verified: true
+      }
+    }
   },
   "camp-huts": {
     name: "ITW Camp & Huts",
@@ -317,8 +499,8 @@ export const propertiesDb = {
     gallery: [
           "./properties/camp-huts/stone-cottages-terrace.webp",
           "./properties/camp-huts/stone-pathway-gardens.webp",
-          "./properties/camp-huts/img_4.jpeg",
-          "./properties/camp-huts/img_5.jpeg"
+          "./properties/camp-huts/terraced-stone-steps-pathway.webp",
+          "./properties/camp-huts/stone-cottage-terrace-view.webp"
     ],
     quote: "Dwell under the stars, surrounded by high altitude ridges.",
     about: "Luxury camps and hillside huts in the heart of nature. Ideal for adventure seekers scaling the high ridges of Chakrata, surrounded by deodar and rhododendron woods.",
@@ -342,9 +524,35 @@ export const propertiesDb = {
         name: "High Forest Safari Tent",
         occupancy: "2 Guests",
         inclusions: "All meals included, Stargazing Circle Curation",
-        img: "./properties/camp-huts/img_3.jpeg"
+        img: "./properties/camp-huts/terraced-stone-steps-pathway.webp"
       }
-    ]
+    ],
+    pillars: {
+      stay: {
+        title: "Hillside Ridge Camps & Safari Tents",
+        description: "Weather-insulated high-ridge safari tents and stone hillside shelters with warm bedding, mud rooms, and outdoor hammocks in nature.",
+        image: "./properties/camp-huts/stone-cottages-terrace.webp",
+        verified: true
+      },
+      explore: {
+        title: "Boundary Ridge Treks & Rhododendron Woods",
+        description: "Wilderness ridge treks along the Chakrata divide, guided adventure trails, and high viewpoints overlooking deodar and rhododendron forests.",
+        image: "./properties/camp-huts/stone-pathway-gardens.webp",
+        verified: true
+      },
+      learn: {
+        title: "Hillside Farming & Mountain Botanicals",
+        description: "Experiencing traditional hillside cow milking, mountain farm life, and learning native botanical uses with local shepherds.",
+        image: "./properties/camp-huts/hero.webp",
+        verified: true
+      },
+      celebrate: {
+        title: "Sunset Ridge Picnics & Campfire Circles",
+        description: "Sunset ridge harvest picnics, outdoor archery sessions, and communal woodfire circles with freshly brewed hot herbal infusions.",
+        image: "./properties/camp-huts/terraced-stone-steps-pathway.webp",
+        verified: true
+      }
+    }
   }
 };
 

@@ -54,6 +54,50 @@ async function generate() {
       })
       .join('\n');
 
+    // Build Four Experiential Pillars
+    const pillarMeta = [
+      { key: 'stay', label: 'Stay', num: '01' },
+      { key: 'explore', label: 'Explore', num: '02' },
+      { key: 'learn', label: 'Learn', num: '03' },
+      { key: 'celebrate', label: 'Celebrate', num: '04' }
+    ];
+
+    let pillarsSectionHtml = '';
+    if (data.pillars) {
+      const cardsHtml = pillarMeta.map(({ key, label, num }) => {
+        const p = data.pillars[key];
+        if (!p) return '';
+        const cleanPillarImg = p.image.replace('./', '');
+        const altText = `${p.title} — ${data.name}`;
+        const descText = p.verified
+          ? p.description
+          : 'Bespoke engagements and local craft appreciation curated on enquiry.';
+
+        return `          <div class="pillar-card" data-pillar="${key}" data-verified="${p.verified ? 'true' : 'false'}">
+            <div class="pillar-img-box">
+              <img class="pillar-card-img" src="../../${cleanPillarImg}" alt="${altText}" width="800" height="533" loading="lazy">
+              <div class="pillar-badge-num">${num} / ${label.toUpperCase()}</div>
+            </div>
+            <div class="pillar-card-content">
+              <h3 class="pillar-card-title">${p.title}</h3>
+              <p class="pillar-card-desc">${descText}</p>
+            </div>
+          </div>`;
+      }).join('\n');
+
+      pillarsSectionHtml = `    <!-- Four Experiential Pillars -->
+    <section class="prop-pillars-section" id="sanctuary-pillars" aria-label="The Four Experiential Pillars">
+      <div class="prop-pillars-header">
+        <span class="prop-pillars-eyebrow">Experiential Dimensions</span>
+        <h2 class="prop-pillars-title">The Four Pillars</h2>
+        <p class="prop-pillars-subtitle">Stay, Explore, Learn, and Celebrate at ${data.name}</p>
+      </div>
+      <div class="prop-pillars-grid">
+${cardsHtml}
+      </div>
+    </section>`;
+    }
+
     const html = `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -246,6 +290,8 @@ async function generate() {
       <p class="prop-tagline-quote">"${data.quote}"</p>
       <p class="prop-description-body">${data.about}</p>
     </section>
+
+    ${pillarsSectionHtml}
 
     <!-- Sanctuary Gallery -->
     <section class="prop-gallery-section">
@@ -447,7 +493,8 @@ async function generate() {
 </html>
 `;
 
-    fs.writeFileSync(path.join(targetDir, 'index.html'), html, 'utf8');
+    const cleanHtml = html.split('\n').map(l => l.trimEnd()).join('\n');
+    fs.writeFileSync(path.join(targetDir, 'index.html'), cleanHtml, 'utf8');
     console.log(`Generated: properties/${slug}/index.html`);
   }
 
@@ -495,7 +542,8 @@ async function generate() {
 </body>
 </html>
 `;
-  fs.writeFileSync(path.join(__dirname, '404.html'), notFoundHtml, 'utf8');
+  const cleanNotFoundHtml = notFoundHtml.split('\n').map(l => l.trimEnd()).join('\n');
+  fs.writeFileSync(path.join(__dirname, '404.html'), cleanNotFoundHtml, 'utf8');
   console.log('Generated: 404.html');
 
   // 3. Generate public/sitemap.xml

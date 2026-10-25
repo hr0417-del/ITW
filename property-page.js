@@ -143,8 +143,8 @@ window.addEventListener('keydown', (e) => {
   }
 });
 
-// Bind all gallery & room images to lightbox
-document.querySelectorAll('.prop-gallery-img, .room-img').forEach(img => {
+// Bind all gallery, room & pillar images to lightbox
+document.querySelectorAll('.prop-gallery-img, .room-img, .pillar-card-img').forEach(img => {
   img.style.cursor = 'pointer';
   img.addEventListener('click', () => {
     openLightbox(img.src);

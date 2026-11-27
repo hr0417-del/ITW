@@ -10,23 +10,23 @@
   --color-beige: #D8D2C4;         /* Stone */
   --color-stone: #F7F3EC;         /* Warm Ivory */
   --color-copper: #B8793B;        /* Copper */
-  
+
   --color-white: #FFFFFF;
   --color-text-light: #F7F3EC;
   --color-text-dark: #121714;
   --color-text-muted: #D8D2C4;
-  
+
   /* Glassmorphism */
   --glass-bg: rgba(18, 23, 20, 0.45);
   --glass-bg-light: rgba(247, 243, 236, 0.05);
   --glass-border: rgba(255, 255, 255, 0.05);
   --glass-border-strong: rgba(184, 121, 59, 0.2);
   --glass-blur: blur(20px);
-  
+
   /* Typography */
   --font-serif: 'Playfair Display', Georgia, serif;
   --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
-  
+
   /* Layout */
   --header-height: 90px;
 }
@@ -402,6 +402,19 @@ p {
   color: var(--color-charcoal);
   box-shadow: 0 4px 30px rgba(184, 121, 59, 0.35);
   transform: translateY(-2px);
+}
+
+.enter-hint {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(247, 243, 236, 0.45);
+  margin-top: 1.25rem;
+  text-align: center;
+  transition: opacity 0.6s ease;
+  pointer-events: none;
 }
 
 /* ==========================================================================
@@ -1633,7 +1646,7 @@ p {
   border: 1px solid rgba(255, 255, 255, 0.04);
   border-radius: 2px;
   overflow: hidden;
-  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1), 
+  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1),
               opacity 0.6s cubic-bezier(0.25, 1, 0.5, 1),
               border-color 0.4s ease;
 }
@@ -2293,7 +2306,7 @@ p {
 .animate-on-scroll {
   opacity: 0;
   transform: translateY(30px);
-  transition: opacity 1.2s cubic-bezier(0.25, 1, 0.5, 1), 
+  transition: opacity 1.2s cubic-bezier(0.25, 1, 0.5, 1),
               transform 1.2s cubic-bezier(0.25, 1, 0.5, 1);
 }
 
@@ -2361,14 +2374,14 @@ p {
     align-items: center;
     padding: 6rem 2rem;
   }
-  
+
   .map-intro {
     flex: 0 0 auto;
     text-align: center;
     margin-bottom: 2rem;
     padding-right: 0;
   }
-  
+
   .dest-editorial-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 2rem;
@@ -2378,7 +2391,7 @@ p {
     grid-template-columns: 1fr;
     gap: 3rem;
   }
-  
+
   .mag-media {
     height: 380px;
   }
@@ -2393,7 +2406,7 @@ p {
   .main-header {
     padding: 0 2rem;
   }
-  
+
   .header-nav {
     display: none; /* Hide primary links on mobile, or keep simple toggle */
   }
@@ -2675,6 +2688,27 @@ p {
   color: #fff;
 }
 
+.property-card-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-copper);
+  margin-top: auto;
+  padding-top: 0.85rem;
+  transition: transform 0.35s cubic-bezier(0.25, 1, 0.3, 1), color 0.3s ease;
+}
+
+.property-card:hover .property-card-action,
+.all-property-card:hover .property-card-action {
+  color: #d6985a;
+  transform: translateX(4px);
+}
+
 /* Destinations Section */
 .destinations-grid {
   display: grid;
@@ -2702,6 +2736,18 @@ p {
 .destination-card:hover {
   border-color: rgba(184, 121, 59, 0.5);
   transform: scale(1.02);
+}
+
+.destination-card.card-uttarakhand {
+  background-image: linear-gradient(to bottom, rgba(18, 23, 20, 0.15) 0%, rgba(18, 23, 20, 0.88) 100%), url('./properties/mountain-huts/ridge-stone-cottages-mist.webp');
+}
+
+.destination-card.card-himachal {
+  background-image: linear-gradient(to bottom, rgba(18, 23, 20, 0.15) 0%, rgba(18, 23, 20, 0.88) 100%), url('./properties/camp-cottages/snow-peaks-mountain-chalets.webp');
+}
+
+.destination-card.card-ladakh {
+  background-image: linear-gradient(to bottom, rgba(18, 23, 20, 0.15) 0%, rgba(18, 23, 20, 0.88) 100%), url('./properties/frontier-camp/hero.webp');
 }
 
 .destination-card-content {
@@ -3158,6 +3204,60 @@ p {
   opacity: 0.7;
 }
 
+.prop-hero-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  margin-top: 1.75rem;
+  flex-wrap: wrap;
+}
+
+.prop-hero-plan-btn {
+  background: var(--color-copper);
+  color: var(--color-charcoal);
+  border: 1px solid var(--color-copper);
+  padding: 0.75rem 2rem;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-height: 44px;
+}
+
+.prop-hero-plan-btn:hover {
+  background: #c98846;
+  border-color: #c98846;
+  box-shadow: 0 4px 20px rgba(184, 121, 59, 0.4);
+  transform: translateY(-1px);
+}
+
+.prop-hero-page-link {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-stone);
+  text-decoration: none;
+  opacity: 0.85;
+  border-bottom: 1px solid rgba(216, 210, 196, 0.35);
+  padding-bottom: 3px;
+  transition: all 0.3s ease;
+  min-height: 44px;
+}
+
+.prop-hero-page-link:hover {
+  opacity: 1;
+  color: var(--color-copper);
+  border-bottom-color: var(--color-copper);
+}
+
 .prop-intro-section {
   max-width: 900px;
   margin: 5rem auto 0;
@@ -3597,9 +3697,11 @@ p {
   width: 100%;
   height: 100%;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
-  padding: 5rem 2rem;
+  padding: 5rem 2rem 6rem;
+  overflow-y: auto;
+  box-sizing: border-box;
 }
 
 .booking-wizard-step {
@@ -3616,6 +3718,7 @@ p {
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5),
               inset 0 1px 0 rgba(255, 255, 255, 0.03);
   animation: stepFade 0.6s cubic-bezier(0.25, 1, 0.3, 1) forwards;
+  margin: auto 0;
 }
 
 .booking-wizard-step.active {
@@ -3914,41 +4017,41 @@ p {
   .pillar-img-box {
     height: 220px;
   }
-  
+
   .prop-gallery-grid {
     grid-template-columns: 1fr;
   }
-  
+
   .prop-room-card {
     grid-template-columns: 1fr;
     gap: 0;
   }
-  
+
   .room-img-box {
     height: 280px;
   }
-  
+
   .room-details-box {
     padding: 2rem;
   }
-  
+
   .prop-amenities-grid {
     grid-template-columns: 1fr 1fr;
   }
-  
+
   .prop-cta-btns-row {
     flex-direction: column;
     gap: 1.25rem;
   }
-  
+
   .room-result-card {
     grid-template-columns: 1fr;
   }
-  
+
   .result-img-box {
     height: 200px;
   }
-  
+
   .partner-form-row {
     grid-template-columns: 1fr;
     gap: 0;
@@ -4118,11 +4221,11 @@ p {
     white-space: nowrap;
     padding: 1rem 2rem;
   }
-  
+
   .booking-pill-container:hover {
     transform: translateX(-50%) translateY(-3px);
   }
-  
+
   .step-question {
     font-size: 2rem;
   }
@@ -4288,12 +4391,12 @@ p {
   .prop-map-section {
     padding: 3rem 2rem;
   }
-  
+
   .prop-experiences-grid {
     grid-template-columns: 1fr;
     gap: 1.25rem;
   }
-  
+
   .prop-nearby-grid {
     grid-template-columns: 1fr 1fr;
     gap: 1.25rem;
@@ -5502,6 +5605,264 @@ a.property-card {
   outline-offset: 3px;
 }
 
+/* Guest Contact Capture Card */
+.wizard-contact-card {
+  background: rgba(30, 36, 32, 0.5);
+  border: 1px solid rgba(247, 243, 236, 0.08);
+  border-radius: 6px;
+  padding: 1.5rem 1.75rem;
+  margin: 0 auto 1.5rem;
+  max-width: 580px;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.contact-card-title {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-copper);
+  margin-bottom: 0.35rem;
+  font-weight: 600;
+}
+
+.contact-card-subtitle {
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  color: rgba(247, 243, 236, 0.65);
+  margin-bottom: 1.25rem;
+  line-height: 1.4;
+}
+
+.wizard-contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem 1.25rem;
+  width: 100%;
+}
+
+.wizard-contact-grid .full-width {
+  grid-column: 1 / -1;
+}
+
+.wizard-input-text {
+  width: 100%;
+  box-sizing: border-box;
+  background: rgba(18, 23, 20, 0.7);
+  border: 1px solid rgba(247, 243, 236, 0.12);
+  border-radius: 4px;
+  padding: 0.8rem 1rem;
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  color: var(--color-stone);
+  min-height: 44px;
+  outline: none;
+  transition: border-color 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.wizard-input-text:focus {
+  border-color: var(--color-copper);
+  background: rgba(24, 30, 26, 0.9);
+  box-shadow: 0 0 0 1px rgba(184, 121, 59, 0.3);
+}
+
+.wizard-input-text.input-error,
+.wizard-input-textarea.input-error {
+  border-color: #e57373 !important;
+  background: rgba(45, 20, 20, 0.6) !important;
+}
+
+.wizard-input-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  background: rgba(18, 23, 20, 0.7);
+  border: 1px solid rgba(247, 243, 236, 0.12);
+  border-radius: 4px;
+  padding: 0.75rem 1rem;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  color: var(--color-stone);
+  resize: vertical;
+  min-height: 60px;
+  outline: none;
+  transition: border-color 0.25s ease, background 0.25s ease;
+}
+
+.wizard-input-textarea:focus {
+  border-color: var(--color-copper);
+  background: rgba(24, 30, 26, 0.9);
+}
+
+.wizard-input-help {
+  display: block;
+  font-size: 0.72rem;
+  color: rgba(247, 243, 236, 0.45);
+  margin-top: 0.3rem;
+  letter-spacing: 0.02em;
+}
+
+.required-mark {
+  color: var(--color-copper);
+  font-weight: 600;
+  margin-left: 2px;
+}
+
+.optional-mark {
+  color: rgba(247, 243, 236, 0.4);
+  font-size: 0.75rem;
+  font-weight: 400;
+  margin-left: 4px;
+}
+
+/* Secondary Actions (Copy & Email) */
+.wizard-secondary-actions-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.wizard-copy-summary-btn,
+.wizard-email-fallback-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1rem;
+  border-radius: 3px;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  font-weight: 500;
+  background: rgba(30, 36, 32, 0.6);
+  color: var(--color-stone);
+  border: 1px solid rgba(247, 243, 236, 0.15);
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.25s ease;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.wizard-copy-summary-btn:hover,
+.wizard-email-fallback-link:hover {
+  background: rgba(45, 55, 48, 0.8);
+  border-color: var(--color-copper);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.wizard-copy-summary-btn:focus-visible,
+.wizard-email-fallback-link:focus-visible {
+  outline: 2px solid var(--color-copper);
+  outline-offset: 2px;
+}
+
+/* Post-Send Fallback Banner */
+.wizard-post-send-box {
+  background: rgba(31, 58, 46, 0.4);
+  border: 1px solid rgba(37, 211, 102, 0.35);
+  border-radius: 4px;
+  padding: 1.25rem 1.5rem;
+  margin: 0 auto 1.5rem;
+  max-width: 580px;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.wizard-post-send-box.hidden {
+  display: none;
+}
+
+.post-send-title {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #25D366;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.post-send-desc {
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  color: rgba(247, 243, 236, 0.85);
+  line-height: 1.55;
+  margin-bottom: 1rem;
+}
+
+.post-send-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.post-send-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1rem;
+  border-radius: 3px;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  font-weight: 500;
+  background: rgba(18, 23, 20, 0.8);
+  color: var(--color-stone);
+  border: 1px solid rgba(247, 243, 236, 0.18);
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.post-send-btn:hover {
+  background: rgba(30, 36, 32, 0.95);
+  border-color: var(--color-copper);
+  color: #fff;
+}
+
+.copy-success-toast {
+  display: block;
+  margin-top: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  background: rgba(37, 211, 102, 0.15);
+  border: 1px solid rgba(37, 211, 102, 0.3);
+  border-radius: 3px;
+  font-size: 0.8rem;
+  color: #25D366;
+  font-family: var(--font-sans);
+  text-align: center;
+  transition: opacity 0.3s ease;
+}
+
+.copy-success-toast.hidden {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .wizard-contact-grid {
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+  }
+  .wizard-contact-card {
+    padding: 1.25rem 1rem;
+  }
+  .wizard-secondary-actions-row {
+    grid-template-columns: 1fr;
+  }
+  .wizard-input-text,
+  .wizard-input-textarea {
+    font-size: 16px !important;
+  }
+}
+
 
 /* 4. Touch Targets & Scroll Chaining Containment */
 .property-detail-scroll-content,
@@ -5626,7 +5987,7 @@ a.property-card {
   .main-header .inquire-btn {
     display: none;
   }
-  
+
   .header-actions {
     gap: 0.4rem;
   }

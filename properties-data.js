@@ -597,7 +597,58 @@ export function getNextDayDateString(dateStr) {
   return `${y}-${m}-${day}`;
 }
 
+export function validateGuestName(name) {
+  if (!name || typeof name !== 'string') {
+    return { valid: false, error: 'Please enter your full name.' };
+  }
+  const trimmed = name.trim();
+  if (trimmed.length < 2) {
+    return { valid: false, error: 'Please enter your full name (at least 2 characters).' };
+  }
+  return { valid: true, error: '' };
+}
+
+export function validateMobileNumber(phone) {
+  if (!phone || typeof phone !== 'string') {
+    return { valid: false, error: 'Please enter your mobile number.' };
+  }
+  const trimmed = phone.trim();
+  if (!trimmed) {
+    return { valid: false, error: 'Please enter your mobile number.' };
+  }
+  if (!/^[+0-9\s\-()]+$/.test(trimmed)) {
+    return { valid: false, error: 'Mobile number contains invalid characters.' };
+  }
+  const digits = trimmed.replace(/\D/g, '');
+  if (digits.length < 8) {
+    return { valid: false, error: 'Mobile number is too short. Please include country code (e.g. +91).' };
+  }
+  if (digits.length > 16) {
+    return { valid: false, error: 'Mobile number is too long. Please check your number.' };
+  }
+  const hasPlus = trimmed.startsWith('+');
+  if (!hasPlus && digits.length === 10) {
+    return { valid: false, error: 'Please include your country code (e.g. +91 98765 43210).' };
+  }
+  return { valid: true, error: '' };
+}
+
+export function validateEmailAddress(email) {
+  if (!email || typeof email !== 'string') return { valid: true, error: '' };
+  const trimmed = email.trim();
+  if (trimmed === '') return { valid: true, error: '' };
+  const emailRegex = /^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)+$/;
+  if (!emailRegex.test(trimmed)) {
+    return { valid: false, error: 'Please enter a valid email address (or leave it blank).' };
+  }
+  return { valid: true, error: '' };
+}
+
 export function buildEnquiryWhatsAppMessage({
+  guestName,
+  guestPhone,
+  guestEmail,
+  guestNotes,
   propertyName,
   propertyLoc,
   roomType,
@@ -611,32 +662,62 @@ export function buildEnquiryWhatsAppMessage({
   const safeProp = propertyName || 'ITW Sanctuary';
   const safeLoc = propertyLoc ? ` (${propertyLoc})` : '';
   const safeRoom = roomType && roomType !== 'any' ? roomType : 'Any Available Space';
-  
+
   const cinF = formatDisplayDate(checkIn) || 'Flexible / To Be Decided';
   const coutF = formatDisplayDate(checkOut) || 'Flexible / To Be Decided';
   const calcNights = nights !== undefined && nights !== null && nights > 0 ? nights : calculateNights(checkIn, checkOut);
   const durationText = calcNights > 0 ? ` (${calcNights} night${calcNights > 1 ? 's' : ''})` : '';
-  
+
   let travelersStr = `${adults} Adult${adults > 1 ? 's' : ''}`;
   if (children > 0) {
     travelersStr += `, ${children} Child${children > 1 ? 'ren' : ''}`;
   }
   travelersStr += ` • ${rooms} Room${rooms > 1 ? 's' : ''}`;
 
-  return [
-    `Hi Into The Wild team, I would like to make a booking enquiry for:`,
-    ``,
-    `• Sanctuary: ${safeProp}${safeLoc}`,
-    `• Dwelling: ${safeRoom}`,
-    `• Dates: ${cinF} to ${coutF}${durationText}`,
-    `• Travelers: ${travelersStr}`,
-    ``,
-    `Please confirm availability and share bespoke pricing and itinerary details.`
-  ].join('\n');
+  const lines = [
+    `Hi Into The Wild team, I would like to make a booking enquiry:`,
+    ``
+  ];
+
+  if (guestName && guestName.trim()) {
+    lines.push(`• Guest Name: ${guestName.trim()}`);
+  }
+  if (guestPhone && guestPhone.trim()) {
+    lines.push(`• Mobile: ${guestPhone.trim()}`);
+  }
+  if (guestEmail && guestEmail.trim()) {
+    lines.push(`• Email: ${guestEmail.trim()}`);
+  }
+
+  lines.push(`• Sanctuary: ${safeProp}${safeLoc}`);
+  lines.push(`• Dwelling: ${safeRoom}`);
+  lines.push(`• Dates: ${cinF} to ${coutF}${durationText}`);
+  lines.push(`• Travelers: ${travelersStr}`);
+
+  if (guestNotes && guestNotes.trim()) {
+    lines.push(`• Notes / Requests: ${guestNotes.trim()}`);
+  }
+
+  lines.push(``);
+  lines.push(`Please note: I understand this is an enquiry subject to availability and final confirmation by ITW. Please share bespoke pricing and itinerary details.`);
+
+  return lines.join('\n');
+}
+
+export function formatEnquirySummaryText(params) {
+  return buildEnquiryWhatsAppMessage(params);
 }
 
 export function buildEnquiryWhatsAppUrl(params) {
   const message = buildEnquiryWhatsAppMessage(params);
   return `https://wa.me/917404385783?text=${encodeURIComponent(message)}`;
+}
+
+export function buildEnquiryEmailUrl(params) {
+  const safeProp = params.propertyName || 'ITW Sanctuary';
+  const guestPart = params.guestName ? ` - ${params.guestName.trim()}` : '';
+  const subject = encodeURIComponent(`Booking Enquiry: ${safeProp}${guestPart}`);
+  const body = encodeURIComponent(buildEnquiryWhatsAppMessage(params));
+  return `mailto:itwstays@gmail.com?subject=${subject}&body=${body}`;
 }
 

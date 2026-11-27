@@ -5,7 +5,12 @@ import {
   formatDisplayDate,
   getNextDayDateString,
   buildEnquiryWhatsAppMessage,
-  buildEnquiryWhatsAppUrl
+  buildEnquiryWhatsAppUrl,
+  validateGuestName,
+  validateMobileNumber,
+  validateEmailAddress,
+  formatEnquirySummaryText,
+  buildEnquiryEmailUrl
 } from './properties-data.js';
 import { audioEngine } from './audio.js';
 
@@ -200,7 +205,7 @@ function getWeatherDetails(code) {
 async function initWeather() {
   if (!propData || !propData.lat || !propData.lon) return;
   const weatherValEl = document.getElementById('details-weather-val');
-  
+
   let temp = 18;
   let category = 'clear';
   let desc = 'Clear Sky';
@@ -327,6 +332,10 @@ const bookingState = {
   children: 0,
   rooms: 1,
   roomType: propData?.rooms?.[0]?.name || 'any',
+  guestName: '',
+  guestPhone: '',
+  guestEmail: '',
+  guestNotes: '',
   currentStep: 1
 };
 
@@ -334,6 +343,17 @@ function openBookingPortal() {
   if (!bookingPortal || !bookingWizard || !propData) return;
   lastFocusedElement = document.activeElement;
   bookingState.propertySlug = currentSlug;
+  bookingState.checkIn = '';
+  bookingState.checkOut = '';
+  bookingState.nights = 0;
+  bookingState.adults = 2;
+  bookingState.children = 0;
+  bookingState.rooms = 1;
+  bookingState.roomType = propData?.rooms?.[0]?.name || 'any';
+  bookingState.guestName = '';
+  bookingState.guestPhone = '';
+  bookingState.guestEmail = '';
+  bookingState.guestNotes = '';
   bookingState.currentStep = 1;
   renderBookingStep();
   bookingPortal.classList.add('active');
@@ -508,10 +528,27 @@ function renderBookingStep() {
     const selectedRoomObj = (propData.rooms || []).find(r => r.name === bookingState.roomType);
     const roomDisplayName = bookingState.roomType === 'any' ? 'Any Available Space' : bookingState.roomType;
 
+    const initialEnquiryParams = {
+      guestName: bookingState.guestName,
+      guestPhone: bookingState.guestPhone,
+      guestEmail: bookingState.guestEmail,
+      guestNotes: bookingState.guestNotes,
+      propertyName: propData.name,
+      propertyLoc: propData.loc,
+      roomType: bookingState.roomType,
+      checkIn: bookingState.checkIn,
+      checkOut: bookingState.checkOut,
+      nights: bookingState.nights,
+      adults: bookingState.adults,
+      children: bookingState.children,
+      rooms: bookingState.rooms
+    };
+    const initialEmailUrl = buildEnquiryEmailUrl(initialEnquiryParams);
+
     stepContent = `
       <div class="wizard-header">
         <span class="wizard-step-indicator">Step 3 of 3 • Review & Transmit Enquiry</span>
-        <h3 class="wizard-title">Review Your Enquiry</h3>
+        <h3 class="wizard-title">Review & Transmit Enquiry</h3>
         <p class="wizard-subtitle">Connect directly with our experience curator on WhatsApp to confirm availability and receive a custom quotation.</p>
       </div>
 
@@ -543,13 +580,62 @@ function renderBookingStep() {
         </div>
       </div>
 
+      <div class="wizard-contact-card glass-card">
+        <div class="contact-card-title">Guest Contact Information</div>
+        <p class="contact-card-subtitle">Required so our experience curators can address you personally and verify availability.</p>
+
+        <div class="wizard-contact-grid">
+          <div class="wizard-form-group">
+            <label for="wizard-guest-name" class="wizard-label">Full Name <span class="required-mark" aria-hidden="true">*</span></label>
+            <input type="text" id="wizard-guest-name" class="wizard-input-text" placeholder="e.g. Arjun Sen" value="${bookingState.guestName || ''}" autocomplete="name" required>
+          </div>
+
+          <div class="wizard-form-group">
+            <label for="wizard-guest-phone" class="wizard-label">Mobile Number <span class="required-mark" aria-hidden="true">*</span></label>
+            <input type="tel" id="wizard-guest-phone" class="wizard-input-text" placeholder="e.g. +91 98765 43210" value="${bookingState.guestPhone || ''}" autocomplete="tel" required>
+            <span class="wizard-input-help">Include country code (e.g. +91 for India)</span>
+          </div>
+
+          <div class="wizard-form-group full-width">
+            <label for="wizard-guest-email" class="wizard-label">Email Address <span class="optional-mark">(Optional)</span></label>
+            <input type="email" id="wizard-guest-email" class="wizard-input-text" placeholder="e.g. arjun@example.com" value="${bookingState.guestEmail || ''}" autocomplete="email">
+          </div>
+
+          <div class="wizard-form-group full-width">
+            <label for="wizard-guest-notes" class="wizard-label">Special Requests / Vision <span class="optional-mark">(Optional)</span></label>
+            <textarea id="wizard-guest-notes" class="wizard-input-textarea" placeholder="Celebrations, dietary preferences, or specific travel vision..." rows="2">${bookingState.guestNotes || ''}</textarea>
+          </div>
+        </div>
+
+        <div class="wizard-inline-error" id="wizard-contact-error" role="alert" aria-live="assertive"></div>
+      </div>
+
       <div class="wizard-disclaimer-box">
         <div class="disclaimer-title">Booking Enquiry Notice</div>
         <ul class="disclaimer-list">
           <li>This is an enquiry for availability and quotation, not a confirmed reservation.</li>
-          <li>Live availability, seasonal rates, and meal plans will be confirmed by ITW.</li>
+          <li>Live availability, seasonal rates, and meal plans are subject to confirmation by ITW.</li>
           <li>Clicking below opens WhatsApp with your prefilled enquiry. Please tap <strong>Send</strong> in WhatsApp to transmit.</li>
         </ul>
+      </div>
+
+      <div class="wizard-post-send-box hidden" id="wizard-post-send-box" role="status">
+        <div class="post-send-title">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+          Enquiry Prepared for WhatsApp
+        </div>
+        <p class="post-send-desc">A WhatsApp window was opened. Please tap <strong>Send</strong> in WhatsApp to transmit your enquiry to our reservation team. If WhatsApp did not open or you prefer an alternative channel, use the options below:</p>
+        <div class="post-send-actions">
+          <button type="button" class="post-send-btn" id="post-send-copy-btn">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
+            Copy Complete Enquiry
+          </button>
+          <a href="${initialEmailUrl}" class="post-send-btn" id="post-send-email-link" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            Email Concierge Directly
+          </a>
+        </div>
+        <div class="copy-success-toast hidden" id="copy-success-toast">✓ Enquiry details copied to clipboard!</div>
       </div>
 
       <div class="wizard-action-wrap">
@@ -560,6 +646,18 @@ function renderBookingStep() {
           </svg>
           Send Enquiry via WhatsApp
         </button>
+
+        <div class="wizard-secondary-actions-row">
+          <button type="button" class="wizard-copy-summary-btn" id="copy-summary-trigger">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
+            Copy Enquiry Details
+          </button>
+          <a href="${initialEmailUrl}" class="wizard-email-fallback-link" id="email-fallback-trigger" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            Email Enquiry Instead
+          </a>
+        </div>
+
         <button type="button" class="wizard-back-btn" id="wizard-edit-btn" style="width: 100%; text-align: center;">Edit Selections</button>
       </div>
     `;
@@ -727,10 +825,26 @@ function bindStepControls(container) {
     });
   }
 
-  const finalBtn = container.querySelector('#confirm-whatsapp-submit');
-  if (finalBtn) {
-    finalBtn.addEventListener('click', () => {
-      const whatsappUrl = buildEnquiryWhatsAppUrl({
+  // Step 3: Contact Inputs Real-Time Sync & Validation
+  if (step === 3) {
+    const nameInput = container.querySelector('#wizard-guest-name');
+    const phoneInput = container.querySelector('#wizard-guest-phone');
+    const emailInput = container.querySelector('#wizard-guest-email');
+    const notesInput = container.querySelector('#wizard-guest-notes');
+    const errEl = container.querySelector('#wizard-contact-error');
+
+    function syncState() {
+      if (nameInput) bookingState.guestName = nameInput.value;
+      if (phoneInput) bookingState.guestPhone = phoneInput.value;
+      if (emailInput) bookingState.guestEmail = emailInput.value;
+      if (notesInput) bookingState.guestNotes = notesInput.value;
+
+      // Update email fallback link href dynamically
+      const emailParams = {
+        guestName: bookingState.guestName,
+        guestPhone: bookingState.guestPhone,
+        guestEmail: bookingState.guestEmail,
+        guestNotes: bookingState.guestNotes,
         propertyName: propData.name,
         propertyLoc: propData.loc,
         roomType: bookingState.roomType,
@@ -740,11 +854,171 @@ function bindStepControls(container) {
         adults: bookingState.adults,
         children: bookingState.children,
         rooms: bookingState.rooms
-      });
+      };
+      const emailUrl = buildEnquiryEmailUrl(emailParams);
+      const emailLink1 = container.querySelector('#email-fallback-trigger');
+      if (emailLink1) emailLink1.setAttribute('href', emailUrl);
+      const emailLink2 = container.querySelector('#post-send-email-link');
+      if (emailLink2) emailLink2.setAttribute('href', emailUrl);
+    }
 
-      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
-      closeBookingPortal();
+    [nameInput, phoneInput, emailInput, notesInput].forEach(inp => {
+      if (!inp) return;
+      inp.addEventListener('input', () => {
+        inp.classList.remove('input-error');
+        if (errEl) {
+          errEl.classList.remove('visible');
+          errEl.innerHTML = '';
+        }
+        syncState();
+      });
+      inp.addEventListener('change', syncState);
     });
+
+    function showContactError(msg, focusEl) {
+      if (errEl) {
+        errEl.innerHTML = `<span aria-hidden="true">⚠</span> ${msg}`;
+        errEl.classList.add('visible');
+      }
+      container.querySelectorAll('.wizard-input-text, .wizard-input-textarea').forEach(el => el.classList.remove('input-error'));
+      if (focusEl) {
+        focusEl.classList.add('input-error');
+        focusEl.focus();
+      }
+    }
+
+    // Copy Handler
+    function handleCopyEnquiry() {
+      syncState();
+      const enquiryParams = {
+        guestName: bookingState.guestName,
+        guestPhone: bookingState.guestPhone,
+        guestEmail: bookingState.guestEmail,
+        guestNotes: bookingState.guestNotes,
+        propertyName: propData.name,
+        propertyLoc: propData.loc,
+        roomType: bookingState.roomType,
+        checkIn: bookingState.checkIn,
+        checkOut: bookingState.checkOut,
+        nights: bookingState.nights,
+        adults: bookingState.adults,
+        children: bookingState.children,
+        rooms: bookingState.rooms
+      };
+      const textToCopy = formatEnquirySummaryText(enquiryParams);
+
+      const onCopySuccess = () => {
+        const toast = container.querySelector('#copy-success-toast');
+        if (toast) {
+          toast.classList.remove('hidden');
+          toast.style.opacity = '1';
+          setTimeout(() => {
+            toast.style.opacity = '0';
+            setTimeout(() => toast.classList.add('hidden'), 300);
+          }, 3500);
+        }
+      };
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(textToCopy).then(onCopySuccess).catch(() => {
+          fallbackClipboardCopy(textToCopy, onCopySuccess);
+        });
+      } else {
+        fallbackClipboardCopy(textToCopy, onCopySuccess);
+      }
+    }
+
+    function fallbackClipboardCopy(text, cb) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'absolute';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        if (cb) cb();
+      } catch (err) {
+        console.warn('Fallback copy failed', err);
+      }
+      document.body.removeChild(ta);
+    }
+
+    const copyBtn1 = container.querySelector('#copy-summary-trigger');
+    if (copyBtn1) copyBtn1.addEventListener('click', handleCopyEnquiry);
+
+    const copyBtn2 = container.querySelector('#post-send-copy-btn');
+    if (copyBtn2) copyBtn2.addEventListener('click', handleCopyEnquiry);
+
+    // Final WhatsApp Submission
+    const finalBtn = container.querySelector('#confirm-whatsapp-submit');
+    if (finalBtn) {
+      finalBtn.addEventListener('click', () => {
+        syncState();
+
+        // 1. Validate Guest Name
+        const nameRes = validateGuestName(bookingState.guestName);
+        if (!nameRes.valid) {
+          showContactError(nameRes.error, nameInput);
+          return;
+        }
+
+        // 2. Validate Mobile Number
+        const phoneRes = validateMobileNumber(bookingState.guestPhone);
+        if (!phoneRes.valid) {
+          showContactError(phoneRes.error, phoneInput);
+          return;
+        }
+
+        // 3. Validate Optional Email
+        const emailRes = validateEmailAddress(bookingState.guestEmail);
+        if (!emailRes.valid) {
+          showContactError(emailRes.error, emailInput);
+          return;
+        }
+
+        // Clear errors
+        if (errEl) {
+          errEl.classList.remove('visible');
+          errEl.innerHTML = '';
+        }
+        container.querySelectorAll('.wizard-input-text, .wizard-input-textarea').forEach(el => el.classList.remove('input-error'));
+
+        const enquiryParams = {
+          guestName: bookingState.guestName,
+          guestPhone: bookingState.guestPhone,
+          guestEmail: bookingState.guestEmail,
+          guestNotes: bookingState.guestNotes,
+          propertyName: propData.name,
+          propertyLoc: propData.loc,
+          roomType: bookingState.roomType,
+          checkIn: bookingState.checkIn,
+          checkOut: bookingState.checkOut,
+          nights: bookingState.nights,
+          adults: bookingState.adults,
+          children: bookingState.children,
+          rooms: bookingState.rooms
+        };
+
+        const whatsappUrl = buildEnquiryWhatsAppUrl(enquiryParams);
+        const emailUrl = buildEnquiryEmailUrl(enquiryParams);
+
+        // Update post-send email link href
+        const postEmailLink = container.querySelector('#post-send-email-link');
+        if (postEmailLink) postEmailLink.setAttribute('href', emailUrl);
+
+        // Open WhatsApp in a new tab
+        window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+
+        // Reveal post-send fallback box
+        const postBox = container.querySelector('#wizard-post-send-box');
+        if (postBox) {
+          postBox.classList.remove('hidden');
+          postBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+      });
+    }
   }
 }
 

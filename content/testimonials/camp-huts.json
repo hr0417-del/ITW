@@ -1,0 +1,22 @@
+[
+  {
+    "id": "test-camp-huts-1",
+    "propertySlug": "camp-huts",
+    "guestName": "Rahul S.",
+    "reviewText": "Great camps, very warm sleeping bags, and amazing stargazing circles.",
+    "rating": "5/5",
+    "isFeatured": true,
+    "sortOrder": 1,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "test-camp-huts-2",
+    "propertySlug": "camp-huts",
+    "guestName": "Tanya M.",
+    "reviewText": "Incredibly peaceful hillside location. Perfect for digital detox.",
+    "rating": "5/5",
+    "isFeatured": true,
+    "sortOrder": 2,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  }
+]

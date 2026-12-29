@@ -1,0 +1,23 @@
+[
+  {
+    "id": "pol-checkin-checkout",
+    "type": "checkin_checkout",
+    "title": "Check-in & Check-out",
+    "content": "Standard check-in time is 14:00 hrs. Check-out time is 11:00 hrs. Early check-in or late check-out is subject to availability and prior confirmation.",
+    "isGlobal": true
+  },
+  {
+    "id": "pol-cancellation",
+    "type": "cancellation",
+    "title": "Cancellation & Rescheduling",
+    "content": "Cancellations 15 days or more prior to arrival receive an 80% refund or full credit voucher. Cancellations within 14 days are non-refundable. Force Majeure weather pass disruptions allow complimentary date rescheduling within 12 months.",
+    "isGlobal": true
+  },
+  {
+    "id": "pol-identification",
+    "type": "identification",
+    "title": "Guest Identification",
+    "content": "All adult guests must present a valid government-approved photo ID (Aadhaar, Passport, or Driving License) upon check-in. Foreign nationals must present passport and valid Indian visa.",
+    "isGlobal": true
+  }
+]

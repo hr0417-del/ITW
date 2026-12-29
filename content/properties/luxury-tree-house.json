@@ -1,0 +1,58 @@
+{
+  "id": "prop-luxury-tree-house",
+  "slug": "luxury-tree-house",
+  "name": "ITW Luxury Tree House",
+  "destination": "Himachal Pradesh",
+  "location": "Jibhi",
+  "category": "Luxury Tree House",
+  "coordinates": {
+    "latitude": 31.6372,
+    "longitude": 77.3323
+  },
+  "heroImage": "./properties/luxury-tree-house/hero.avif",
+  "gallery": [
+    "./properties/luxury-tree-house/tree-trunk-canopy-bedroom.webp",
+    "./properties/luxury-tree-house/valley-view-balcony-deck.webp",
+    "./properties/luxury-tree-house/cedar-loft-bedroom.webp",
+    "./properties/luxury-tree-house/upper-balcony-canopy-lounge.webp",
+    "./properties/luxury-tree-house/treehouse-duplex-staircase.webp",
+    "./properties/luxury-tree-house/panoramic-mountain-window.webp",
+    "./properties/luxury-tree-house/alpine-balcony-seating.webp",
+    "./properties/luxury-tree-house/canopy-tree-craft-ornament.webp"
+  ],
+  "quote": "Live above the canopy in a high-elevation jacuzzi deck.",
+  "about": "Luxury tree house with jacuzzi and panoramic forest views. Hover above the pine canopy in a beautifully engineered wooden tree house featuring floor-to-ceiling glass panes and quiet luxury.",
+  "amenities": [
+    "Private Jacuzzi",
+    "Panoramic Deck",
+    "Cedar Wood Bathtub",
+    "Minibar",
+    "Ambient Light System",
+    "Wi-Fi Access"
+  ],
+  "experiences": [
+    "Canopy Walks",
+    "Stargazing from Jacuzzi",
+    "Forest Birding Trails",
+    "Private BBQ on Deck"
+  ],
+  "locationDescription": "Jibhi, Tirthan Valley, Himachal Pradesh. Suspended in a pine forest canopy.",
+  "nearbyAttractions": [
+    "Jalori Pass",
+    "Choi Waterfall",
+    "Great Himalayan National Park"
+  ],
+  "services": [
+    "Airport Transfers",
+    "Private Cabs",
+    "Bonfire",
+    "Photography Tours",
+    "Celebration Planning"
+  ],
+  "startingPrice": "By Enquiry",
+  "status": "published",
+  "sortOrder": 5,
+  "verificationStatus": "PRESENT IN WEBSITE",
+  "createdAt": "2026-11-29T07:16:18.715Z",
+  "updatedAt": "2026-11-29T07:16:18.715Z"
+}

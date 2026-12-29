@@ -1,0 +1,22 @@
+[
+  {
+    "id": "test-forest-cottages-1",
+    "propertySlug": "forest-cottages",
+    "guestName": "Pooja V.",
+    "reviewText": "A fairytale cabin in the woods. Hearing the pine leaves rustling all day was pure meditation.",
+    "rating": "5/5",
+    "isFeatured": true,
+    "sortOrder": 1,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "test-forest-cottages-2",
+    "propertySlug": "forest-cottages",
+    "guestName": "Dev A.",
+    "reviewText": "Excellent cedar cabin. Clean, cozy, and beautifully isolated in the forest.",
+    "rating": "5/5",
+    "isFeatured": true,
+    "sortOrder": 2,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "test-mountain-huts-1",
+    "propertySlug": "mountain-huts",
+    "guestName": "Karan T.",
+    "reviewText": "The views of the snow peaks are completely unobstructed. Bukhari heaters are wonderful.",
+    "rating": "5/5",
+    "isFeatured": true,
+    "sortOrder": 1,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "test-mountain-huts-2",
+    "propertySlug": "mountain-huts",
+    "guestName": "Aditi G.",
+    "reviewText": "Perfect wilderness getaway. The oak forest walks were peaceful and quiet.",
+    "rating": "5/5",
+    "isFeatured": true,
+    "sortOrder": 2,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  }
+]

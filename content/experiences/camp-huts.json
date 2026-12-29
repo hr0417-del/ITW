@@ -1,0 +1,50 @@
+[
+  {
+    "id": "exp-camp-huts-stay",
+    "propertySlug": "camp-huts",
+    "pillar": "stay",
+    "title": "Hillside Ridge Camps & Safari Tents",
+    "description": "Weather-insulated high-ridge safari tents and stone hillside shelters with warm bedding, mud rooms, and outdoor hammocks in nature.",
+    "image": "./properties/camp-huts/stone-cottages-terrace.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 1,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-camp-huts-explore",
+    "propertySlug": "camp-huts",
+    "pillar": "explore",
+    "title": "Boundary Ridge Treks & Rhododendron Woods",
+    "description": "Wilderness ridge treks along the Chakrata divide, guided adventure trails, and high viewpoints overlooking deodar and rhododendron forests.",
+    "image": "./properties/camp-huts/stone-pathway-gardens.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 2,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-camp-huts-learn",
+    "propertySlug": "camp-huts",
+    "pillar": "learn",
+    "title": "Hillside Farming & Mountain Botanicals",
+    "description": "Experiencing traditional hillside cow milking, mountain farm life, and learning native botanical uses with local shepherds.",
+    "image": "./properties/camp-huts/hero.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 3,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-camp-huts-celebrate",
+    "propertySlug": "camp-huts",
+    "pillar": "celebrate",
+    "title": "Sunset Ridge Picnics & Campfire Circles",
+    "description": "Sunset ridge harvest picnics, outdoor archery sessions, and communal woodfire circles with freshly brewed hot herbal infusions.",
+    "image": "./properties/camp-huts/terraced-stone-steps-pathway.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 4,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  }
+]

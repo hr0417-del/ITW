@@ -1,0 +1,19 @@
+{
+  "propertySlug": "luxury-farm-stay",
+  "mealPlansAvailable": [
+    "CP",
+    "MAP",
+    "AP"
+  ],
+  "description": "Mountain farm-to-table cuisine prepared fresh daily with locally sourced ingredients.",
+  "specialExperiences": [
+    "Farm-to-Table Dining",
+    "Traditional Cooking Class"
+  ],
+  "dietaryAccommodations": [
+    "Vegetarian",
+    "Vegan upon request",
+    "Jain upon request"
+  ],
+  "verificationStatus": "PRESENT IN WEBSITE"
+}

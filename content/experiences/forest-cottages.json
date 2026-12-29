@@ -1,0 +1,50 @@
+[
+  {
+    "id": "exp-forest-cottages-stay",
+    "propertySlug": "forest-cottages",
+    "pillar": "stay",
+    "title": "Duplex Cedar Cabins & Stone Suites",
+    "description": "Handcrafted stone and cedar duplex cottages nestled inside an old-growth pine forest, with private balconies, fireplaces, and hammocks.",
+    "image": "./properties/forest-cottages/duplex-loft-stairs.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 1,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-forest-cottages-explore",
+    "propertySlug": "forest-cottages",
+    "pillar": "explore",
+    "title": "Pine Forest Trails & Tirthan Cascades",
+    "description": "Guided pine forest walks, Jibhi waterfall trekking, river angling in the Tirthan River, and day trips to Jalori Pass and Serolsar Lake.",
+    "image": "./properties/forest-cottages/forest-canopy-corridor.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 2,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-forest-cottages-learn",
+    "propertySlug": "forest-cottages",
+    "pillar": "learn",
+    "title": "Cedar Craftsmanship & Mountain Living",
+    "description": "Appreciation of traditional Kath-Kuni cedar and stone architecture and regional Himachali kitchen preparation. Formal guided syllabus: PENDING CONTENT VERIFICATION.",
+    "image": "./properties/forest-cottages/pine-forest-veranda-view.webp",
+    "isVerified": false,
+    "isHighlight": true,
+    "sortOrder": 3,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-forest-cottages-celebrate",
+    "propertySlug": "forest-cottages",
+    "pillar": "celebrate",
+    "title": "Canopy Campfires & Acoustic Evenings",
+    "description": "Campfire music gatherings under tall pine branches, veranda tea lounging, and shared outdoor hearth evenings.",
+    "image": "./properties/forest-cottages/forest-veranda-lounge.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 4,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "id": "prop-frontier-camp",
+  "slug": "frontier-camp",
+  "name": "ITW Frontier Camp",
+  "destination": "Ladakh",
+  "location": "Tyakshi, Turtuk",
+  "category": "Luxury Camp",
+  "coordinates": {
+    "latitude": 34.8451,
+    "longitude": 76.8338
+  },
+  "heroImage": "./properties/frontier-camp/hero.webp",
+  "gallery": [
+    "./properties/frontier-camp/luxury-glamping-tent-interior.webp",
+    "./properties/frontier-camp/balti-majlis-communal-lounge.webp",
+    "./properties/frontier-camp/camp-marigold-pathway.webp",
+    "./properties/frontier-camp/illuminated-camp-night-pathway.webp",
+    "./properties/frontier-camp/turtuk-camp-hospitality.webp"
+  ],
+  "quote": "A luxury dome outpost nestled on the edge of the Shyok River.",
+  "about": "Premium Himalayan camping in Turtuk's unforgettable border landscape. Wake up to towering granite walls, organic apricot orchards, and the serene flow of the Shyok River.",
+  "amenities": [
+    "Insulated Glamping Dome",
+    "Riverfront Seating",
+    "Organic Apricot Garden Access",
+    "Himalayan Herbal Baths",
+    "Star Gazing Deck",
+    "Traditional Floor Seating",
+    "Bukhari Heaters"
+  ],
+  "experiences": [
+    "Balti Village Walk",
+    "Border Outpost Cycling",
+    "Shyok River Trails",
+    "Balti Culinary Curation",
+    "Turtuk Monastery Hike"
+  ],
+  "locationDescription": "Tyakshi, Turtuk, Ladakh. Situated in the northernmost border valley.",
+  "nearbyAttractions": [
+    "Turtuk Museum",
+    "Line of Control Border Point",
+    "Hunder Sand Dunes",
+    "Yagshoor Historic Fort"
+  ],
+  "services": [
+    "Airport Transfers",
+    "Private Cabs",
+    "Guided Treks",
+    "Camping",
+    "Bonfire",
+    "Photography Tours",
+    "Local Language Translation Guide"
+  ],
+  "startingPrice": "By Enquiry",
+  "status": "published",
+  "sortOrder": 6,
+  "verificationStatus": "PRESENT IN WEBSITE",
+  "createdAt": "2026-11-29T07:16:18.715Z",
+  "updatedAt": "2026-11-29T07:16:18.715Z"
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "exp-camp-cottages-stay",
+    "propertySlug": "camp-cottages",
+    "pillar": "stay",
+    "title": "Riverside Chalets & Heated Glamping Domes",
+    "description": "Handcrafted stone cottages and heated geodesic domes resting directly on the banks of the roaring Bhaga River in Jispa.",
+    "image": "./properties/camp-cottages/snow-peaks-mountain-chalets.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 1,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-camp-cottages-explore",
+    "propertySlug": "camp-cottages",
+    "pillar": "explore",
+    "title": "Glacier Moraine Hikes & High Pass Expeditions",
+    "description": "Guided treks along the Bhaga River, glacier trail hikes, river angling, and day excursions to Baralacha La and Suraj Tal.",
+    "image": "./properties/camp-cottages/baralacha-pass-travelers.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 2,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-camp-cottages-learn",
+    "propertySlug": "camp-cottages",
+    "pillar": "learn",
+    "title": "High-Altitude Lore & Alpine Library",
+    "description": "Curated local village encounters in Jispa, high-altitude desert lore, and an alpine library for mountain literature.",
+    "image": "./properties/camp-cottages/red-chalets-prayer-flags.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 3,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-camp-cottages-celebrate",
+    "propertySlug": "camp-cottages",
+    "pillar": "celebrate",
+    "title": "Telescope Stargazing & Fireside Buffets",
+    "description": "High-altitude astronomical stargazing sessions through telescopes, cozy fire-pit circles, and local Himachali buffet feasts.",
+    "image": "./properties/camp-cottages/illuminated-chalets-night.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 4,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  }
+]

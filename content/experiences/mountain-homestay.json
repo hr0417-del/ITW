@@ -1,0 +1,50 @@
+[
+  {
+    "id": "exp-mountain-homestay-stay",
+    "propertySlug": "mountain-homestay",
+    "pillar": "stay",
+    "title": "Monastery Ridge Suites & Timber Lofts",
+    "description": "Traditional Lahauli guest rooms and high-altitude attic suites with direct views of the Kardang Monastery, warmed by central Bukhari stoves.",
+    "image": "./properties/mountain-homestay/lahauli-attic-bedroom.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 1,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-mountain-homestay-explore",
+    "propertySlug": "mountain-homestay",
+    "pillar": "explore",
+    "title": "Historic Gompa Trails & Glacial Outlooks",
+    "description": "Guided strolls to Kardang and Shashur monasteries, high-ridge glacier hikes, and village walks around the Tandi river confluence.",
+    "image": "./properties/mountain-homestay/valley-view-balcony.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 2,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-mountain-homestay-learn",
+    "propertySlug": "mountain-homestay",
+    "pillar": "learn",
+    "title": "Lahauli Loom Weaving & Cultural Workshops",
+    "description": "Traditional woolen handloom weaving workshops, local prayer flags curation, and conversational Lahauli language introductions.",
+    "image": "./properties/mountain-homestay/garden-cafe-canopy.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 3,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-mountain-homestay-celebrate",
+    "propertySlug": "mountain-homestay",
+    "pillar": "celebrate",
+    "title": "Rooftop Sunrise Gatherings & Tea Curation",
+    "description": "Traditional herbal tea curation ceremonies on the panoramic rooftop terrace and home-cooked Lahauli communal dinners.",
+    "image": "./properties/mountain-homestay/rooftop-terrace-panoramic.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 4,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  }
+]

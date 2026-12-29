@@ -1,0 +1,57 @@
+{
+  "id": "prop-camp-huts",
+  "slug": "camp-huts",
+  "name": "ITW Camp & Huts",
+  "destination": "Uttarakhand",
+  "location": "Viratkhai",
+  "category": "Camp & Huts",
+  "coordinates": {
+    "latitude": 30.6139,
+    "longitude": 77.9042
+  },
+  "heroImage": "./properties/camp-huts/hero.webp",
+  "gallery": [
+    "./properties/camp-huts/stone-cottages-terrace.webp",
+    "./properties/camp-huts/stone-pathway-gardens.webp",
+    "./properties/camp-huts/terraced-stone-steps-pathway.webp",
+    "./properties/camp-huts/stone-cottage-terrace-view.webp"
+  ],
+  "quote": "Dwell under the stars, surrounded by high altitude ridges.",
+  "about": "Luxury camps and hillside huts in the heart of nature. Ideal for adventure seekers scaling the high ridges of Chakrata, surrounded by deodar and rhododendron woods.",
+  "amenities": [
+    "Insulated Camps",
+    "Woodfire Pit",
+    "Hot Herbal Teas",
+    "Warm Bedding",
+    "Cozy Mud Room",
+    "Outdoor Hammocks",
+    "Shower Blocks"
+  ],
+  "experiences": [
+    "Ridge Treks",
+    "Milking Local Cows",
+    "Stargazing Circles",
+    "Local Harvest Picnic"
+  ],
+  "locationDescription": "Viratkhai, Uttarakhand. Set on a panoramic hillside ridge.",
+  "nearbyAttractions": [
+    "Tiger Falls",
+    "Kanasar Forest Lodge",
+    "Deoban Views",
+    "Kailas Temple"
+  ],
+  "services": [
+    "Airport Transfers",
+    "Private Cabs",
+    "Camping",
+    "Bonfire",
+    "Adventure Activities",
+    "Outdoor Archery Curation"
+  ],
+  "startingPrice": "By Enquiry",
+  "status": "published",
+  "sortOrder": 8,
+  "verificationStatus": "PRESENT IN WEBSITE",
+  "createdAt": "2026-11-29T07:16:18.715Z",
+  "updatedAt": "2026-11-29T07:16:18.715Z"
+}

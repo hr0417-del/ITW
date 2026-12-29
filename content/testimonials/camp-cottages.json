@@ -1,0 +1,22 @@
+[
+  {
+    "id": "test-camp-cottages-1",
+    "propertySlug": "camp-cottages",
+    "guestName": "Ananya R.",
+    "reviewText": "Stunning river views and incredible hospitality. The heated tents were extremely cozy.",
+    "rating": "5/5",
+    "isFeatured": true,
+    "sortOrder": 1,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "test-camp-cottages-2",
+    "propertySlug": "camp-cottages",
+    "guestName": "Vikram P.",
+    "reviewText": "A must-stay on the Manali-Leh highway. The mountain backdrop is surreal.",
+    "rating": "5/5",
+    "isFeatured": true,
+    "sortOrder": 2,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  }
+]

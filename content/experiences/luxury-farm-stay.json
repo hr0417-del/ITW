@@ -1,0 +1,50 @@
+[
+  {
+    "id": "exp-luxury-farm-stay-stay",
+    "propertySlug": "luxury-farm-stay",
+    "pillar": "stay",
+    "title": "Foothills Villa & Orchard Suites",
+    "description": "Private luxury villa and teak suites nestled in fruit orchards, featuring an outdoor pool, lawn lounge, and cozy Bukhari fireplaces.",
+    "image": "./properties/luxury-farm-stay/estate-twilight-villa.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 1,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-luxury-farm-stay-explore",
+    "propertySlug": "luxury-farm-stay",
+    "pillar": "explore",
+    "title": "Foothills Cycling & Orchard Trails",
+    "description": "Foothills cycling routes along seasonal harvest fields, private farm estate walks, and excursions to Robber's Cave.",
+    "image": "./properties/luxury-farm-stay/stone-cottage-porch.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 2,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-luxury-farm-stay-learn",
+    "propertySlug": "luxury-farm-stay",
+    "pillar": "learn",
+    "title": "Chef-Led Baking & Farmstead Culinary Arts",
+    "description": "Hands-on traditional cooking classes, chef-led fruit baking sessions using estate harvest, and organic farming walks.",
+    "image": "./properties/luxury-farm-stay/veranda-coffee-terrace.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 3,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-luxury-farm-stay-celebrate",
+    "propertySlug": "luxury-farm-stay",
+    "pillar": "celebrate",
+    "title": "Farm-to-Table Banquets & Sommelier Evenings",
+    "description": "Candlelit farm-to-table dinners under orchard canopies, evening barbecues by the bonfire, and private sommelier curation.",
+    "image": "./properties/luxury-farm-stay/evening-bbq-bonfire.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 4,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "id": "prop-mountain-huts",
+  "slug": "mountain-huts",
+  "name": "ITW Mountain Huts",
+  "destination": "Uttarakhand",
+  "location": "Viratkhai",
+  "category": "Mountain Huts",
+  "coordinates": {
+    "latitude": 30.6139,
+    "longitude": 77.9042
+  },
+  "heroImage": "./properties/mountain-huts/hero.webp",
+  "gallery": [
+    "./properties/mountain-huts/dining-pavilion.webp",
+    "./properties/mountain-huts/chalet-pathway-valley-walk.webp",
+    "./properties/mountain-huts/veranda-dining-hall-interior.webp",
+    "./properties/mountain-huts/cottage-porch-seating.webp",
+    "./properties/mountain-huts/chalet-ridge-promenade.webp",
+    "./properties/mountain-huts/valley-view-bedroom-suite.webp",
+    "./properties/mountain-huts/chalet-bedroom-interior.webp",
+    "./properties/mountain-huts/bedroom-balcony-mountain-view.webp",
+    "./properties/mountain-huts/timber-ceiling-chalet-room.webp"
+  ],
+  "quote": "Wake up above the clouds inside an ancient oak woodland.",
+  "about": "Scenic mountain retreat surrounded by forests and Himalayan views. Built using local stone and wood, these huts offer panoramic Himalayan valley views and deep quietude.",
+  "amenities": [
+    "Wood Fireplace",
+    "Stargazing Deck",
+    "Local Garhwali Buffet",
+    "Hot Showers",
+    "Wi-Fi Access",
+    "Nature Trails",
+    "Trekking Gear Provision"
+  ],
+  "experiences": [
+    "Oak Forest Trails",
+    "Valley Birding",
+    "Charcoal Bukhari Evenings",
+    "Millet Bread Baking",
+    "Ancient Caves Visit"
+  ],
+  "locationDescription": "Viratkhai, Uttarakhand. Perched at 8,100 feet on the boundary ridge.",
+  "nearbyAttractions": [
+    "Tiger Falls",
+    "Chakrata Market",
+    "Budher Caves",
+    "Kanasar Forest Lodge"
+  ],
+  "services": [
+    "Airport Transfers",
+    "Private Cabs",
+    "Guided Treks",
+    "Hiking Trails",
+    "Bonfire",
+    "Mountain Climbing Orientation"
+  ],
+  "startingPrice": "By Enquiry",
+  "status": "published",
+  "sortOrder": 7,
+  "verificationStatus": "PRESENT IN WEBSITE",
+  "createdAt": "2026-11-29T07:16:18.715Z",
+  "updatedAt": "2026-11-29T07:16:18.715Z"
+}

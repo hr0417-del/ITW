@@ -1,0 +1,22 @@
+[
+  {
+    "id": "test-luxury-farm-stay-1",
+    "propertySlug": "luxury-farm-stay",
+    "guestName": "Rohan M.",
+    "reviewText": "An absolute oasis of peace. The farm-to-table meals were extraordinary.",
+    "rating": "5/5",
+    "isFeatured": true,
+    "sortOrder": 1,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "test-luxury-farm-stay-2",
+    "propertySlug": "luxury-farm-stay",
+    "guestName": "Kabir S.",
+    "reviewText": "Perfect luxury stay. Having the private pool and orchards to ourselves was incredible.",
+    "rating": "5/5",
+    "isFeatured": true,
+    "sortOrder": 2,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  }
+]

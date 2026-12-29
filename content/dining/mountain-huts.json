@@ -1,0 +1,18 @@
+{
+  "propertySlug": "mountain-huts",
+  "mealPlansAvailable": [
+    "CP",
+    "MAP",
+    "AP"
+  ],
+  "description": "Mountain farm-to-table cuisine prepared fresh daily with locally sourced ingredients.",
+  "specialExperiences": [
+    "Millet Bread Baking"
+  ],
+  "dietaryAccommodations": [
+    "Vegetarian",
+    "Vegan upon request",
+    "Jain upon request"
+  ],
+  "verificationStatus": "PRESENT IN WEBSITE"
+}

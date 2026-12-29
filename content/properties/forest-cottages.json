@@ -1,0 +1,58 @@
+{
+  "id": "prop-forest-cottages",
+  "slug": "forest-cottages",
+  "name": "ITW Forest Cottages",
+  "destination": "Himachal Pradesh",
+  "location": "Jibhi",
+  "category": "Forest Cottages",
+  "coordinates": {
+    "latitude": 31.6372,
+    "longitude": 77.3323
+  },
+  "heroImage": "./properties/forest-cottages/hero.avif",
+  "gallery": [
+    "./properties/forest-cottages/duplex-loft-stairs.webp",
+    "./properties/forest-cottages/attic-loft-bedroom.webp",
+    "./properties/forest-cottages/cedar-suite-bedroom.webp",
+    "./properties/forest-cottages/forest-veranda-lounge.webp",
+    "./properties/forest-cottages/pine-forest-veranda-view.webp",
+    "./properties/forest-cottages/forest-sunburst-canopy.webp",
+    "./properties/forest-cottages/forest-canopy-corridor.webp",
+    "./properties/forest-cottages/loft-overlook-suite.webp"
+  ],
+  "quote": "Cozy duplex stone cabins built deep inside pine woods.",
+  "about": "Duplex forest cottages nestled among cedar trees in the Tirthan Valley. Built using local stone and cedar-wood, these properties offer ultimate comfort in the heart of nature.",
+  "amenities": [
+    "Private Balcony",
+    "Cedar Wood Interiors",
+    "Local Himachali Kitchen",
+    "Wi-Fi Access",
+    "Hammock Area",
+    "Fireplace"
+  ],
+  "experiences": [
+    "Pine Forest Walks",
+    "Waterfall Trekking",
+    "Angling in Tirthan River",
+    "Campfire Music"
+  ],
+  "locationDescription": "Jibhi, Tirthan Valley, Himachal Pradesh. Nestled in a private cedar pine forest.",
+  "nearbyAttractions": [
+    "Jibhi Waterfall",
+    "Jalori Pass",
+    "Serolsar Lake"
+  ],
+  "services": [
+    "Airport Transfers",
+    "Private Cabs",
+    "Hiking Trails",
+    "Bonfire",
+    "Village Walks"
+  ],
+  "startingPrice": "By Enquiry",
+  "status": "published",
+  "sortOrder": 4,
+  "verificationStatus": "PRESENT IN WEBSITE",
+  "createdAt": "2026-11-29T07:16:18.715Z",
+  "updatedAt": "2026-11-29T07:16:18.715Z"
+}

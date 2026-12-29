@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ITW Master CMS — Local Admin Dashboard | Into The Wild</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="./admin.css">
+</head>
+<body>
+
+  <!-- ========================================================================
+       ADMIN MAIN APPLICATION VIEW
+       ======================================================================== -->
+  <div id="view-admin" class="admin-layout">
+    
+    <!-- Sidebar -->
+    <aside id="admin-sidebar" class="admin-sidebar">
+      <div class="sidebar-header">
+        <span class="brand-title">ITW</span>
+        <span class="badge-cms">Local CMS</span>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-title">Core Management</div>
+        <div class="nav-item active" data-tab="dashboard">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+          <span>Dashboard</span>
+        </div>
+        <div class="nav-item" data-tab="properties">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+          <span>Properties</span>
+        </div>
+        <div class="nav-item" data-tab="rooms">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z"/></svg>
+          <span>Rooms & Units</span>
+        </div>
+        <div class="nav-item" data-tab="pricing">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          <span>Pricing & Plans</span>
+        </div>
+        <div class="nav-item" data-tab="media">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          <span>Media Library</span>
+        </div>
+
+        <div class="nav-section-title">Sanctuary Content</div>
+        <div class="nav-item" data-tab="experiences">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+          <span>Experiences & Dining</span>
+        </div>
+        <div class="nav-item" data-tab="travel">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+          <span>Travel & Reviews</span>
+        </div>
+        <div class="nav-item" data-tab="policies">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          <span>Amenities, Policies & FAQs</span>
+        </div>
+        <div class="nav-item" data-tab="settings">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          <span>SEO & Settings</span>
+        </div>
+
+        <div class="nav-section-title">Deployment & Git</div>
+        <div class="nav-item" data-tab="publish">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7v8a2 2 0 002 2h6M8 7V5a2 2 0 012-2h4.586a1 1 0 01.707.293l4.414 4.414a1 1 0 01.293.707V15a2 2 0 01-2 2h-2M8 7H6a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2v-2"/></svg>
+          <span>Publishing Centre</span>
+        </div>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="admin-user-pill">
+          <div class="user-avatar">ITW</div>
+          <div class="user-details">
+            <div class="user-name">Local Owner</div>
+            <div class="user-role">127.0.0.1:4174</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="admin-main">
+      <header class="admin-topbar">
+        <div class="topbar-left">
+          <button type="button" id="btn-mobile-menu" class="mobile-menu-btn" aria-label="Toggle Menu">☰</button>
+          <h2 id="page-title" class="page-title font-serif">Dashboard Overview</h2>
+        </div>
+        <div class="topbar-right">
+          <a href="../" target="_blank" class="btn btn-secondary btn-sm">
+            <span>View Live Site</span>
+            <svg style="width: 14px; height: 14px;" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          </a>
+        </div>
+      </header>
+
+      <div class="admin-body">
+        
+        <!-- Tab: Dashboard -->
+        <section id="tab-dashboard" class="tab-panel">
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="stat-label">Total Properties</span>
+              <span id="stat-properties-count" class="stat-value">8</span>
+              <span class="stat-meta">Active Sanctuaries</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Room Categories</span>
+              <span id="stat-rooms-count" class="stat-value">16</span>
+              <span class="stat-meta">Configured Accommodations</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Media Assets</span>
+              <span id="stat-media-count" class="stat-value">0</span>
+              <span class="stat-meta">Local Photographs</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Pending Drafts</span>
+              <span id="stat-drafts-count" class="stat-value">0</span>
+              <span class="stat-meta">Unpublished Local Edits</span>
+            </div>
+          </div>
+
+          <div class="table-card">
+            <div class="table-header-bar">
+              <h3 class="font-serif">Sanctuary Portfolio</h3>
+              <button type="button" class="btn btn-primary btn-sm" onclick="window.adminApp.openPropertyModal()">+ New Property</button>
+            </div>
+            <div style="overflow-x: auto;">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Property Name</th>
+                    <th>Location</th>
+                    <th>Category</th>
+                    <th>Tariff</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="properties-table-body">
+                  <!-- Injected via admin.js -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tab: Properties -->
+        <section id="tab-properties" class="tab-panel hidden">
+          <div class="table-card">
+            <div class="table-header-bar">
+              <div class="flex items-center gap-2">
+                <input type="text" id="property-search" class="form-input" placeholder="Search by name, slug or state..." style="width: 280px; padding: 0.4rem 0.8rem; font-size: 0.85rem;">
+              </div>
+              <button type="button" id="btn-new-property" class="btn btn-primary btn-sm">+ New Property</button>
+            </div>
+            <div style="overflow-x: auto;">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Property Name</th>
+                    <th>Location</th>
+                    <th>Category</th>
+                    <th>Tariff</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="properties-table-body-full">
+                  <!-- Shared via admin.js -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tab: Rooms -->
+        <section id="tab-rooms" class="tab-panel hidden">
+          <div class="table-card">
+            <div class="table-header-bar">
+              <div class="flex items-center gap-2">
+                <h3 class="font-serif">Room Categories</h3>
+                <select id="rooms-filter-prop" class="form-select" style="width: 220px; padding: 0.4rem 0.7rem; font-size: 0.85rem;">
+                  <option value="">All Properties</option>
+                </select>
+              </div>
+              <button type="button" id="btn-new-room" class="btn btn-primary btn-sm">+ New Room</button>
+            </div>
+            <div style="overflow-x: auto;">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Room Name</th>
+                    <th>Property</th>
+                    <th>Occupancy</th>
+                    <th>Area (sq ft)</th>
+                    <th>Bedding</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="rooms-table-body">
+                  <!-- Injected via admin.js -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tab: Pricing & Plans -->
+        <section id="tab-pricing" class="tab-panel hidden">
+          <div class="table-card">
+            <div class="table-header-bar">
+              <div class="flex items-center gap-2">
+                <h3 class="font-serif">Pricing & Meal Plans</h3>
+                <select id="pricing-prop-select" class="form-select" style="width: 240px; padding: 0.4rem 0.7rem; font-size: 0.85rem;"></select>
+              </div>
+              <button type="button" id="btn-new-pricing" class="btn btn-primary btn-sm">+ Add Rate Plan</button>
+            </div>
+            <div style="overflow-x: auto;">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Room Category</th>
+                    <th>Plan Type</th>
+                    <th>Plan Name</th>
+                    <th>Base Price (INR)</th>
+                    <th>Tax %</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="pricing-table-body">
+                  <!-- Injected via admin.js -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tab: Media Library -->
+        <section id="tab-media" class="tab-panel hidden">
+          <div class="table-card">
+            <div class="table-header-bar" style="flex-wrap: wrap; gap: 0.75rem;">
+              <div class="flex items-center gap-2">
+                <h3 class="font-serif">Media Library</h3>
+                <select id="media-filter-prop" class="form-select" style="width: 210px; padding: 0.4rem 0.7rem; font-size: 0.85rem;">
+                  <option value="">All Properties</option>
+                </select>
+              </div>
+              <div class="flex items-center gap-2">
+                <select id="media-upload-prop" class="form-select" style="width: 210px; padding: 0.4rem 0.7rem; font-size: 0.85rem;"></select>
+                <input type="file" id="media-file-input" class="hidden" accept="image/*">
+                <button type="button" id="btn-upload-media" class="btn btn-primary btn-sm">Upload Image</button>
+              </div>
+            </div>
+            <div id="media-grid-container" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1rem; padding: 1.5rem;">
+              <!-- Injected via admin.js -->
+            </div>
+          </div>
+        </section>
+
+        <!-- Tab: Experiences & Dining -->
+        <section id="tab-experiences" class="tab-panel hidden">
+          <div class="editor-card">
+            <div class="flex items-center gap-2" style="justify-content: space-between; margin-bottom: 1.25rem; flex-wrap: wrap;">
+              <h3 class="font-serif">Four Pillars & Dining Curation</h3>
+              <select id="exp-prop-select" class="form-select" style="width: 260px; padding: 0.45rem 0.8rem;"></select>
+            </div>
+
+            <div class="subtab-bar">
+              <button type="button" class="subtab-btn active" data-subtab-group="exp" data-subtab="pillars">Four Pillars (Stay / Explore / Learn / Celebrate)</button>
+              <button type="button" class="subtab-btn" data-subtab-group="exp" data-subtab="dining">Dining & Culinary</button>
+            </div>
+
+            <div id="subpanel-exp-pillars">
+              <form id="form-experiences">
+                <div id="pillars-editor-container"></div>
+                <button type="submit" class="btn btn-primary">Save Four Pillars & Sync</button>
+              </form>
+            </div>
+
+            <div id="subpanel-exp-dining" class="hidden">
+              <form id="form-dining">
+                <div class="form-group">
+                  <label class="form-label">Dining Overview</label>
+                  <textarea id="dining-desc" class="form-textarea"></textarea>
+                </div>
+                <div class="two-col-grid">
+                  <div class="form-group">
+                    <label class="form-label">Available Meal Plans (comma-separated, e.g. EP, CP, MAP, AP)</label>
+                    <input type="text" id="dining-plans" class="form-input">
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">Dietary Accommodations (comma-separated)</label>
+                    <input type="text" id="dining-dietary" class="form-input">
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Special Culinary Experiences (comma-separated)</label>
+                  <input type="text" id="dining-special" class="form-input">
+                </div>
+                <button type="submit" class="btn btn-primary">Save Dining Details</button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tab: Travel & Reviews -->
+        <section id="tab-travel" class="tab-panel hidden">
+          <div class="editor-card">
+            <div class="flex items-center gap-2" style="justify-content: space-between; margin-bottom: 1.25rem; flex-wrap: wrap;">
+              <h3 class="font-serif">Travel Advisories & Guest Testimonials</h3>
+              <select id="travel-prop-select" class="form-select" style="width: 260px; padding: 0.45rem 0.8rem;"></select>
+            </div>
+
+            <div class="subtab-bar">
+              <button type="button" class="subtab-btn active" data-subtab-group="travel" data-subtab="info">Travel & Permits</button>
+              <button type="button" class="subtab-btn" data-subtab-group="travel" data-subtab="reviews">Guest Reviews</button>
+            </div>
+
+            <div id="subpanel-travel-info">
+              <form id="form-travel">
+                <div class="form-group">
+                  <label class="form-label">Location & Access Description</label>
+                  <textarea id="travel-loc-desc" class="form-textarea"></textarea>
+                </div>
+                <div class="two-col-grid">
+                  <div class="form-group">
+                    <label class="form-label">Vehicle Advisory</label>
+                    <input type="text" id="travel-vehicle" class="form-input" placeholder="e.g. Accessible via standard sedan.">
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">Permit Required?</label>
+                    <select id="travel-permit-req" class="form-select">
+                      <option value="false">No Permit Required</option>
+                      <option value="true">Permit Required (ILP / PAP)</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Permit Details (if applicable)</label>
+                  <textarea id="travel-permit-details" class="form-textarea" placeholder="Leave blank if no permit is required."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Save Travel Information</button>
+              </form>
+            </div>
+
+            <div id="subpanel-travel-reviews" class="hidden">
+              <div id="reviews-list-container" style="margin-bottom: 1.5rem;"></div>
+              <form id="form-add-review" class="pillar-edit-box">
+                <h4 class="font-serif" style="margin-bottom: 1rem;">Add Guest Testimonial</h4>
+                <div class="two-col-grid">
+                  <div class="form-group">
+                    <label class="form-label">Guest Name</label>
+                    <input type="text" id="rev-guest" class="form-input" placeholder="e.g. Rohan M." required>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">Rating</label>
+                    <input type="text" id="rev-rating" class="form-input" value="5/5" required>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Review Quote</label>
+                  <textarea id="rev-text" class="form-textarea" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-sm">Add & Sync Testimonial</button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tab: Amenities, Policies & FAQs -->
+        <section id="tab-policies" class="tab-panel hidden">
+          <div class="editor-card">
+            <div class="subtab-bar">
+              <button type="button" class="subtab-btn active" data-subtab-group="pol" data-subtab="policies">Booking Policies</button>
+              <button type="button" class="subtab-btn" data-subtab-group="pol" data-subtab="faqs">Global FAQs</button>
+              <button type="button" class="subtab-btn" data-subtab-group="pol" data-subtab="amenities">Master Amenities</button>
+            </div>
+
+            <!-- Policies -->
+            <div id="subpanel-pol-policies">
+              <div id="policies-list-container"></div>
+              <form id="form-add-policy" class="pillar-edit-box">
+                <h4 class="font-serif" style="margin-bottom: 0.75rem;">Add Policy</h4>
+                <div class="two-col-grid">
+                  <div class="form-group">
+                    <label class="form-label">Policy Title</label>
+                    <input type="text" id="pol-title" class="form-input" placeholder="e.g. Pet Policy" required>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">Type Key</label>
+                    <input type="text" id="pol-type" class="form-input" placeholder="e.g. pets" required>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Policy Text</label>
+                  <textarea id="pol-content" class="form-textarea" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-sm">Add Policy</button>
+              </form>
+            </div>
+
+            <!-- FAQs -->
+            <div id="subpanel-pol-faqs" class="hidden">
+              <div id="faqs-list-container"></div>
+              <form id="form-add-faq" class="pillar-edit-box">
+                <h4 class="font-serif" style="margin-bottom: 0.75rem;">Add FAQ</h4>
+                <div class="two-col-grid">
+                  <div class="form-group">
+                    <label class="form-label">Question</label>
+                    <input type="text" id="faq-question" class="form-input" required>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">Category</label>
+                    <input type="text" id="faq-category" class="form-input" value="booking" required>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Answer</label>
+                  <textarea id="faq-answer" class="form-textarea" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-sm">Add FAQ</button>
+              </form>
+            </div>
+
+            <!-- Amenities -->
+            <div id="subpanel-pol-amenities" class="hidden">
+              <div id="amenities-list-container" style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.25rem;"></div>
+              <form id="form-add-amenity" class="pillar-edit-box">
+                <h4 class="font-serif" style="margin-bottom: 0.75rem;">Add Master Amenity</h4>
+                <div class="two-col-grid">
+                  <div class="form-group">
+                    <label class="form-label">Amenity Name</label>
+                    <input type="text" id="amenity-name" class="form-input" placeholder="e.g. Heated Plunge Pool" required>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">Category</label>
+                    <input type="text" id="amenity-category" class="form-input" value="general" required>
+                  </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-sm">Add Amenity</button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tab: SEO & Website Settings -->
+        <section id="tab-settings" class="tab-panel hidden">
+          <div class="editor-card">
+            <div class="subtab-bar">
+              <button type="button" class="subtab-btn active" data-subtab-group="cfg" data-subtab="website">Website Settings</button>
+              <button type="button" class="subtab-btn" data-subtab-group="cfg" data-subtab="seo">SEO Metadata</button>
+            </div>
+
+            <div id="subpanel-cfg-website">
+              <form id="form-settings">
+                <div class="two-col-grid">
+                  <div class="form-group">
+                    <label class="form-label">Brand Name</label>
+                    <input type="text" id="set-brand" class="form-input" required>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">Tagline</label>
+                    <input type="text" id="set-tagline" class="form-input" required>
+                  </div>
+                </div>
+                <div class="two-col-grid">
+                  <div class="form-group">
+                    <label class="form-label">Official WhatsApp Number</label>
+                    <input type="text" id="set-whatsapp" class="form-input" required>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">Official Enquiry Email</label>
+                    <input type="email" id="set-email" class="form-input" required>
+                  </div>
+                </div>
+                <div class="two-col-grid">
+                  <div class="form-group">
+                    <label class="form-label">Corporate Email</label>
+                    <input type="email" id="set-corp-email" class="form-input">
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">Partner Email</label>
+                    <input type="email" id="set-partner-email" class="form-input">
+                  </div>
+                </div>
+                <div class="two-col-grid">
+                  <div class="form-group">
+                    <label class="form-label">Instagram URL</label>
+                    <input type="url" id="set-ig" class="form-input">
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">YouTube URL</label>
+                    <input type="url" id="set-yt" class="form-input">
+                  </div>
+                </div>
+                <button type="submit" class="btn btn-primary">Save Website Settings</button>
+              </form>
+            </div>
+
+            <div id="subpanel-cfg-seo" class="hidden">
+              <div class="form-group">
+                <label class="form-label">Select Page / Property</label>
+                <select id="seo-page-select" class="form-select" style="max-width: 320px;"></select>
+              </div>
+              <form id="form-seo">
+                <div class="form-group">
+                  <label class="form-label">Meta Title</label>
+                  <input type="text" id="seo-title" class="form-input" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Meta Description</label>
+                  <textarea id="seo-desc" class="form-textarea" required></textarea>
+                </div>
+                <div class="two-col-grid">
+                  <div class="form-group">
+                    <label class="form-label">Canonical URL</label>
+                    <input type="url" id="seo-canonical" class="form-input" required>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">OG Image Path</label>
+                    <input type="text" id="seo-og-img" class="form-input">
+                  </div>
+                </div>
+                <button type="submit" class="btn btn-primary">Save SEO Metadata</button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tab: Publishing Centre -->
+        <section id="tab-publish" class="tab-panel hidden">
+          <div class="table-card" style="padding: 1.5rem; margin-bottom: 1.5rem;">
+            <h3 class="font-serif" style="margin-bottom: 1rem;">Git Repository & Deployment Status</h3>
+            <div class="three-col-grid" style="margin-bottom: 1.5rem;">
+              <div style="background: rgba(0,0,0,0.2); padding: 1rem; border-radius: 4px; border: 1px solid var(--ivory-faint);">
+                <div style="font-size: 0.75rem; text-transform: uppercase; color: var(--ivory-dim);">Current Working Branch</div>
+                <div id="git-branch-badge" style="font-size: 1.1rem; font-weight: 600; color: var(--copper); margin-top: 0.25rem;">feature/itw-github-cms</div>
+              </div>
+              <div style="background: rgba(0,0,0,0.2); padding: 1rem; border-radius: 4px; border: 1px solid var(--ivory-faint);">
+                <div style="font-size: 0.75rem; text-transform: uppercase; color: var(--ivory-dim);">Latest Commit HEAD</div>
+                <div id="git-head-summary" style="font-size: 0.9rem; font-weight: 500; margin-top: 0.25rem;">—</div>
+              </div>
+              <div style="background: rgba(0,0,0,0.2); padding: 1rem; border-radius: 4px; border: 1px solid var(--ivory-faint);">
+                <div style="font-size: 0.75rem; text-transform: uppercase; color: var(--ivory-dim);">Working Tree State</div>
+                <div id="git-status-summary" style="font-size: 0.9rem; font-weight: 500; margin-top: 0.25rem;">Checking status...</div>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+              <button type="button" id="btn-run-validation" class="btn btn-secondary">Run Validation Suite (376 Routes)</button>
+              <button type="button" id="btn-refresh-diff" class="btn btn-secondary">Refresh Change Summary</button>
+              <button type="button" id="btn-open-publish" class="btn btn-primary">Publish Approved Changes</button>
+            </div>
+          </div>
+
+          <div class="two-col-grid" style="margin-bottom: 1.5rem;">
+            <div class="table-card" style="padding: 1.5rem; margin-bottom: 0;">
+              <h4 class="font-serif" style="margin-bottom: 0.75rem;">Pending Change Summary (Git Diff)</h4>
+              <pre id="git-diff-output" class="diff-preview-box">Loading repository diff...</pre>
+            </div>
+            <div class="table-card" style="padding: 1.5rem; margin-bottom: 0;">
+              <h4 class="font-serif" style="margin-bottom: 0.75rem;">Recent Revision History</h4>
+              <div id="git-history-list" style="max-height: 240px; overflow-y: auto; font-size: 0.82rem;"></div>
+            </div>
+          </div>
+
+          <div class="table-card" style="padding: 1.5rem;">
+            <h4 class="font-serif" style="margin-bottom: 0.75rem;">Validation Console Output</h4>
+            <pre id="validation-output" style="background: #090d0b; border: 1px solid var(--ivory-faint); border-radius: 4px; padding: 1rem; color: #a3e635; font-family: monospace; font-size: 0.8rem; height: 220px; overflow-y: auto;">Click "Run Validation Suite" to verify content integrity...</pre>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- ========================================================================
+       PROPERTY MODAL (CREATE / EDIT + DRAFT WORKFLOW)
+       ======================================================================== -->
+  <div id="property-modal" class="modal-overlay">
+    <div class="modal-container" style="max-width: 780px;">
+      <div class="modal-header">
+        <div>
+          <h3 id="property-modal-title" class="font-serif">Edit Property</h3>
+          <span id="prop-draft-banner" class="status-badge draft-pending hidden" style="margin-left: 0; margin-top: 0.25rem;">Active Local Draft</span>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm btn-close-modal">✕</button>
+      </div>
+      <form id="property-form">
+        <div class="modal-body">
+          <div class="two-col-grid">
+            <div class="form-group">
+              <label class="form-label">Property Name</label>
+              <input type="text" id="prop-name" class="form-input" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Slug</label>
+              <input type="text" id="prop-slug" class="form-input" required>
+            </div>
+          </div>
+
+          <div class="three-col-grid">
+            <div class="form-group">
+              <label class="form-label">State / Region</label>
+              <select id="prop-dest" class="form-select">
+                <option value="Uttarakhand">Uttarakhand</option>
+                <option value="Himachal Pradesh">Himachal Pradesh</option>
+                <option value="Ladakh">Ladakh</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Location</label>
+              <input type="text" id="prop-loc" class="form-input" placeholder="e.g. Horrawala, Dehradun" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Category</label>
+              <input type="text" id="prop-cat" class="form-input" placeholder="e.g. Farm Stay" required>
+            </div>
+          </div>
+
+          <div class="three-col-grid">
+            <div class="form-group">
+              <label class="form-label">Starting Tariff</label>
+              <input type="text" id="prop-price" class="form-input" placeholder="By Enquiry">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Latitude</label>
+              <input type="number" step="any" id="prop-lat" class="form-input" placeholder="30.3165">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Longitude</label>
+              <input type="number" step="any" id="prop-lon" class="form-input" placeholder="78.0322">
+            </div>
+          </div>
+
+          <div class="two-col-grid">
+            <div class="form-group">
+              <label class="form-label">Hero Image URL</label>
+              <input type="text" id="prop-hero" class="form-input" placeholder="./properties/slug/hero.webp">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Publication Status</label>
+              <select id="prop-status" class="form-select">
+                <option value="published">Published</option>
+                <option value="draft">Draft</option>
+                <option value="archived">Archived</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Short Quote / Tagline</label>
+            <input type="text" id="prop-quote" class="form-input">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Detailed Story / About</label>
+            <textarea id="prop-about" class="form-textarea"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Location Description</label>
+            <input type="text" id="prop-loc-desc" class="form-input">
+          </div>
+
+          <div class="two-col-grid">
+            <div class="form-group">
+              <label class="form-label">Amenities (comma-separated)</label>
+              <textarea id="prop-amenities" class="form-textarea" style="min-height: 68px;"></textarea>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Experiences (comma-separated)</label>
+              <textarea id="prop-experiences" class="form-textarea" style="min-height: 68px;"></textarea>
+            </div>
+          </div>
+
+          <div class="two-col-grid">
+            <div class="form-group">
+              <label class="form-label">Nearby Attractions (comma-separated)</label>
+              <textarea id="prop-nearby" class="form-textarea" style="min-height: 68px;"></textarea>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Guest Services (comma-separated)</label>
+              <textarea id="prop-services" class="form-textarea" style="min-height: 68px;"></textarea>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Gallery Image Paths (one per line)</label>
+            <textarea id="prop-gallery" class="form-textarea" style="min-height: 85px; font-family: monospace; font-size: 0.8rem;"></textarea>
+          </div>
+        </div>
+        <div class="modal-footer" style="flex-wrap: wrap; justify-content: space-between;">
+          <div class="flex gap-2">
+            <button type="button" id="btn-discard-draft" class="btn btn-danger btn-sm hidden">Discard Draft</button>
+            <button type="button" id="btn-preview-draft" class="btn btn-outline btn-sm">Preview</button>
+          </div>
+          <div class="flex gap-2">
+            <button type="button" class="btn btn-secondary btn-close-modal">Cancel</button>
+            <button type="button" id="btn-save-draft" class="btn btn-secondary">Save as Draft</button>
+            <button type="submit" class="btn btn-primary">Save & Sync</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       DRAFT PREVIEW MODAL
+       ======================================================================== -->
+  <div id="draft-preview-modal" class="modal-overlay">
+    <div class="modal-container" style="max-width: 720px;">
+      <div class="modal-header">
+        <h3 class="font-serif">Sanctuary Content Preview</h3>
+        <button type="button" class="btn btn-secondary btn-sm btn-close-modal">✕</button>
+      </div>
+      <div class="modal-body" id="draft-preview-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary btn-close-modal">Close Preview</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       ROOM MODAL (CREATE / EDIT)
+       ======================================================================== -->
+  <div id="room-modal" class="modal-overlay">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3 id="room-modal-title" class="font-serif">Edit Room Category</h3>
+        <button type="button" class="btn btn-secondary btn-sm btn-close-modal">✕</button>
+      </div>
+      <form id="room-form">
+        <input type="hidden" id="room-id">
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label">Associated Property</label>
+            <select id="room-prop-select" class="form-select" required></select>
+          </div>
+
+          <div class="two-col-grid">
+            <div class="form-group">
+              <label class="form-label">Room Category Name</label>
+              <input type="text" id="room-name" class="form-input" placeholder="e.g. Luxury Foothills Villa" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Slug</label>
+              <input type="text" id="room-slug" class="form-input" placeholder="e.g. luxury-foothills-villa" required>
+            </div>
+          </div>
+
+          <div class="three-col-grid">
+            <div class="form-group">
+              <label class="form-label">Standard Guests</label>
+              <input type="number" id="room-occ-std" class="form-input" value="2" min="1" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Max Occupancy</label>
+              <input type="number" id="room-occ-max" class="form-input" value="4" min="1" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Area (sq ft)</label>
+              <input type="number" id="room-area" class="form-input" placeholder="e.g. 750">
+            </div>
+          </div>
+
+          <div class="two-col-grid">
+            <div class="form-group">
+              <label class="form-label">Room Type</label>
+              <input type="text" id="room-type" class="form-input" value="Suite">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Units Count</label>
+              <input type="number" id="room-units" class="form-input" value="1" min="1">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Room Image Path</label>
+            <input type="text" id="room-img" class="form-input" placeholder="./properties/slug/room.webp">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Bedding Configuration</label>
+            <input type="text" id="room-bed" class="form-input" placeholder="e.g. 1 King Bed + 1 Rollaway Option">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Ensuite Bathroom Details</label>
+            <input type="text" id="room-bath" class="form-input" placeholder="e.g. Private bath with rain shower & soaking tub">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Heating & Climate Control</label>
+            <input type="text" id="room-heat" class="form-input" placeholder="e.g. Bukhari fireplace & electric radiant heater">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Inclusions</label>
+            <input type="text" id="room-inclusions" class="form-input" placeholder="e.g. Organic Breakfast, Farm Tour">
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary btn-close-modal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Room Details</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       PRICING MODAL (CREATE / EDIT)
+       ======================================================================== -->
+  <div id="pricing-modal" class="modal-overlay">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3 id="pricing-modal-title" class="font-serif">Edit Rate Plan</h3>
+        <button type="button" class="btn btn-secondary btn-sm btn-close-modal">✕</button>
+      </div>
+      <form id="pricing-form">
+        <input type="hidden" id="price-id">
+        <div class="modal-body">
+          <div class="two-col-grid">
+            <div class="form-group">
+              <label class="form-label">Room Category</label>
+              <select id="price-room-select" class="form-select" required></select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Plan Type</label>
+              <select id="price-plan-type" class="form-select" required>
+                <option value="EP">EP — Room Only</option>
+                <option value="CP">CP — Bed & Breakfast</option>
+                <option value="MAP">MAP — Breakfast & Dinner</option>
+                <option value="AP">AP — All Meals</option>
+                <option value="CUSTOM">CUSTOM</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Plan Display Name</label>
+            <input type="text" id="price-plan-name" class="form-input" placeholder="e.g. Continental Plan (Bed & Breakfast)" required>
+          </div>
+
+          <div class="three-col-grid">
+            <div class="form-group">
+              <label class="form-label">Base Price (INR, blank = By Enquiry)</label>
+              <input type="number" id="price-base" class="form-input" min="0" placeholder="By Enquiry">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Extra Person (INR)</label>
+              <input type="number" id="price-extra-person" class="form-input" min="0" value="0">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Tax %</label>
+              <input type="number" step="0.5" id="price-tax" class="form-input" min="0" value="18">
+            </div>
+          </div>
+
+          <div class="two-col-grid">
+            <div class="form-group">
+              <label class="form-label">Pricing Model</label>
+              <select id="price-model" class="form-select">
+                <option value="per_room">Per Room</option>
+                <option value="per_person">Per Person</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Status</label>
+              <select id="price-active" class="form-select">
+                <option value="true">Active</option>
+                <option value="false">Inactive</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary btn-close-modal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Rate Plan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       PUBLISH CONFIRMATION MODAL
+       ======================================================================== -->
+  <div id="publish-modal" class="modal-overlay">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3 class="font-serif">Confirm Content Publication</h3>
+        <button type="button" class="btn btn-secondary btn-sm btn-close-modal">✕</button>
+      </div>
+      <form id="form-publish">
+        <div class="modal-body">
+          <p style="color: var(--ivory-dim); font-size: 0.9rem; margin-bottom: 1.25rem;">
+            Publishing will synchronize content, run static page generation, validate route integrity, and create a Git commit on your local branch.
+          </p>
+
+          <div class="form-group">
+            <label class="form-label">Git Commit Message</label>
+            <input type="text" id="publish-commit-msg" class="form-input" value="content(cms): update sanctuary content via Local Admin" required>
+          </div>
+
+          <div class="form-group" style="margin-top: 1.5rem;">
+            <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+              <input type="checkbox" id="publish-push-checkbox" style="width: 16px; height: 16px;">
+              <span>Also push to remote origin branch (Requires active internet & Git credentials)</span>
+            </label>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary btn-close-modal">Cancel</button>
+          <button type="submit" id="btn-confirm-publish" class="btn btn-primary">Confirm & Publish</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Application Logic -->
+  <script type="module" src="./admin.js"></script>
+</body>
+</html>

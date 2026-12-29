@@ -1,0 +1,50 @@
+[
+  {
+    "id": "exp-frontier-camp-stay",
+    "propertySlug": "frontier-camp",
+    "pillar": "stay",
+    "title": "Geodesic Glamping Domes on the Shyok",
+    "description": "Insulated luxury domes with traditional floor seating, riverstone pathways, and Bukhari heating beside an organic apricot orchard.",
+    "image": "./properties/frontier-camp/luxury-glamping-tent-interior.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 1,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-frontier-camp-explore",
+    "propertySlug": "frontier-camp",
+    "pillar": "explore",
+    "title": "Balti Border Outposts & Canyon Trails",
+    "description": "Shyok riverbed trails, cycling toward Northern frontier border outposts, Turtuk monastery hikes, and Yagshoor fort exploration.",
+    "image": "./properties/frontier-camp/camp-marigold-pathway.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 2,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-frontier-camp-learn",
+    "propertySlug": "frontier-camp",
+    "pillar": "learn",
+    "title": "Balti Culinary Curation & Cultural Walks",
+    "description": "Balti culinary curation, village historical walks with native translation guides, and visits to the historic Turtuk museum.",
+    "image": "./properties/frontier-camp/turtuk-camp-hospitality.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 3,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-frontier-camp-celebrate",
+    "propertySlug": "frontier-camp",
+    "pillar": "celebrate",
+    "title": "Balti Majlis Gatherings & Riverfront Bonfires",
+    "description": "Evenings in the traditional Balti Majlis communal lounge on low floor carpets, riverfront stargazing decks, and fireside storytelling.",
+    "image": "./properties/frontier-camp/balti-majlis-communal-lounge.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 4,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  }
+]

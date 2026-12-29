@@ -1,0 +1,65 @@
+{
+  "id": "prop-luxury-farm-stay",
+  "slug": "luxury-farm-stay",
+  "name": "ITW Luxury Farm Stay",
+  "destination": "Uttarakhand",
+  "location": "Horrawala, Dehradun",
+  "category": "Farm Stay",
+  "coordinates": {
+    "latitude": 30.3165,
+    "longitude": 78.0322
+  },
+  "heroImage": "./properties/luxury-farm-stay/hero.webp",
+  "gallery": [
+    "./properties/luxury-farm-stay/pool-villa-loungers.webp",
+    "./properties/luxury-farm-stay/stone-cottage-porch.webp",
+    "./properties/luxury-farm-stay/veranda-coffee-terrace.webp",
+    "./properties/luxury-farm-stay/estate-twilight-villa.webp",
+    "./properties/luxury-farm-stay/teak-bedroom-suite.webp",
+    "./properties/luxury-farm-stay/duplex-loft-suite.webp",
+    "./properties/luxury-farm-stay/attic-mezzanine-room.webp",
+    "./properties/luxury-farm-stay/bedroom-garden-view.webp",
+    "./properties/luxury-farm-stay/evening-bbq-bonfire.webp"
+  ],
+  "quote": "A private agricultural oasis nestled in the foothills of Dehradun.",
+  "about": "A private luxury farm stay featuring an exclusive villa, outdoor pool, private fruit orchards, and lush landscaped gardens. Dwell in absolute seclusion surrounded by seasonal harvest fields, where still morning air meets luxury living.",
+  "amenities": [
+    "Villa Access",
+    "Private Pool",
+    "Organic Farms",
+    "Personal Chef",
+    "Wi-Fi Access",
+    "Lawn Lounge",
+    "Bukhari Fireplace",
+    "Heritage Orchard Access"
+  ],
+  "experiences": [
+    "Farm-to-Table Dining",
+    "Fruit Harvesting",
+    "Foothills Cycling",
+    "Private Yoga Sessions",
+    "Traditional Cooking Class"
+  ],
+  "locationDescription": "Horrawala, Dehradun, Uttarakhand. Situated on a private agricultural estate.",
+  "nearbyAttractions": [
+    "Robber's Cave",
+    "Forest Research Institute",
+    "Sahastradhara Springs",
+    "Mindrolling Monastery"
+  ],
+  "services": [
+    "Airport Transfers",
+    "Private Cabs",
+    "Local Food Experiences",
+    "Chef-led Baking Sessions",
+    "Village Walks",
+    "Celebration Planning",
+    "Private Sommelier"
+  ],
+  "startingPrice": "By Enquiry",
+  "status": "published",
+  "sortOrder": 1,
+  "verificationStatus": "PRESENT IN WEBSITE",
+  "createdAt": "2026-11-29T07:16:18.715Z",
+  "updatedAt": "2026-11-29T07:16:18.715Z"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "prop-mountain-homestay",
+  "slug": "mountain-homestay",
+  "name": "ITW Mountain Homestay",
+  "destination": "Himachal Pradesh",
+  "location": "Keylong",
+  "category": "Homestay",
+  "coordinates": {
+    "latitude": 32.5714,
+    "longitude": 77.0301
+  },
+  "heroImage": "./properties/mountain-homestay/hero.webp",
+  "gallery": [
+    "./properties/mountain-homestay/garden-cafe-canopy.webp",
+    "./properties/mountain-homestay/rooftop-terrace-panoramic.webp",
+    "./properties/mountain-homestay/valley-view-balcony.webp",
+    "./properties/mountain-homestay/lahauli-attic-bedroom.webp",
+    "./properties/mountain-homestay/homestay-pine-lounge.webp",
+    "./properties/mountain-homestay/deluxe-bedroom-suite.webp"
+  ],
+  "quote": "Authentic Himalayan lifestyle facing the Kardang Monastery.",
+  "about": "Authentic Himalayan hospitality with panoramic mountain views. Experience Lahauli warmth, home-cooked local meals, and rooms looking directly out over the Kardang Monastery Ridge. A home deep in the mountains.",
+  "amenities": [
+    "Monastery Views",
+    "Traditional Bukhari Heater",
+    "Lahauli Home Kitchen",
+    "Library",
+    "Warm Blankets",
+    "Tea Room",
+    "Rooftop Terrace"
+  ],
+  "experiences": [
+    "Monastery Walk",
+    "Weaving Workshops",
+    "Traditional Tea Curation",
+    "Glacier Hikes",
+    "Lahauli Language Intro"
+  ],
+  "locationDescription": "Keylong, Lahaul Valley, Himachal Pradesh. Set overlooking the Kardang Monastery.",
+  "nearbyAttractions": [
+    "Kardang Monastery",
+    "Shashur Monastery",
+    "Tandi Confluence",
+    "Tayul Monastery"
+  ],
+  "services": [
+    "Airport Transfers",
+    "Bus Assistance",
+    "Local Food Experiences",
+    "Photography Tours",
+    "Village Walks",
+    "Prayer Flags Workshop"
+  ],
+  "startingPrice": "By Enquiry",
+  "status": "published",
+  "sortOrder": 3,
+  "verificationStatus": "PRESENT IN WEBSITE",
+  "createdAt": "2026-11-29T07:16:18.715Z",
+  "updatedAt": "2026-11-29T07:16:18.715Z"
+}

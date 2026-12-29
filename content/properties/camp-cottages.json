@@ -1,0 +1,64 @@
+{
+  "id": "prop-camp-cottages",
+  "slug": "camp-cottages",
+  "name": "ITW Camp & Cottages",
+  "destination": "Himachal Pradesh",
+  "location": "Jispa",
+  "category": "Camp & Cottages",
+  "coordinates": {
+    "latitude": 32.6285,
+    "longitude": 77.1896
+  },
+  "heroImage": "./properties/camp-cottages/hero.webp",
+  "gallery": [
+    "./properties/camp-cottages/snow-peaks-mountain-chalets.webp",
+    "./properties/camp-cottages/red-chalets-prayer-flags.webp",
+    "./properties/camp-cottages/chalets-lawn-guests.webp",
+    "./properties/camp-cottages/deluxe-timber-suite.webp",
+    "./properties/camp-cottages/cottage-stone-bedroom.webp",
+    "./properties/camp-cottages/blue-chalets-alpine-lawn.webp",
+    "./properties/camp-cottages/pine-cottage-bedroom.webp",
+    "./properties/camp-cottages/baralacha-pass-travelers.webp",
+    "./properties/camp-cottages/illuminated-chalets-night.webp"
+  ],
+  "quote": "Sleep beside the rushing Bhaga River on the Manali-Leh Highway.",
+  "about": "Luxury camps and mountain cottages surrounded by the majestic Himalayas. Wake up to raw granite peaks, roaring glacial streams, and high-altitude wilderness, with warm hospitality in the cold desert.",
+  "amenities": [
+    "Riverside Deck",
+    "Heated Tents",
+    "Local Himachali Buffet",
+    "Hot Running Water",
+    "Star Gazing Telescopes",
+    "Cozy Fire Pit",
+    "Alpine Library"
+  ],
+  "experiences": [
+    "Bhaga River Treks",
+    "High-Altitude Stargazing",
+    "Angling",
+    "Local Village Curation",
+    "Glacier Trail Hike"
+  ],
+  "locationDescription": "Jispa, Lahaul Valley, Himachal Pradesh. Located on the banks of the Bhaga River.",
+  "nearbyAttractions": [
+    "Suraj Tal Lake",
+    "Baralacha La Pass",
+    "Keylong Monastery",
+    "Deepak Tal Lake"
+  ],
+  "services": [
+    "Airport Transfers",
+    "Private Cabs",
+    "Guided Treks",
+    "Hiking Trails",
+    "Camping",
+    "Bonfire",
+    "Motorcycle Servicing Guide"
+  ],
+  "startingPrice": "By Enquiry",
+  "status": "published",
+  "sortOrder": 2,
+  "verificationStatus": "PRESENT IN WEBSITE",
+  "createdAt": "2026-11-29T07:16:18.715Z",
+  "updatedAt": "2026-11-29T07:16:18.715Z"
+}

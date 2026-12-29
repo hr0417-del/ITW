@@ -1,0 +1,366 @@
+[
+  {
+    "id": "amenity-villa-access",
+    "name": "Villa Access",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 1
+  },
+  {
+    "id": "amenity-private-pool",
+    "name": "Private Pool",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 2
+  },
+  {
+    "id": "amenity-organic-farms",
+    "name": "Organic Farms",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 3
+  },
+  {
+    "id": "amenity-personal-chef",
+    "name": "Personal Chef",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 4
+  },
+  {
+    "id": "amenity-wi-fi-access",
+    "name": "Wi-Fi Access",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 5
+  },
+  {
+    "id": "amenity-lawn-lounge",
+    "name": "Lawn Lounge",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 6
+  },
+  {
+    "id": "amenity-bukhari-fireplace",
+    "name": "Bukhari Fireplace",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 7
+  },
+  {
+    "id": "amenity-heritage-orchard-access",
+    "name": "Heritage Orchard Access",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 8
+  },
+  {
+    "id": "amenity-riverside-deck",
+    "name": "Riverside Deck",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 9
+  },
+  {
+    "id": "amenity-heated-tents",
+    "name": "Heated Tents",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 10
+  },
+  {
+    "id": "amenity-local-himachali-buffet",
+    "name": "Local Himachali Buffet",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 11
+  },
+  {
+    "id": "amenity-hot-running-water",
+    "name": "Hot Running Water",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 12
+  },
+  {
+    "id": "amenity-star-gazing-telescopes",
+    "name": "Star Gazing Telescopes",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 13
+  },
+  {
+    "id": "amenity-cozy-fire-pit",
+    "name": "Cozy Fire Pit",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 14
+  },
+  {
+    "id": "amenity-alpine-library",
+    "name": "Alpine Library",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 15
+  },
+  {
+    "id": "amenity-monastery-views",
+    "name": "Monastery Views",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 16
+  },
+  {
+    "id": "amenity-traditional-bukhari-heater",
+    "name": "Traditional Bukhari Heater",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 17
+  },
+  {
+    "id": "amenity-lahauli-home-kitchen",
+    "name": "Lahauli Home Kitchen",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 18
+  },
+  {
+    "id": "amenity-library",
+    "name": "Library",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 19
+  },
+  {
+    "id": "amenity-warm-blankets",
+    "name": "Warm Blankets",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 20
+  },
+  {
+    "id": "amenity-tea-room",
+    "name": "Tea Room",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 21
+  },
+  {
+    "id": "amenity-rooftop-terrace",
+    "name": "Rooftop Terrace",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 22
+  },
+  {
+    "id": "amenity-private-balcony",
+    "name": "Private Balcony",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 23
+  },
+  {
+    "id": "amenity-cedar-wood-interiors",
+    "name": "Cedar Wood Interiors",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 24
+  },
+  {
+    "id": "amenity-local-himachali-kitchen",
+    "name": "Local Himachali Kitchen",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 25
+  },
+  {
+    "id": "amenity-hammock-area",
+    "name": "Hammock Area",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 26
+  },
+  {
+    "id": "amenity-fireplace",
+    "name": "Fireplace",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 27
+  },
+  {
+    "id": "amenity-private-jacuzzi",
+    "name": "Private Jacuzzi",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 28
+  },
+  {
+    "id": "amenity-panoramic-deck",
+    "name": "Panoramic Deck",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 29
+  },
+  {
+    "id": "amenity-cedar-wood-bathtub",
+    "name": "Cedar Wood Bathtub",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 30
+  },
+  {
+    "id": "amenity-minibar",
+    "name": "Minibar",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 31
+  },
+  {
+    "id": "amenity-ambient-light-system",
+    "name": "Ambient Light System",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 32
+  },
+  {
+    "id": "amenity-insulated-glamping-dome",
+    "name": "Insulated Glamping Dome",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 33
+  },
+  {
+    "id": "amenity-riverfront-seating",
+    "name": "Riverfront Seating",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 34
+  },
+  {
+    "id": "amenity-organic-apricot-garden-access",
+    "name": "Organic Apricot Garden Access",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 35
+  },
+  {
+    "id": "amenity-himalayan-herbal-baths",
+    "name": "Himalayan Herbal Baths",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 36
+  },
+  {
+    "id": "amenity-star-gazing-deck",
+    "name": "Star Gazing Deck",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 37
+  },
+  {
+    "id": "amenity-traditional-floor-seating",
+    "name": "Traditional Floor Seating",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 38
+  },
+  {
+    "id": "amenity-bukhari-heaters",
+    "name": "Bukhari Heaters",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 39
+  },
+  {
+    "id": "amenity-wood-fireplace",
+    "name": "Wood Fireplace",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 40
+  },
+  {
+    "id": "amenity-stargazing-deck",
+    "name": "Stargazing Deck",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 41
+  },
+  {
+    "id": "amenity-local-garhwali-buffet",
+    "name": "Local Garhwali Buffet",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 42
+  },
+  {
+    "id": "amenity-hot-showers",
+    "name": "Hot Showers",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 43
+  },
+  {
+    "id": "amenity-nature-trails",
+    "name": "Nature Trails",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 44
+  },
+  {
+    "id": "amenity-trekking-gear-provision",
+    "name": "Trekking Gear Provision",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 45
+  },
+  {
+    "id": "amenity-insulated-camps",
+    "name": "Insulated Camps",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 46
+  },
+  {
+    "id": "amenity-woodfire-pit",
+    "name": "Woodfire Pit",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 47
+  },
+  {
+    "id": "amenity-hot-herbal-teas",
+    "name": "Hot Herbal Teas",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 48
+  },
+  {
+    "id": "amenity-warm-bedding",
+    "name": "Warm Bedding",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 49
+  },
+  {
+    "id": "amenity-cozy-mud-room",
+    "name": "Cozy Mud Room",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 50
+  },
+  {
+    "id": "amenity-outdoor-hammocks",
+    "name": "Outdoor Hammocks",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 51
+  },
+  {
+    "id": "amenity-shower-blocks",
+    "name": "Shower Blocks",
+    "category": "general",
+    "isGlobal": true,
+    "sortOrder": 52
+  }
+]

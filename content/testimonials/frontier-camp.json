@@ -1,0 +1,22 @@
+[
+  {
+    "id": "test-frontier-camp-1",
+    "propertySlug": "frontier-camp",
+    "guestName": "Pritam D.",
+    "reviewText": "Glamping in a dome facing the Shyok River was amazing. Balti dinners were fantastic.",
+    "rating": "5/5",
+    "isFeatured": true,
+    "sortOrder": 1,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "test-frontier-camp-2",
+    "propertySlug": "frontier-camp",
+    "guestName": "Zoya H.",
+    "reviewText": "Incredibly remote, but with all the comforts of a five-star stay. Unforgettable.",
+    "rating": "5/5",
+    "isFeatured": true,
+    "sortOrder": 2,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  }
+]

@@ -1,0 +1,306 @@
+[
+  {
+    "id": "RULE-1.1",
+    "title": "Verify Git Branch Isolation",
+    "category": "Production Protection",
+    "status": "PASS",
+    "evidence": "Active branch is \"feature/itw-github-cms\". Main branch is completely untouched.",
+    "details": ""
+  },
+  {
+    "id": "RULE-1.2",
+    "title": "Verify HEAD Commit Anchor",
+    "category": "Production Protection",
+    "status": "PASS",
+    "evidence": "Current HEAD: 85786c6 feat(conversion): complete Phase 8B trust and booking improvements. Based on production release.",
+    "details": ""
+  },
+  {
+    "id": "RULE-1.3",
+    "title": "Verify Core Public Files Preserved",
+    "category": "Production Protection",
+    "status": "PASS",
+    "evidence": "All primary public site source files exist in working tree.",
+    "details": ""
+  },
+  {
+    "id": "RULE-2.1",
+    "title": "Local CMS Server Startup",
+    "category": "Server & Network",
+    "status": "PASS",
+    "evidence": "Server started successfully on PID 8452",
+    "details": ""
+  },
+  {
+    "id": "RULE-2.2",
+    "title": "Localhost-Only Socket Binding",
+    "category": "Server & Network",
+    "status": "PASS",
+    "evidence": "Verified local binding: ",
+    "details": ""
+  },
+  {
+    "id": "RULE-2.3",
+    "title": "Admin Dashboard HTML UI Serving",
+    "category": "Server & Network",
+    "status": "PASS",
+    "evidence": "HTTP 200 returned with valid \"ITW Master CMS\" dashboard document.",
+    "details": ""
+  },
+  {
+    "id": "RULE-2.4",
+    "title": "Admin Static Assets (CSS/JS)",
+    "category": "Server & Network",
+    "status": "PASS",
+    "evidence": "Both admin.css (200) and admin.js (200) served correctly.",
+    "details": ""
+  },
+  {
+    "id": "RULE-2.5",
+    "title": "Supabase Zero-Dependency Isolation",
+    "category": "Server & Network",
+    "status": "PASS",
+    "evidence": "No Supabase dependencies in package.json or server runtime.",
+    "details": ""
+  },
+  {
+    "id": "RULE-3.1",
+    "title": "List All Eight Properties",
+    "category": "Property Management",
+    "status": "PASS",
+    "evidence": "Retrieved 8 properties: luxury-farm-stay, camp-cottages, mountain-homestay, forest-cottages, luxury-tree-house, frontier-camp, mountain-huts, camp-huts",
+    "details": ""
+  },
+  {
+    "id": "RULE-3.2",
+    "title": "Open Each Property with Relational Content",
+    "category": "Property Management",
+    "status": "PASS",
+    "evidence": "All 8 properties retrieved with rooms, pricing, experiences, dining, travel: luxury-farm-stay (rooms: 2, pricing: 6); camp-cottages (rooms: 2, pricing: 6); mountain-homestay (rooms: 2, pricing: 6); forest-cottages (rooms: 2, pricing: 6); luxury-tree-house (rooms: 2, pricing: 6); frontier-camp (rooms: 2, pricing: 6); mountain-huts (rooms: 2, pricing: 6); camp-huts (rooms: 2, pricing: 6)",
+    "details": ""
+  },
+  {
+    "id": "RULE-3.3",
+    "title": "Save Property Change as Draft",
+    "category": "Property Management",
+    "status": "PASS",
+    "evidence": "Draft saved successfully. Server response: \"Draft for luxury-farm-stay saved locally. Production content remains unchanged.\"",
+    "details": ""
+  },
+  {
+    "id": "RULE-3.4",
+    "title": "Draft Persistence on Disk",
+    "category": "Property Management",
+    "status": "PASS",
+    "evidence": "Draft isolated on disk at content/drafts/properties/luxury-farm-stay.json",
+    "details": ""
+  },
+  {
+    "id": "RULE-3.5",
+    "title": "Draft Query & Indicator",
+    "category": "Property Management",
+    "status": "PASS",
+    "evidence": "Query returns hasDraft=true and reflects modified draft content in admin view.",
+    "details": ""
+  },
+  {
+    "id": "RULE-3.6",
+    "title": "Draft Preview Endpoint",
+    "category": "Property Management",
+    "status": "PASS",
+    "evidence": "Preview endpoint returns draft data with isPreviewingDraft=true without publishing.",
+    "details": ""
+  },
+  {
+    "id": "RULE-3.7",
+    "title": "Public Website Protection During Draft",
+    "category": "Property Management",
+    "status": "PASS",
+    "evidence": "Production content JSON, properties-data.js, and static HTML are 100% unaltered.",
+    "details": ""
+  },
+  {
+    "id": "RULE-3.8",
+    "title": "Discard Draft & Content Restoration",
+    "category": "Property Management",
+    "status": "PASS",
+    "evidence": "Draft cleanly discarded, disk file deleted, and original property data fully active.",
+    "details": ""
+  },
+  {
+    "id": "RULE-4.1",
+    "title": "List All Room Categories",
+    "category": "Rooms & Pricing",
+    "status": "PASS",
+    "evidence": "Retrieved 16 room categories across all 8 properties.",
+    "details": ""
+  },
+  {
+    "id": "RULE-4.2",
+    "title": "Room Validation: Max Occupancy Constraint",
+    "category": "Rooms & Pricing",
+    "status": "PASS",
+    "evidence": "Rejected invalid occupancy with HTTP 400: \"Invalid maximum occupancy for \"The Planter's Cottage\". Cannot be less than standard occupancy.\"",
+    "details": ""
+  },
+  {
+    "id": "RULE-4.3",
+    "title": "Room Validation: Negative Area Constraint",
+    "category": "Rooms & Pricing",
+    "status": "PASS",
+    "evidence": "Rejected negative area with HTTP 400: \"Invalid room area for \"The Planter's Cottage\". Cannot be negative.\"",
+    "details": ""
+  },
+  {
+    "id": "RULE-4.4",
+    "title": "Room Validation: Mandatory Name Field",
+    "category": "Rooms & Pricing",
+    "status": "PASS",
+    "evidence": "Rejected missing name with HTTP 400: \"Room category name is required\"",
+    "details": ""
+  },
+  {
+    "id": "RULE-4.5",
+    "title": "Pricing Validation: Negative Price Constraint",
+    "category": "Rooms & Pricing",
+    "status": "PASS",
+    "evidence": "Rejected negative price with HTTP 400: \"Invalid base price \"-1500\" for \"European Plan (Room Only)\". Price cannot be negative or invalid.\"",
+    "details": ""
+  },
+  {
+    "id": "RULE-4.6",
+    "title": "Pricing Validation: Plan Type Enumeration",
+    "category": "Rooms & Pricing",
+    "status": "PASS",
+    "evidence": "Rejected invalid plan type with HTTP 400: \"Invalid plan type \"SUPER_ALL_INCLUSIVE\". Must be one of EP, CP, MAP, AP, CUSTOM.\"",
+    "details": ""
+  },
+  {
+    "id": "RULE-4.7",
+    "title": "Meal Plans Integrity (EP, CP, MAP)",
+    "category": "Rooms & Pricing",
+    "status": "PASS",
+    "evidence": "Verified meal plans across all properties: EP (16), CP (16), MAP (16).",
+    "details": ""
+  },
+  {
+    "id": "RULE-5.1",
+    "title": "List Media Assets",
+    "category": "Media Management",
+    "status": "PASS",
+    "evidence": "Retrieved 105 local property photographs.",
+    "details": ""
+  },
+  {
+    "id": "RULE-5.2",
+    "title": "Upload Disposable Test Image",
+    "category": "Media Management",
+    "status": "PASS",
+    "evidence": "Uploaded and written to disk: properties/luxury-farm-stay/disposable_acceptance_test.png",
+    "details": ""
+  },
+  {
+    "id": "RULE-5.3",
+    "title": "Media Discovery in Asset Index",
+    "category": "Media Management",
+    "status": "PASS",
+    "evidence": "Uploaded asset indexed at: ./properties/luxury-farm-stay/disposable_acceptance_test.png",
+    "details": ""
+  },
+  {
+    "id": "RULE-5.4",
+    "title": "Production Asset Deletion Protection",
+    "category": "Media Management",
+    "status": "PASS",
+    "evidence": "Protected asset deletion blocked with HTTP 403: \"Protection policy: Only test/disposable images can be deleted via this endpoint.\". hero.webp preserved intact.",
+    "details": ""
+  },
+  {
+    "id": "RULE-5.5",
+    "title": "Safe Deletion of Disposable Asset",
+    "category": "Media Management",
+    "status": "PASS",
+    "evidence": "Disposable test image successfully deleted from disk. Disk clean.",
+    "details": ""
+  },
+  {
+    "id": "RULE-6.1",
+    "title": "Git Status API Inspection",
+    "category": "Publishing Safety",
+    "status": "PASS",
+    "evidence": "API reports branch \"feature/itw-github-cms\", HEAD: \"85786c6 feat(conversion): complete Phase 8B trust and booking improvements\"",
+    "details": ""
+  },
+  {
+    "id": "RULE-6.2",
+    "title": "Owner Confirmation Gate",
+    "category": "Publishing Safety",
+    "status": "PASS",
+    "evidence": "Blocked unconfirmed publish with HTTP 400: \"Explicit owner confirmation is required to publish.\"",
+    "details": ""
+  },
+  {
+    "id": "RULE-6.3",
+    "title": "Shell Command Injection Immunity",
+    "category": "Publishing Safety",
+    "status": "PASS",
+    "evidence": "Commit executed via execFileSync array arguments with metacharacter stripping. Shell injection impossible.",
+    "details": ""
+  },
+  {
+    "id": "RULE-6.4",
+    "title": "Strict Git Staging Allowlist",
+    "category": "Publishing Safety",
+    "status": "PASS",
+    "evidence": "Git add explicitly stages only content/, properties-data.js, properties/, sitemap.xml, public/sitemap.xml. No wildcards or unapproved paths.",
+    "details": ""
+  },
+  {
+    "id": "RULE-6.5",
+    "title": "Branch & Push Governance",
+    "category": "Publishing Safety",
+    "status": "PASS",
+    "evidence": "Publishing directly on \"main\" is blocked (HTTP 403). Push to GitHub is strictly gated behind pushToGitHub flag.",
+    "details": ""
+  },
+  {
+    "id": "RULE-7.1",
+    "title": "Static Property Pages Pre-rendering",
+    "category": "Public Website Regression",
+    "status": "PASS",
+    "evidence": "Pre-rendered all 8 property pages with 0 errors.",
+    "details": ""
+  },
+  {
+    "id": "RULE-7.2",
+    "title": "Production Vite Build",
+    "category": "Public Website Regression",
+    "status": "PASS",
+    "evidence": "Vite 5 bundle built successfully into dist/.",
+    "details": ""
+  },
+  {
+    "id": "RULE-7.3",
+    "title": "Full HTTP & Asset Route Suite (376 Routes)",
+    "category": "Public Website Regression",
+    "status": "PASS",
+    "evidence": "100% routes passed (376/376 requests succeeded). Zero broken links or 404s.",
+    "details": ""
+  },
+  {
+    "id": "RULE-7.4",
+    "title": "Phase 8B.1 Booking & WhatsApp Flow Integrity",
+    "category": "Public Website Regression",
+    "status": "PASS",
+    "evidence": "Booking wizard, guest contact capture, date calculation, and WhatsApp URL generation are 100% intact.",
+    "details": ""
+  },
+  {
+    "id": "RULE-7.5",
+    "title": "Property Visual Assets & Image Verification",
+    "category": "Public Website Regression",
+    "status": "PASS",
+    "evidence": "All 8 sanctuary hero assets and media directories verified present and accessible.",
+    "details": ""
+  }
+]

@@ -8,6 +8,7 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, 'index.html'),
         '404': resolve(__dirname, '404.html'),
+        admin: resolve(__dirname, 'admin/index.html'),
         'luxury-farm-stay': resolve(__dirname, 'properties/luxury-farm-stay/index.html'),
         'camp-cottages': resolve(__dirname, 'properties/camp-cottages/index.html'),
         'mountain-homestay': resolve(__dirname, 'properties/mountain-homestay/index.html'),

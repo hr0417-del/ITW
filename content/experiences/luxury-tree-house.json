@@ -1,0 +1,50 @@
+[
+  {
+    "id": "exp-luxury-tree-house-stay",
+    "propertySlug": "luxury-tree-house",
+    "pillar": "stay",
+    "title": "Canopy Jacuzzi Suites & Living Tree Dwellings",
+    "description": "Architectural treehouse suites built around natural cedar trunks, featuring private jacuzzi decks, cedar wood bathtubs, and panoramic glass vistas.",
+    "image": "./properties/luxury-tree-house/tree-trunk-canopy-bedroom.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 1,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-luxury-tree-house-explore",
+    "propertySlug": "luxury-tree-house",
+    "pillar": "explore",
+    "title": "Canopy Walkways & Forest Waterfalls",
+    "description": "Elevated canopy strolls, forest birding trails, and wilderness excursions to Choi Waterfall and the Great Himalayan National Park.",
+    "image": "./properties/luxury-tree-house/valley-view-balcony-deck.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 2,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-luxury-tree-house-learn",
+    "propertySlug": "luxury-tree-house",
+    "pillar": "learn",
+    "title": "Treehouse Engineering & Canopy Ecology",
+    "description": "Study of living tree architectural integration and local forest craft ornamentation. Structured resident naturalist sessions: PENDING CONTENT VERIFICATION.",
+    "image": "./properties/luxury-tree-house/canopy-tree-craft-ornament.webp",
+    "isVerified": false,
+    "isHighlight": true,
+    "sortOrder": 3,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-luxury-tree-house-celebrate",
+    "propertySlug": "luxury-tree-house",
+    "pillar": "celebrate",
+    "title": "Open-Air Jacuzzi Stargazing & Deck Barbecues",
+    "description": "Private jacuzzi stargazing above the forest canopy, bespoke chef-curated deck barbecues, and custom celebration planning.",
+    "image": "./properties/luxury-tree-house/upper-balcony-canopy-lounge.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 4,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  }
+]

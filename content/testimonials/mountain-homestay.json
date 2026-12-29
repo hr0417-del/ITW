@@ -1,0 +1,22 @@
+[
+  {
+    "id": "test-mountain-homestay-1",
+    "propertySlug": "mountain-homestay",
+    "guestName": "Siddharth J.",
+    "reviewText": "The homestay felt like visiting family. The Lahauli food was pure soul food.",
+    "rating": "5/5",
+    "isFeatured": true,
+    "sortOrder": 1,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "test-mountain-homestay-2",
+    "propertySlug": "mountain-homestay",
+    "guestName": "Nisha K.",
+    "reviewText": "Views of the monastery in the morning are breath-taking. Deeply peaceful.",
+    "rating": "5/5",
+    "isFeatured": true,
+    "sortOrder": 2,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  }
+]

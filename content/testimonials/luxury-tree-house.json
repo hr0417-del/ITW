@@ -1,0 +1,22 @@
+[
+  {
+    "id": "test-luxury-tree-house-1",
+    "propertySlug": "luxury-tree-house",
+    "guestName": "Aashna S.",
+    "reviewText": "Soaking in the private jacuzzi overlooking the snow peaks was the highlight of our year.",
+    "rating": "5/5",
+    "isFeatured": true,
+    "sortOrder": 1,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "test-luxury-tree-house-2",
+    "propertySlug": "luxury-tree-house",
+    "guestName": "Neil F.",
+    "reviewText": "Unrivalled luxury. The treehouse design is modern, warm, and extremely premium.",
+    "rating": "5/5",
+    "isFeatured": true,
+    "sortOrder": 2,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  }
+]

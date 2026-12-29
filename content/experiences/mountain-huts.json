@@ -1,0 +1,50 @@
+[
+  {
+    "id": "exp-mountain-huts-stay",
+    "propertySlug": "mountain-huts",
+    "pillar": "stay",
+    "title": "Cloud-Line Stone Huts & Deodar Cabins",
+    "description": "Handcrafted stone and timber mountain huts at 8,100 feet, featuring open wood fireplaces, hot showers, and panoramic valley decks.",
+    "image": "./properties/mountain-huts/dining-pavilion.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 1,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-mountain-huts-explore",
+    "propertySlug": "mountain-huts",
+    "pillar": "explore",
+    "title": "Ancient Cave Descents & Oak Ridge Treks",
+    "description": "Nature trails through ancient oak woodlands, exploration of Budher limestone caves, Tiger Falls hikes, and mountain climbing orientation.",
+    "image": "./properties/mountain-huts/hero.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 2,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-mountain-huts-learn",
+    "propertySlug": "mountain-huts",
+    "pillar": "learn",
+    "title": "Garhwali Woodfire Baking & Valley Birding",
+    "description": "Hands-on traditional Mandua (finger millet) bread baking on charcoal Bukharis and guided valley birdwatching in old-growth forests.",
+    "image": "./properties/mountain-huts/chalet-pathway-valley-walk.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 3,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  },
+  {
+    "id": "exp-mountain-huts-celebrate",
+    "propertySlug": "mountain-huts",
+    "pillar": "celebrate",
+    "title": "Charcoal Bukhari Evenings & Ridge Stargazing",
+    "description": "Warm charcoal Bukhari gatherings, telescope sessions on the stargazing deck, and shared Garhwali buffet dinners above the clouds.",
+    "image": "./properties/mountain-huts/veranda-dining-hall-interior.webp",
+    "isVerified": true,
+    "isHighlight": true,
+    "sortOrder": 4,
+    "verificationStatus": "PRESENT IN WEBSITE"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "faq-booking-whatsapp",
+    "question": "How do bookings and reservations work at ITW?",
+    "answer": "ITW operates as an exclusive collection of intimate sanctuaries. Enquiries are submitted through our website and finalized directly with our concierge team via WhatsApp or email to curate bespoke itineraries.",
+    "category": "booking",
+    "isGlobal": true
+  },
+  {
+    "id": "faq-meals-included",
+    "question": "Are meals included in the stays?",
+    "answer": "Most sanctuaries feature fresh organic breakfast. Bespoke meal packages (CP, MAP, AP) can be arranged with our culinary teams prior to arrival.",
+    "category": "dining",
+    "isGlobal": true
+  },
+  {
+    "id": "faq-wifi-work",
+    "question": "Is high-speed Wi-Fi available for remote work?",
+    "answer": "Yes, our farmstays, chalets, and homestays provide high-speed Wi-Fi suitable for video conferencing and remote slow-working.",
+    "category": "amenities",
+    "isGlobal": true
+  }
+]

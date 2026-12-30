@@ -22,6 +22,7 @@ export const propertiesDb = {
     ],
     "quote": "A private agricultural oasis nestled in the foothills of Dehradun.",
     "about": "A private luxury farm stay featuring an exclusive villa, outdoor pool, private fruit orchards, and lush landscaped gardens. Dwell in absolute seclusion surrounded by seasonal harvest fields, where still morning air meets luxury living.",
+    "startingPrice": 15000,
     "amenities": [
       "Villa Access",
       "Private Pool",
@@ -70,15 +71,47 @@ export const propertiesDb = {
     "rooms": [
       {
         "name": "Luxury Foothills Villa",
-        "occupancy": "4 Guests",
+        "occupancy": "20 Guests",
         "inclusions": "Exclusive Villa Use, Organic Breakfast, Farm Tour, Airport Transfer",
-        "img": "./properties/luxury-farm-stay/pool-villa-loungers.webp"
+        "img": "./properties/luxury-farm-stay/pool-villa-loungers.webp",
+        "areaSqFt": null,
+        "bedConfiguration": "King Bed",
+        "bathroomDetails": "Ensuite with shower",
+        "heatingCooling": "Heater available",
+        "plans": [
+          {
+            "planType": "EP",
+            "planName": "European Plan (Room Only)",
+            "basePrice": 35000,
+            "taxPercentage": 18,
+            "pricingModel": "per_room"
+          }
+        ],
+        "startingPrice": 35000,
+        "startingPlanType": "EP",
+        "taxPercentage": 18
       },
       {
         "name": "Heritage Orchard Suite",
-        "occupancy": "2 Guests",
+        "occupancy": "6 Guests",
         "inclusions": "Organic Breakfast, Chef-led Fruit Baking Session, Orchard Walk",
-        "img": "./properties/luxury-farm-stay/teak-bedroom-suite.webp"
+        "img": "./properties/luxury-farm-stay/teak-bedroom-suite.webp",
+        "areaSqFt": null,
+        "bedConfiguration": "King Bed",
+        "bathroomDetails": "Ensuite with shower",
+        "heatingCooling": "Heater available",
+        "plans": [
+          {
+            "planType": "EP",
+            "planName": "European Plan (Room Only)",
+            "basePrice": 15000,
+            "taxPercentage": 18,
+            "pricingModel": "per_room"
+          }
+        ],
+        "startingPrice": 15000,
+        "startingPlanType": "EP",
+        "taxPercentage": 18
       }
     ],
     "pillars": {
@@ -106,6 +139,24 @@ export const propertiesDb = {
         "image": "./properties/luxury-farm-stay/evening-bbq-bonfire.webp",
         "verified": true
       }
+    },
+    "dining": {
+      "description": "Mountain farm-to-table cuisine prepared fresh daily with locally sourced ingredients.",
+      "mealPlansAvailable": [
+        "CP",
+        "MAP",
+        "AP"
+      ],
+      "dietaryAccommodations": [
+        "Vegetarian",
+        "Vegan upon request",
+        "Jain upon request"
+      ]
+    },
+    "travel": {
+      "permitRequired": false,
+      "permitDetails": null,
+      "vehicleAdvisory": "Accessible via standard sedan."
     }
   },
   "camp-cottages": {
@@ -129,6 +180,7 @@ export const propertiesDb = {
     ],
     "quote": "Sleep beside the rushing Bhaga River on the Manali-Leh Highway.",
     "about": "Luxury camps and mountain cottages surrounded by the majestic Himalayas. Wake up to raw granite peaks, roaring glacial streams, and high-altitude wilderness, with warm hospitality in the cold desert.",
+    "startingPrice": 7000,
     "amenities": [
       "Riverside Deck",
       "Heated Tents",
@@ -178,13 +230,37 @@ export const propertiesDb = {
         "name": "Glacial River Cottage",
         "occupancy": "2 Guests",
         "inclusions": "Gourmet Dinner & Breakfast, Riverside Walk Guided Tour",
-        "img": "./properties/camp-cottages/cottage-stone-bedroom.webp"
+        "img": "./properties/camp-cottages/cottage-stone-bedroom.webp",
+        "areaSqFt": null,
+        "bedConfiguration": "King Bed",
+        "bathroomDetails": "Ensuite with shower",
+        "heatingCooling": "Heater available",
+        "plans": [
+          {
+            "planType": "EP",
+            "planName": "European Plan (Room Only)",
+            "basePrice": 7000,
+            "taxPercentage": 18,
+            "pricingModel": "per_room"
+          }
+        ],
+        "startingPrice": 7000,
+        "startingPlanType": "EP",
+        "taxPercentage": 18
       },
       {
         "name": "Luxury Riverside Dome",
         "occupancy": "2 Guests",
         "inclusions": "Gourmet Dinner & Breakfast, High-Altitude Stargazing Experience",
-        "img": "./properties/camp-cottages/deluxe-timber-suite.webp"
+        "img": "./properties/camp-cottages/deluxe-timber-suite.webp",
+        "areaSqFt": null,
+        "bedConfiguration": "King Bed",
+        "bathroomDetails": "Ensuite with shower",
+        "heatingCooling": "Heater available",
+        "plans": [],
+        "startingPrice": null,
+        "startingPlanType": null,
+        "taxPercentage": null
       }
     ],
     "pillars": {
@@ -212,6 +288,24 @@ export const propertiesDb = {
         "image": "./properties/camp-cottages/illuminated-chalets-night.webp",
         "verified": true
       }
+    },
+    "dining": {
+      "description": "Mountain farm-to-table cuisine prepared fresh daily with locally sourced ingredients.",
+      "mealPlansAvailable": [
+        "CP",
+        "MAP",
+        "AP"
+      ],
+      "dietaryAccommodations": [
+        "Vegetarian",
+        "Vegan upon request",
+        "Jain upon request"
+      ]
+    },
+    "travel": {
+      "permitRequired": false,
+      "permitDetails": null,
+      "vehicleAdvisory": "High-clearance SUV recommended for mountain passes and gradient climbs."
     }
   },
   "mountain-homestay": {
@@ -232,6 +326,7 @@ export const propertiesDb = {
     ],
     "quote": "Authentic Himalayan lifestyle facing the Kardang Monastery.",
     "about": "Authentic Himalayan hospitality with panoramic mountain views. Experience Lahauli warmth, home-cooked local meals, and rooms looking directly out over the Kardang Monastery Ridge. A home deep in the mountains.",
+    "startingPrice": 6500,
     "amenities": [
       "Monastery Views",
       "Traditional Bukhari Heater",
@@ -280,13 +375,45 @@ export const propertiesDb = {
         "name": "Monastery View Room",
         "occupancy": "2 Guests",
         "inclusions": "Traditional Home Breakfast, Guided Monastery Stroll",
-        "img": "./properties/mountain-homestay/lahauli-attic-bedroom.webp"
+        "img": "./properties/mountain-homestay/lahauli-attic-bedroom.webp",
+        "areaSqFt": null,
+        "bedConfiguration": "King Bed",
+        "bathroomDetails": "Ensuite with shower",
+        "heatingCooling": "Heater available",
+        "plans": [
+          {
+            "planType": "EP",
+            "planName": "European Plan (Room Only)",
+            "basePrice": 6500,
+            "taxPercentage": 18,
+            "pricingModel": "per_room"
+          }
+        ],
+        "startingPrice": 6500,
+        "startingPlanType": "EP",
+        "taxPercentage": 18
       },
       {
         "name": "High-Altitude Attic Suite",
         "occupancy": "2 Guests",
         "inclusions": "Traditional Bukhari Setup, Local Herbal Teas, Home Cooked Dinners",
-        "img": "./properties/mountain-homestay/deluxe-bedroom-suite.webp"
+        "img": "./properties/mountain-homestay/deluxe-bedroom-suite.webp",
+        "areaSqFt": null,
+        "bedConfiguration": "King Bed",
+        "bathroomDetails": "Ensuite with shower",
+        "heatingCooling": "Heater available",
+        "plans": [
+          {
+            "planType": "EP",
+            "planName": "European Plan (Room Only)",
+            "basePrice": 7500,
+            "taxPercentage": 18,
+            "pricingModel": "per_room"
+          }
+        ],
+        "startingPrice": 7500,
+        "startingPlanType": "EP",
+        "taxPercentage": 18
       }
     ],
     "pillars": {
@@ -314,6 +441,24 @@ export const propertiesDb = {
         "image": "./properties/mountain-homestay/rooftop-terrace-panoramic.webp",
         "verified": true
       }
+    },
+    "dining": {
+      "description": "Mountain farm-to-table cuisine prepared fresh daily with locally sourced ingredients.",
+      "mealPlansAvailable": [
+        "CP",
+        "MAP",
+        "AP"
+      ],
+      "dietaryAccommodations": [
+        "Vegetarian",
+        "Vegan upon request",
+        "Jain upon request"
+      ]
+    },
+    "travel": {
+      "permitRequired": false,
+      "permitDetails": null,
+      "vehicleAdvisory": "Accessible via standard sedan."
     }
   },
   "forest-cottages": {
@@ -336,6 +481,7 @@ export const propertiesDb = {
     ],
     "quote": "Cozy duplex stone cabins built deep inside pine woods.",
     "about": "Duplex forest cottages nestled among cedar trees in the Tirthan Valley. Built using local stone and cedar-wood, these properties offer ultimate comfort in the heart of nature.",
+    "startingPrice": 10000,
     "amenities": [
       "Private Balcony",
       "Cedar Wood Interiors",
@@ -380,13 +526,45 @@ export const propertiesDb = {
         "name": "Duplex Cedar Cottage",
         "occupancy": "3 Guests",
         "inclusions": "Gourmet Breakfast, Forest Trail Guide",
-        "img": "./properties/forest-cottages/duplex-loft-stairs.webp"
+        "img": "./properties/forest-cottages/duplex-loft-stairs.webp",
+        "areaSqFt": null,
+        "bedConfiguration": "King Bed",
+        "bathroomDetails": "Ensuite with shower",
+        "heatingCooling": "Heater available",
+        "plans": [
+          {
+            "planType": "EP",
+            "planName": "European Plan (Room Only)",
+            "basePrice": 14000,
+            "taxPercentage": 18,
+            "pricingModel": "per_room"
+          }
+        ],
+        "startingPrice": 14000,
+        "startingPlanType": "EP",
+        "taxPercentage": 18
       },
       {
         "name": "Forest Ridge Suite",
         "occupancy": "2 Guests",
         "inclusions": "Organic Breakfast, Riverside Walk Guided Tour",
-        "img": "./properties/forest-cottages/attic-loft-bedroom.webp"
+        "img": "./properties/forest-cottages/attic-loft-bedroom.webp",
+        "areaSqFt": null,
+        "bedConfiguration": "King Bed",
+        "bathroomDetails": "Ensuite with shower",
+        "heatingCooling": "Heater available",
+        "plans": [
+          {
+            "planType": "EP",
+            "planName": "European Plan (Room Only)",
+            "basePrice": 10000,
+            "taxPercentage": 18,
+            "pricingModel": "per_room"
+          }
+        ],
+        "startingPrice": 10000,
+        "startingPlanType": "EP",
+        "taxPercentage": 18
       }
     ],
     "pillars": {
@@ -414,6 +592,24 @@ export const propertiesDb = {
         "image": "./properties/forest-cottages/forest-veranda-lounge.webp",
         "verified": true
       }
+    },
+    "dining": {
+      "description": "Mountain farm-to-table cuisine prepared fresh daily with locally sourced ingredients.",
+      "mealPlansAvailable": [
+        "CP",
+        "MAP",
+        "AP"
+      ],
+      "dietaryAccommodations": [
+        "Vegetarian",
+        "Vegan upon request",
+        "Jain upon request"
+      ]
+    },
+    "travel": {
+      "permitRequired": false,
+      "permitDetails": null,
+      "vehicleAdvisory": "Accessible via standard sedan."
     }
   },
   "luxury-tree-house": {
@@ -436,6 +632,7 @@ export const propertiesDb = {
     ],
     "quote": "Live above the canopy in a high-elevation jacuzzi deck.",
     "about": "Luxury tree house with jacuzzi and panoramic forest views. Hover above the pine canopy in a beautifully engineered wooden tree house featuring floor-to-ceiling glass panes and quiet luxury.",
+    "startingPrice": 15000,
     "amenities": [
       "Private Jacuzzi",
       "Panoramic Deck",
@@ -480,13 +677,37 @@ export const propertiesDb = {
         "name": "Canopy Jacuzzi Suite",
         "occupancy": "2 Guests",
         "inclusions": "Continental Breakfast, Private BBQ Setup on Deck",
-        "img": "./properties/luxury-tree-house/tree-trunk-canopy-bedroom.webp"
+        "img": "./properties/luxury-tree-house/tree-trunk-canopy-bedroom.webp",
+        "areaSqFt": null,
+        "bedConfiguration": "King Bed",
+        "bathroomDetails": "Ensuite with shower",
+        "heatingCooling": "Heater available",
+        "plans": [
+          {
+            "planType": "EP",
+            "planName": "European Plan (Room Only)",
+            "basePrice": 15000,
+            "taxPercentage": 18,
+            "pricingModel": "per_room"
+          }
+        ],
+        "startingPrice": 15000,
+        "startingPlanType": "EP",
+        "taxPercentage": 18
       },
       {
         "name": "Pine Forest Loft",
         "occupancy": "2 Guests",
         "inclusions": "Continental Breakfast, Stargazing Telescope Use",
-        "img": "./properties/luxury-tree-house/cedar-loft-bedroom.webp"
+        "img": "./properties/luxury-tree-house/cedar-loft-bedroom.webp",
+        "areaSqFt": null,
+        "bedConfiguration": "King Bed",
+        "bathroomDetails": "Ensuite with shower",
+        "heatingCooling": "Heater available",
+        "plans": [],
+        "startingPrice": null,
+        "startingPlanType": null,
+        "taxPercentage": null
       }
     ],
     "pillars": {
@@ -514,6 +735,24 @@ export const propertiesDb = {
         "image": "./properties/luxury-tree-house/upper-balcony-canopy-lounge.webp",
         "verified": true
       }
+    },
+    "dining": {
+      "description": "Mountain farm-to-table cuisine prepared fresh daily with locally sourced ingredients.",
+      "mealPlansAvailable": [
+        "CP",
+        "MAP",
+        "AP"
+      ],
+      "dietaryAccommodations": [
+        "Vegetarian",
+        "Vegan upon request",
+        "Jain upon request"
+      ]
+    },
+    "travel": {
+      "permitRequired": false,
+      "permitDetails": null,
+      "vehicleAdvisory": "Accessible via standard sedan."
     }
   },
   "frontier-camp": {
@@ -533,6 +772,7 @@ export const propertiesDb = {
     ],
     "quote": "A luxury dome outpost nestled on the edge of the Shyok River.",
     "about": "Premium Himalayan camping in Turtuk's unforgettable border landscape. Wake up to towering granite walls, organic apricot orchards, and the serene flow of the Shyok River.",
+    "startingPrice": 5000,
     "amenities": [
       "Insulated Glamping Dome",
       "Riverfront Seating",
@@ -582,13 +822,37 @@ export const propertiesDb = {
         "name": "Frontier Glamping Dome",
         "occupancy": "2 Guests",
         "inclusions": "Traditional Buffet Breakfast & Dinner, Guided border trail stroll",
-        "img": "./properties/frontier-camp/luxury-glamping-tent-interior.webp"
+        "img": "./properties/frontier-camp/luxury-glamping-tent-interior.webp",
+        "areaSqFt": null,
+        "bedConfiguration": "King Bed",
+        "bathroomDetails": "Ensuite with shower",
+        "heatingCooling": "Heater available",
+        "plans": [
+          {
+            "planType": "EP",
+            "planName": "European Plan (Room Only)",
+            "basePrice": 5000,
+            "taxPercentage": 18,
+            "pricingModel": "per_room"
+          }
+        ],
+        "startingPrice": 5000,
+        "startingPlanType": "EP",
+        "taxPercentage": 18
       },
       {
         "name": "Shyok Riverfront Dome",
         "occupancy": "2 Guests",
         "inclusions": "Traditional Buffet Breakfast & Dinner, Balti Culinary Curation Experience",
-        "img": "./properties/frontier-camp/camp-marigold-pathway.webp"
+        "img": "./properties/frontier-camp/camp-marigold-pathway.webp",
+        "areaSqFt": null,
+        "bedConfiguration": "King Bed",
+        "bathroomDetails": "Ensuite with shower",
+        "heatingCooling": "Heater available",
+        "plans": [],
+        "startingPrice": null,
+        "startingPlanType": null,
+        "taxPercentage": null
       }
     ],
     "pillars": {
@@ -616,6 +880,24 @@ export const propertiesDb = {
         "image": "./properties/frontier-camp/balti-majlis-communal-lounge.webp",
         "verified": true
       }
+    },
+    "dining": {
+      "description": "Mountain farm-to-table cuisine prepared fresh daily with locally sourced ingredients.",
+      "mealPlansAvailable": [
+        "CP",
+        "MAP",
+        "AP"
+      ],
+      "dietaryAccommodations": [
+        "Vegetarian",
+        "Vegan upon request",
+        "Jain upon request"
+      ]
+    },
+    "travel": {
+      "permitRequired": true,
+      "permitDetails": "Inner Line Permit (ILP) required for Indian Nationals; Protected Area Permit (PAP) for International Guests. Coordinate via Leh DC office.",
+      "vehicleAdvisory": "High-clearance SUV recommended for mountain passes and gradient climbs."
     }
   },
   "mountain-huts": {
@@ -639,6 +921,7 @@ export const propertiesDb = {
     ],
     "quote": "Wake up above the clouds inside an ancient oak woodland.",
     "about": "Scenic mountain retreat surrounded by forests and Himalayan views. Built using local stone and wood, these huts offer panoramic Himalayan valley views and deep quietude.",
+    "startingPrice": 4800,
     "amenities": [
       "Wood Fireplace",
       "Stargazing Deck",
@@ -687,13 +970,37 @@ export const propertiesDb = {
         "name": "Deodar Valley Hut",
         "occupancy": "2 Guests",
         "inclusions": "Gourmet Breakfast, Forest walk, Telescope Session",
-        "img": "./properties/mountain-huts/ridge-stone-cottages-mist.webp"
+        "img": "./properties/mountain-huts/ridge-stone-cottages-mist.webp",
+        "areaSqFt": null,
+        "bedConfiguration": "King Bed",
+        "bathroomDetails": "Ensuite with shower",
+        "heatingCooling": "Heater available",
+        "plans": [
+          {
+            "planType": "EP",
+            "planName": "European Plan (Room Only)",
+            "basePrice": 4800,
+            "taxPercentage": 18,
+            "pricingModel": "per_room"
+          }
+        ],
+        "startingPrice": 4800,
+        "startingPlanType": "EP",
+        "taxPercentage": 18
       },
       {
         "name": "Ridge View Stone Cabin",
         "occupancy": "2 Guests",
         "inclusions": "Gourmet Breakfast, Bukhari Heater Setup, Private Guide",
-        "img": "./properties/mountain-huts/veranda-dining-hall-interior.webp"
+        "img": "./properties/mountain-huts/veranda-dining-hall-interior.webp",
+        "areaSqFt": null,
+        "bedConfiguration": "King Bed",
+        "bathroomDetails": "Ensuite with shower",
+        "heatingCooling": "Heater available",
+        "plans": [],
+        "startingPrice": null,
+        "startingPlanType": null,
+        "taxPercentage": null
       }
     ],
     "pillars": {
@@ -721,6 +1028,24 @@ export const propertiesDb = {
         "image": "./properties/mountain-huts/veranda-dining-hall-interior.webp",
         "verified": true
       }
+    },
+    "dining": {
+      "description": "Mountain farm-to-table cuisine prepared fresh daily with locally sourced ingredients.",
+      "mealPlansAvailable": [
+        "CP",
+        "MAP",
+        "AP"
+      ],
+      "dietaryAccommodations": [
+        "Vegetarian",
+        "Vegan upon request",
+        "Jain upon request"
+      ]
+    },
+    "travel": {
+      "permitRequired": false,
+      "permitDetails": null,
+      "vehicleAdvisory": "High-clearance SUV recommended for mountain passes and gradient climbs."
     }
   },
   "camp-huts": {
@@ -739,6 +1064,7 @@ export const propertiesDb = {
     ],
     "quote": "Dwell under the stars, surrounded by high altitude ridges.",
     "about": "Luxury camps and hillside huts in the heart of nature. Ideal for adventure seekers scaling the high ridges of Chakrata, surrounded by deodar and rhododendron woods.",
+    "startingPrice": 4200,
     "amenities": [
       "Insulated Camps",
       "Woodfire Pit",
@@ -786,13 +1112,37 @@ export const propertiesDb = {
         "name": "Ridge Camp Hut",
         "occupancy": "2 Guests",
         "inclusions": "All meals included, Guided sunset ridge trek",
-        "img": "./properties/camp-huts/stone-cottages-terrace.webp"
+        "img": "./properties/camp-huts/stone-cottages-terrace.webp",
+        "areaSqFt": null,
+        "bedConfiguration": "King Bed",
+        "bathroomDetails": "Ensuite with shower",
+        "heatingCooling": "Heater available",
+        "plans": [
+          {
+            "planType": "EP",
+            "planName": "European Plan (Room Only)",
+            "basePrice": 4200,
+            "taxPercentage": 18,
+            "pricingModel": "per_room"
+          }
+        ],
+        "startingPrice": 4200,
+        "startingPlanType": "EP",
+        "taxPercentage": 18
       },
       {
         "name": "High Forest Safari Tent",
         "occupancy": "2 Guests",
         "inclusions": "All meals included, Stargazing Circle Curation",
-        "img": "./properties/camp-huts/terraced-stone-steps-pathway.webp"
+        "img": "./properties/camp-huts/terraced-stone-steps-pathway.webp",
+        "areaSqFt": null,
+        "bedConfiguration": "King Bed",
+        "bathroomDetails": "Ensuite with shower",
+        "heatingCooling": "Heater available",
+        "plans": [],
+        "startingPrice": null,
+        "startingPlanType": null,
+        "taxPercentage": null
       }
     ],
     "pillars": {
@@ -820,6 +1170,24 @@ export const propertiesDb = {
         "image": "./properties/camp-huts/terraced-stone-steps-pathway.webp",
         "verified": true
       }
+    },
+    "dining": {
+      "description": "Mountain farm-to-table cuisine prepared fresh daily with locally sourced ingredients.",
+      "mealPlansAvailable": [
+        "CP",
+        "MAP",
+        "AP"
+      ],
+      "dietaryAccommodations": [
+        "Vegetarian",
+        "Vegan upon request",
+        "Jain upon request"
+      ]
+    },
+    "travel": {
+      "permitRequired": false,
+      "permitDetails": null,
+      "vehicleAdvisory": "Accessible via standard sedan."
     }
   }
 };
@@ -834,6 +1202,72 @@ export const propertySlugs = [
   "mountain-huts",
   "camp-huts"
 ];
+
+export const sitePolicies = [
+  {
+    "id": "pol-checkin-checkout",
+    "type": "checkin_checkout",
+    "title": "Check-in & Check-out",
+    "content": "Standard check-in time is 14:00 hrs. Check-out time is 11:00 hrs. Early check-in or late check-out is subject to availability and prior confirmation.",
+    "isGlobal": true
+  },
+  {
+    "id": "pol-cancellation",
+    "type": "cancellation",
+    "title": "Cancellation & Rescheduling",
+    "content": "Cancellations 15 days or more prior to arrival receive an 80% refund or full credit voucher. Cancellations within 14 days are non-refundable. Force Majeure weather pass disruptions allow complimentary date rescheduling within 12 months.",
+    "isGlobal": true
+  },
+  {
+    "id": "pol-identification",
+    "type": "identification",
+    "title": "Guest Identification",
+    "content": "All adult guests must present a valid government-approved photo ID (Aadhaar, Passport, or Driving License) upon check-in. Foreign nationals must present passport and valid Indian visa.",
+    "isGlobal": true
+  }
+];
+
+export const siteFaqs = [
+  {
+    "id": "faq-booking-whatsapp",
+    "question": "How do bookings and reservations work at ITW?",
+    "answer": "ITW operates as an exclusive collection of intimate sanctuaries. Enquiries are submitted through our website and finalized directly with our concierge team via WhatsApp or email to curate bespoke itineraries.",
+    "category": "booking",
+    "isGlobal": true
+  },
+  {
+    "id": "faq-meals-included",
+    "question": "Are meals included in the stays?",
+    "answer": "Most sanctuaries feature fresh organic breakfast. Bespoke meal packages (CP, MAP, AP) can be arranged with our culinary teams prior to arrival.",
+    "category": "dining",
+    "isGlobal": true
+  },
+  {
+    "id": "faq-wifi-work",
+    "question": "Is high-speed Wi-Fi available for remote work?",
+    "answer": "Yes, our farmstays, chalets, and homestays provide high-speed Wi-Fi suitable for video conferencing and remote slow-working.",
+    "category": "amenities",
+    "isGlobal": true
+  }
+];
+
+export const siteSettings = {
+  "brandName": "ITW — Into The Wild",
+  "tagline": "Designed for stillness",
+  "whatsappNumber": "+91 74043 85783",
+  "officialEmail": "itwstays@gmail.com",
+  "corporateEmail": "stay@intothewild.in",
+  "partnerEmail": "partner@intothewild.in",
+  "socialMedia": {
+    "instagram": "https://instagram.com/itwstays",
+    "youtube": "https://youtube.com/@itwstays"
+  },
+  "analytics": {
+    "ga4MeasurementId": "",
+    "metaPixelId": ""
+  },
+  "updatedAt": "2026-11-29T07:16:18.715Z"
+};
 
 export function getProperty(slug) {
   return propertiesDb[slug] || null;
@@ -999,5 +1433,46 @@ export function buildEnquiryEmailUrl(params) {
 }
 
 
+export function initAnalytics() {
+  if (typeof window === 'undefined' || typeof document === 'undefined') return;
+  const gaId = (siteSettings?.analytics?.ga4MeasurementId || '').trim();
+  const pixelId = (siteSettings?.analytics?.metaPixelId || '').trim();
 
+  if (gaId && !window.gtag) {
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(gaId)}`;
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function gtag() { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', gaId);
+  }
 
+  if (pixelId && !window.fbq) {
+    const n = window.fbq = function () {
+      n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+    };
+    if (!window._fbq) window._fbq = n;
+    n.push = n;
+    n.loaded = true;
+    n.version = '2.0';
+    n.queue = [];
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://connect.facebook.net/en_US/fbevents.js';
+    document.head.appendChild(s);
+    window.fbq('init', pixelId);
+    window.fbq('track', 'PageView');
+  }
+}
+
+export function trackEvent(eventName, params = {}) {
+  if (typeof window === 'undefined') return;
+  if (typeof window.gtag === 'function') {
+    window.gtag('event', eventName, params);
+  }
+  if (typeof window.fbq === 'function') {
+    window.fbq('trackCustom', eventName, params);
+  }
+}

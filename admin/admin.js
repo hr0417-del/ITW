@@ -1085,6 +1085,8 @@ class LocalAdminApp {
     document.getElementById('set-partner-email').value = this.settings?.partnerEmail || '';
     document.getElementById('set-ig').value = this.settings?.socialMedia?.instagram || '';
     document.getElementById('set-yt').value = this.settings?.socialMedia?.youtube || '';
+    document.getElementById('set-ga4').value = this.settings?.analytics?.ga4MeasurementId || '';
+    document.getElementById('set-pixel').value = this.settings?.analytics?.metaPixelId || '';
   }
 
   async handleSaveSettings(e) {
@@ -1100,6 +1102,10 @@ class LocalAdminApp {
       socialMedia: {
         instagram: document.getElementById('set-ig').value.trim(),
         youtube: document.getElementById('set-yt').value.trim()
+      },
+      analytics: {
+        ga4MeasurementId: document.getElementById('set-ga4').value.trim(),
+        metaPixelId: document.getElementById('set-pixel').value.trim()
       }
     };
     await this.apiJson('/api/settings', { method: 'POST', body: JSON.stringify(payload) });

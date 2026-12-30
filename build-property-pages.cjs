@@ -7,9 +7,10 @@ const path = require('path');
 // ==========================================================================
 
 async function generate() {
-  const { propertiesDb, propertySlugs } = await import('./properties-data.js');
+  const { propertiesDb, propertySlugs, sitePolicies = [], siteSettings = {} } = await import('./properties-data.js');
 
   const BASE_URL = 'https://hr0417-del.github.io/ITW';
+  const officialEmail = siteSettings.officialEmail || 'itwstays@gmail.com';
 
   // 1. Generate Individual Property Pages
   for (const slug of propertySlugs) {
@@ -134,7 +135,7 @@ ${cardsHtml}
     "url": `${BASE_URL}/properties/${slug}/`,
     "image": `${BASE_URL}/${cleanHero}`,
     "telephone": "+91-74043-85783",
-    "priceRange": "By Enquiry",
+    "priceRange": data.startingPrice ? `From INR ${Number(data.startingPrice).toLocaleString('en-IN')} / night` : "By Enquiry",
     "geo": {
       "@type": "GeoCoordinates",
       "latitude": data.lat,
@@ -317,13 +318,14 @@ ${cardsHtml}
             </div>
             <div class="room-details-box">
               <h3 class="room-name">${room.name}</h3>
-              <span class="room-occupancy">Max Occupancy: ${room.occupancy}</span>
+              <span class="room-occupancy">Max Occupancy: ${room.occupancy}${room.areaSqFt ? ` &bull; ${room.areaSqFt} sq ft` : ''}</span>
+              ${(room.bedConfiguration || room.bathroomDetails || room.heatingCooling) ? `<p style="font-size: 0.82rem; color: var(--color-stone); opacity: 0.78; margin: 0.35rem 0 0.65rem; line-height: 1.45;">${[room.bedConfiguration, room.bathroomDetails, room.heatingCooling].filter(Boolean).join(' &bull; ')}</p>` : ''}
               <ul class="room-inclusions-list">
                 ${room.inclusions.split(',').map(inc => `<li class="room-inc-item">${inc.trim()}</li>`).join('')}
               </ul>
               <div class="room-price-box">
-                <span class="room-price-label">Pricing</span>
-                <span class="room-price-val" style="font-size: 0.95rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--color-copper);">By Enquiry</span>
+                <span class="room-price-label">${room.startingPrice ? `Starting Tariff (${room.startingPlanType || 'EP'})` : 'Pricing'}</span>
+                <span class="room-price-val" style="font-size: 0.95rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--color-copper);">${room.startingPrice ? `From ₹${Number(room.startingPrice).toLocaleString('en-IN')} / night <small style="opacity:0.75; font-size:0.75rem;">(+${room.taxPercentage ?? 18}% GST)</small>` : 'By Enquiry'}</span>
               </div>
             </div>
           </div>
@@ -385,6 +387,8 @@ ${cardsHtml}
           <span class="coord-label">Coordinates & Setting</span>
           <span class="coord-val">${data.locationDesc}</span>
           <span class="coord-meta" style="display:block; margin-top:0.35rem; font-size:0.85rem; color: var(--color-copper); opacity:0.85;">${data.lat}&deg;N, ${data.lon}&deg;E</span>
+          ${data.travel?.vehicleAdvisory ? `<span class="coord-meta" style="display:block; margin-top:0.5rem; font-size:0.85rem; color: var(--color-stone); opacity:0.8;">Access: ${data.travel.vehicleAdvisory}</span>` : ''}
+          ${data.travel?.permitRequired && data.travel?.permitDetails ? `<span class="coord-meta" style="display:block; margin-top:0.35rem; font-size:0.82rem; color: var(--color-copper); opacity:0.9;">Permit Advisory: ${data.travel.permitDetails}</span>` : ''}
         </div>
         <div class="map-visual-placeholder">
           <svg viewBox="0 0 800 200" class="map-outline-svg">
@@ -412,6 +416,25 @@ ${cardsHtml}
             <span class="review-guest" style="font-family: var(--font-sans); font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-stone); opacity: 0.6;">— ${rev.guest}</span>
           </div>
         `).join('')}
+      </div>
+    </section>` : ''}
+
+    <!-- Guest Policies & Dining Note -->
+    ${(sitePolicies.length > 0 || data.dining) ? `
+    <section class="prop-policies-section" style="margin: 3.5rem auto; max-width: 1100px; padding: 0 1.5rem;">
+      <h2 class="prop-reviews-title" style="margin-bottom: 1.5rem;">Sanctuary Policies &amp; Dining</h2>
+      <div class="prop-reviews-grid">
+        ${data.dining?.description ? `
+        <div class="glass-card" style="padding: 1.75rem; border-radius: 4px; background: rgba(30, 36, 32, 0.25); border: 1px solid rgba(247, 243, 236, 0.06);">
+          <h3 style="font-family: var(--font-serif); font-size: 1.15rem; color: var(--color-copper); margin-bottom: 0.6rem;">Dining &amp; Meal Plans</h3>
+          <p style="font-size: 0.92rem; color: var(--color-stone); opacity: 0.85; line-height: 1.6;">${data.dining.description}</p>
+          ${data.dining.mealPlansAvailable?.length ? `<p style="font-size: 0.8rem; color: var(--color-copper); margin-top: 0.65rem;">Available Plans: ${data.dining.mealPlansAvailable.join(' • ')}</p>` : ''}
+        </div>` : ''}
+        ${sitePolicies.map(pol => `
+        <div class="glass-card" style="padding: 1.75rem; border-radius: 4px; background: rgba(30, 36, 32, 0.25); border: 1px solid rgba(247, 243, 236, 0.06);">
+          <h3 style="font-family: var(--font-serif); font-size: 1.15rem; color: var(--color-copper); margin-bottom: 0.6rem;">${pol.title}</h3>
+          <p style="font-size: 0.92rem; color: var(--color-stone); opacity: 0.85; line-height: 1.6;">${pol.content}</p>
+        </div>`).join('')}
       </div>
     </section>` : ''}
 
@@ -454,7 +477,7 @@ ${cardsHtml}
         <span class="footer-logo-sub">INTO THE WILD</span>
       </div>
       <div class="footer-copy-wrap">
-        <p class="footer-copyright">&copy; 2026 Into The Wild. All rights reserved.</p>
+        <p class="footer-copyright">&copy; 2026 Into The Wild. All rights reserved. &bull; <a href="mailto:${officialEmail}" style="color: var(--color-copper); text-decoration: none;">${officialEmail}</a></p>
         <p class="footer-designation">Designed for stillness.</p>
       </div>
     </div>

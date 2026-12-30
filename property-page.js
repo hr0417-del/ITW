@@ -10,9 +10,13 @@ import {
   validateMobileNumber,
   validateEmailAddress,
   formatEnquirySummaryText,
-  buildEnquiryEmailUrl
+  buildEnquiryEmailUrl,
+  initAnalytics,
+  trackEvent
 } from './properties-data.js';
 import { audioEngine } from './audio.js';
+
+initAnalytics();
 
 // ==========================================================================
 // ITW DEDICATED PROPERTY PAGE CLIENT LOGIC

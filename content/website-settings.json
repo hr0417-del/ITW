@@ -9,5 +9,9 @@
     "instagram": "https://instagram.com/itwstays",
     "youtube": "https://youtube.com/@itwstays"
   },
+  "analytics": {
+    "ga4MeasurementId": "",
+    "metaPixelId": ""
+  },
   "updatedAt": "2026-11-29T07:16:18.715Z"
 }

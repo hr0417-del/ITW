@@ -2,6 +2,9 @@ import { audioEngine } from './audio.js';
 import {
   propertiesDb,
   propertySlugs,
+  sitePolicies,
+  siteFaqs,
+  siteSettings,
   getProperty,
   calculateNights,
   formatDisplayDate,
@@ -12,7 +15,9 @@ import {
   validateMobileNumber,
   validateEmailAddress,
   formatEnquirySummaryText,
-  buildEnquiryEmailUrl
+  buildEnquiryEmailUrl,
+  initAnalytics,
+  trackEvent
 } from './properties-data.js';
 
 // ==========================================================================
@@ -619,13 +624,14 @@ function openPropertyOverlay(slug) {
               </div>
               <div class="room-details-box">
                 <h5 class="room-name">${room.name}</h5>
-                <span class="room-occupancy">Max Occupancy: ${room.occupancy}</span>
+                <span class="room-occupancy">Max Occupancy: ${room.occupancy}${room.areaSqFt ? ` &bull; ${room.areaSqFt} sq ft` : ''}</span>
+                ${(room.bedConfiguration || room.bathroomDetails || room.heatingCooling) ? `<p style="font-size: 0.82rem; color: var(--color-stone); opacity: 0.78; margin: 0.35rem 0 0.65rem; line-height: 1.45;">${[room.bedConfiguration, room.bathroomDetails, room.heatingCooling].filter(Boolean).join(' &bull; ')}</p>` : ''}
                 <ul class="room-inclusions-list">
                   ${room.inclusions.split(',').map(inc => `<li class="room-inc-item">${inc.trim()}</li>`).join('')}
                 </ul>
                 <div class="room-price-box">
-                  <span class="room-price-label">Pricing</span>
-                  <span class="room-price-val" style="font-size: 0.95rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--color-copper);">By Enquiry</span>
+                  <span class="room-price-label">${room.startingPrice ? `Starting Tariff (${room.startingPlanType || 'EP'})` : 'Pricing'}</span>
+                  <span class="room-price-val" style="font-size: 0.95rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--color-copper);">${room.startingPrice ? `From ₹${Number(room.startingPrice).toLocaleString('en-IN')} / night <small style="opacity:0.75; font-size:0.75rem;">(+${room.taxPercentage ?? 18}% GST)</small>` : 'By Enquiry'}</span>
                 </div>
               </div>
             </div>
@@ -730,6 +736,8 @@ function openPropertyOverlay(slug) {
         <div class="map-coordinates-box">
           <span class="coord-label">Coordinates & Location</span>
           <span class="coord-val">${data.locationDesc}</span>
+          ${data.travel?.vehicleAdvisory ? `<span class="coord-meta" style="display:block; margin-top:0.5rem; font-size:0.85rem; color: var(--color-stone); opacity:0.8;">Access: ${data.travel.vehicleAdvisory}</span>` : ''}
+          ${data.travel?.permitRequired && data.travel?.permitDetails ? `<span class="coord-meta" style="display:block; margin-top:0.35rem; font-size:0.82rem; color: var(--color-copper); opacity:0.9;">Permit Advisory: ${data.travel.permitDetails}</span>` : ''}
         </div>
         <div class="map-visual-placeholder">
           <svg viewBox="0 0 800 200" class="map-outline-svg">
@@ -928,10 +936,21 @@ propertyOverlay.addEventListener('click', (e) => {
 
 // Bind Featured Property Cards (Left-click opens instant drawer; Cmd/Ctrl/Shift/Middle click allows standard new-tab navigation)
 document.querySelectorAll('.property-card').forEach(card => {
+  const slug = card.getAttribute('data-slug');
+  const prop = slug ? propertiesDb[slug] : null;
+  const actionEl = card.querySelector('.property-card-action');
+  if (prop && actionEl && !card.querySelector('.property-price-hint')) {
+    const hint = document.createElement('span');
+    hint.className = 'property-price-hint';
+    hint.textContent = prop.startingPrice
+      ? `From ₹${Number(prop.startingPrice).toLocaleString('en-IN')} / night`
+      : 'Tariff on Request';
+    actionEl.parentNode.insertBefore(hint, actionEl);
+  }
+
   card.addEventListener('click', (e) => {
     if (!e.ctrlKey && !e.metaKey && !e.shiftKey && e.button === 0) {
       e.preventDefault();
-      const slug = card.getAttribute('data-slug');
       openPropertyOverlay(slug);
     }
   });
@@ -978,6 +997,7 @@ const bookingState = {
 };
 
 function openBookingPortal(presetPropertySlug = "") {
+  trackEvent('booking_wizard_open', { propertySlug: presetPropertySlug || 'general' });
   lastFocusedElement = document.activeElement;
   bookingState.dest = "";
   bookingState.propertySlug = presetPropertySlug;
@@ -1756,24 +1776,142 @@ function formatDate(dateStr) {
 }
 
 // ==========================================================================
-// SCENE 7: PARTNER WITH ITW FORM SUBMISSION
+// SCENE 7: PARTNER WITH ITW FORM SUBMISSION (WHATSAPP & EMAIL HANDOFF)
 // ==========================================================================
 const partnerForm = document.getElementById('partner-collab-form');
 const partnerSuccess = document.getElementById('partner-success');
+const partnerActions = document.getElementById('partner-handoff-actions');
 
 if (partnerForm) {
   partnerForm.addEventListener('submit', (e) => {
     e.preventDefault();
-    const submitBtn = partnerForm.querySelector('.partner-submit-btn');
-    submitBtn.innerText = "Transmitting Proposal...";
-    submitBtn.disabled = true;
+    const name = document.getElementById('partner-name')?.value.trim() || '';
+    const email = document.getElementById('partner-email')?.value.trim() || '';
+    const loc = document.getElementById('partner-loc')?.value.trim() || '';
+    const size = document.getElementById('partner-size')?.value.trim() || '';
+    const msg = document.getElementById('partner-msg')?.value.trim() || '';
 
-    setTimeout(() => {
-      partnerForm.classList.add('hidden');
-      partnerSuccess.classList.remove('hidden');
-    }, 1500);
+    const summary = [
+      'ITW Land & Property Partnership Proposal',
+      `• Name: ${name}`,
+      `• Email: ${email}`,
+      `• Location: ${loc}`,
+      `• Property Size / Description: ${size}`,
+      `• Vision: ${msg}`
+    ].join('\n');
+
+    const waUrl = `https://wa.me/917404385783?text=${encodeURIComponent(summary)}`;
+    const partnerEmail = siteSettings?.partnerEmail || 'partner@intothewild.in';
+    const mailUrl = `mailto:${partnerEmail}?subject=${encodeURIComponent(`ITW Partnership Proposal — ${loc || name}`)}&body=${encodeURIComponent(summary)}`;
+
+    if (partnerActions) {
+      partnerActions.innerHTML = `
+        <a href="${waUrl}" target="_blank" rel="noopener" class="prop-whatsapp-btn">Send via WhatsApp</a>
+        <a href="${mailUrl}" class="prop-direct-book-btn">Send via Email</a>
+        <button type="button" id="copy-partner-proposal" class="prop-direct-page-btn">Copy Proposal</button>
+      `;
+      document.getElementById('copy-partner-proposal')?.addEventListener('click', () => {
+        navigator.clipboard?.writeText(summary);
+      });
+    }
+
+    trackEvent('partner_proposal_prepared', { location: loc });
+    partnerForm.classList.add('hidden');
+    partnerSuccess?.classList.remove('hidden');
   });
 }
+
+// ==========================================================================
+// GUEST INFO MODAL (POLICIES, FAQS & PRIVACY/TERMS) + ANALYTICS + SAVE-DATA
+// ==========================================================================
+initAnalytics();
+
+if (navigator.connection?.saveData) {
+  ['intro-video-element', 'walk-video-element', 'reveal-video-element'].forEach(id => {
+    const vid = document.getElementById(id);
+    if (vid) {
+      vid.removeAttribute('autoplay');
+      vid.preload = 'none';
+      vid.pause();
+    }
+  });
+}
+
+const infoModalOverlay = document.getElementById('info-modal-overlay');
+const infoModalBody = document.getElementById('info-modal-body');
+const closeInfoModalBtn = document.getElementById('close-info-modal');
+
+function openInfoModal(mode) {
+  if (!infoModalOverlay || !infoModalBody) return;
+  let html = '';
+
+  if (mode === 'policies') {
+    html = `
+      <div class="wizard-header">
+        <span class="wizard-step-indicator">ITW Guest Information</span>
+        <h3 class="wizard-title">Booking &amp; Sanctuary Policies</h3>
+      </div>
+      <div style="display: grid; gap: 1rem;">
+        ${(sitePolicies || []).map(p => `
+          <div class="wizard-summary-card glass-card">
+            <div style="color: var(--color-copper); font-weight: 500; margin-bottom: 0.35rem;">${p.title}</div>
+            <p style="font-size: 0.92rem; line-height: 1.6; opacity: 0.88;">${p.content}</p>
+          </div>
+        `).join('')}
+      </div>
+    `;
+  } else if (mode === 'faqs') {
+    html = `
+      <div class="wizard-header">
+        <span class="wizard-step-indicator">ITW Guest Information</span>
+        <h3 class="wizard-title">Frequently Asked Questions</h3>
+      </div>
+      <div style="display: grid; gap: 1rem;">
+        ${(siteFaqs || []).map(f => `
+          <div class="wizard-summary-card glass-card">
+            <div style="color: var(--color-copper); font-weight: 500; margin-bottom: 0.35rem;">${f.question}</div>
+            <p style="font-size: 0.92rem; line-height: 1.6; opacity: 0.88;">${f.answer}</p>
+          </div>
+        `).join('')}
+      </div>
+    `;
+  } else {
+    html = `
+      <div class="wizard-header">
+        <span class="wizard-step-indicator">Legal &amp; Privacy</span>
+        <h3 class="wizard-title">Privacy &amp; Enquiry Terms</h3>
+      </div>
+      <div style="display: grid; gap: 1rem;">
+        <div class="wizard-summary-card glass-card">
+          <div style="color: var(--color-copper); font-weight: 500; margin-bottom: 0.35rem;">Enquiry &amp; Reservation Notice</div>
+          <p style="font-size: 0.92rem; line-height: 1.6; opacity: 0.88;">Submitting an enquiry via this website prepares a message for WhatsApp or email. Availability, bespoke quotations, and applicable taxes are confirmed directly by the ITW reservations team prior to payment.</p>
+        </div>
+        <div class="wizard-summary-card glass-card">
+          <div style="color: var(--color-copper); font-weight: 500; margin-bottom: 0.35rem;">Privacy &amp; Data Handling</div>
+          <p style="font-size: 0.92rem; line-height: 1.6; opacity: 0.88;">Your contact details are used by ITW to respond to your enquiry and coordinate your reservation. When you choose WhatsApp or email, your information is shared through that service. For assistance, contact <a href="mailto:${siteSettings?.officialEmail || 'itwstays@gmail.com'}" style="color: var(--color-copper);">${siteSettings?.officialEmail || 'itwstays@gmail.com'}</a>.</p>
+        </div>
+      </div>
+    `;
+  }
+
+  infoModalBody.innerHTML = html;
+  infoModalOverlay.classList.add('active');
+  infoModalOverlay.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeInfoModal() {
+  if (!infoModalOverlay) return;
+  infoModalOverlay.classList.remove('active');
+  infoModalOverlay.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+}
+
+document.getElementById('footer-policies-link')?.addEventListener('click', (e) => { e.preventDefault(); openInfoModal('policies'); });
+document.getElementById('footer-faqs-link')?.addEventListener('click', (e) => { e.preventDefault(); openInfoModal('faqs'); });
+document.getElementById('footer-privacy-link')?.addEventListener('click', (e) => { e.preventDefault(); openInfoModal('privacy'); });
+closeInfoModalBtn?.addEventListener('click', closeInfoModal);
+infoModalOverlay?.addEventListener('click', (e) => { if (e.target === infoModalOverlay) closeInfoModal(); });
 
 
 // ==========================================================================

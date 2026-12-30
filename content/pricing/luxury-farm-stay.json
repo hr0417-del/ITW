@@ -7,7 +7,7 @@
     "planName": "European Plan (Room Only)",
     "planType": "EP",
     "pricingModel": "per_room",
-    "basePrice": null,
+    "basePrice": 35000,
     "currency": "INR",
     "extraPersonPrice": 0,
     "extraBedPrice": 0,
@@ -28,7 +28,7 @@
     "extraPersonPrice": 0,
     "extraBedPrice": 0,
     "taxPercentage": 18,
-    "isActive": true,
+    "isActive": false,
     "verificationStatus": "PRESENT IN WEBSITE"
   },
   {
@@ -44,7 +44,7 @@
     "extraPersonPrice": 0,
     "extraBedPrice": 0,
     "taxPercentage": 18,
-    "isActive": true,
+    "isActive": false,
     "verificationStatus": "PRESENT IN WEBSITE"
   },
   {
@@ -55,7 +55,7 @@
     "planName": "European Plan (Room Only)",
     "planType": "EP",
     "pricingModel": "per_room",
-    "basePrice": null,
+    "basePrice": 15000,
     "currency": "INR",
     "extraPersonPrice": 0,
     "extraBedPrice": 0,
@@ -76,7 +76,7 @@
     "extraPersonPrice": 0,
     "extraBedPrice": 0,
     "taxPercentage": 18,
-    "isActive": true,
+    "isActive": false,
     "verificationStatus": "PRESENT IN WEBSITE"
   },
   {
@@ -92,7 +92,7 @@
     "extraPersonPrice": 0,
     "extraBedPrice": 0,
     "taxPercentage": 18,
-    "isActive": true,
+    "isActive": false,
     "verificationStatus": "PRESENT IN WEBSITE"
   }
 ]

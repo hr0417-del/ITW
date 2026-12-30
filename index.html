@@ -49,6 +49,7 @@
   <link rel="stylesheet" href="./style.css">
 </head>
 <body>
+  <a href="#main-content" class="skip-to-content">Skip to main content</a>
 
   <!-- Premium Header (Fixed navigation overlay) -->
   <header class="main-header">
@@ -168,6 +169,7 @@
   </section>
 
   <!-- SCENE 2: HERO STICKY PORTAL PUSH -->
+  <main id="main-content">
   <div class="scene-hero-track" id="scene-hero-track">
     <div class="hero-sticky-container" id="hero-sticky-container">
       
@@ -500,11 +502,13 @@
         <button type="submit" class="partner-submit-btn">Submit Collaboration Proposal</button>
       </form>
       <div class="partner-success-msg hidden" id="partner-success">
-        <h4 class="success-title">Proposal Submitted</h4>
-        <p class="success-text">Thank you. Our partnership development team will contact you to discuss your site.</p>
+        <h4 class="success-title">Collaboration Proposal Prepared</h4>
+        <p class="success-text">To complete submission, please transmit your prepared proposal via WhatsApp or Email below.</p>
+        <div id="partner-handoff-actions" style="display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; margin-top: 1.25rem;"></div>
       </div>
     </div>
   </section>
+  </main>
 
   <!-- SCENE 8: FOOTER / FINAL -->
   <footer class="scene" id="scene-final">
@@ -534,9 +538,17 @@
         </div>
         <div class="final-nav-col">
           <span class="final-nav-header">Contact Us</span>
-          <a href="mailto:stay@intothewild.in" class="final-nav-link">stay@intothewild.in</a>
-          <a href="https://wa.me/917404385783" class="final-nav-link" target="_blank">WhatsApp Support</a>
+          <a href="mailto:itwstays@gmail.com" class="final-nav-link">itwstays@gmail.com</a>
+          <a href="https://wa.me/917404385783" class="final-nav-link" target="_blank" rel="noopener">WhatsApp Support</a>
+          <a href="https://instagram.com/itwstays" class="final-nav-link" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://youtube.com/@itwstays" class="final-nav-link" target="_blank" rel="noopener">YouTube</a>
           <span class="final-nav-link" style="opacity:0.6; pointer-events:none;">Uttarakhand, India</span>
+        </div>
+        <div class="final-nav-col">
+          <span class="final-nav-header">Guest Info &amp; Legal</span>
+          <a href="#policies" class="final-nav-link" id="footer-policies-link">Booking Policies</a>
+          <a href="#faqs" class="final-nav-link" id="footer-faqs-link">Guest FAQs</a>
+          <a href="#privacy" class="final-nav-link" id="footer-privacy-link">Privacy &amp; Terms</a>
         </div>
       </div>
 
@@ -627,6 +639,16 @@
         <button type="submit" class="submit-inquiry-btn">Submit Inquiry</button>
       </form>
     </div>
+  <!-- Guest Info / Policies / FAQs Modal -->
+  <div class="booking-portal-overlay" id="info-modal-overlay" aria-hidden="true">
+    <button class="close-overlay-btn" id="close-info-modal" aria-label="Close Guest Information">
+      <svg viewBox="0 0 24 24" width="28" height="28">
+        <path fill="currentColor" d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/>
+      </svg>
+    </button>
+    <div class="booking-portal-content" id="info-modal-body" style="max-width: 780px;"></div>
+  </div>
+
   <!-- Lightbox Overlay -->
   <div id="gallery-lightbox" class="lightbox-overlay hidden">
     <button id="close-lightbox" class="close-lightbox-btn" aria-label="Close Lightbox">

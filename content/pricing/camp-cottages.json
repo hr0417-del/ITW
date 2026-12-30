@@ -60,7 +60,7 @@
     "extraPersonPrice": 0,
     "extraBedPrice": 0,
     "taxPercentage": 18,
-    "isActive": false,
+    "isActive": true,
     "verificationStatus": "PRESENT IN WEBSITE"
   },
   {

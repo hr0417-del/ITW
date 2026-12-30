@@ -6022,3 +6022,76 @@ a.property-card {
   color: var(--color-copper);
   margin: 0.25rem 0 0.5rem;
 }
+
+/* Sanctuary Policies Section Base */
+.prop-policies-section {
+  margin: 3.5rem auto;
+  max-width: 1100px;
+  padding: 0 1.5rem;
+}
+
+/* Mobile Layout, Safe-Area & Tap Ergonomics Optimizations */
+@media (max-width: 768px) {
+  #scene-final {
+    padding-bottom: calc(7rem + env(safe-area-inset-bottom));
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.75rem;
+    margin-top: 2.5rem;
+  }
+
+  .booking-pill-container {
+    bottom: calc(1.25rem + env(safe-area-inset-bottom));
+  }
+
+  .property-detail-overlay,
+  .booking-portal-overlay {
+    min-height: 100dvh;
+  }
+}
+
+@media (max-width: 600px) {
+  .prop-hero-actions {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.85rem;
+  }
+
+  .prop-hero-plan-btn,
+  .prop-hero-page-link,
+  .prop-direct-page-btn,
+  .partner-submit-btn {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+    min-height: 44px;
+  }
+
+  #partner-handoff-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  #partner-handoff-actions > * {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .property-page-main .prop-pillars-section,
+  .property-page-main .prop-gallery-section,
+  .property-page-main .prop-rooms-section,
+  .property-page-main .prop-amenities-section,
+  .property-page-main .prop-policies-section {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .booking-wizard-step {
+    padding: 1.5rem 1.15rem;
+  }
+}

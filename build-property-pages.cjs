@@ -421,7 +421,7 @@ ${cardsHtml}
 
     <!-- Guest Policies & Dining Note -->
     ${(sitePolicies.length > 0 || data.dining) ? `
-    <section class="prop-policies-section" style="margin: 3.5rem auto; max-width: 1100px; padding: 0 1.5rem;">
+    <section class="prop-policies-section">
       <h2 class="prop-reviews-title" style="margin-bottom: 1.5rem;">Sanctuary Policies &amp; Dining</h2>
       <div class="prop-reviews-grid">
         ${data.dining?.description ? `

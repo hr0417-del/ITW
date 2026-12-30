@@ -1835,6 +1835,21 @@ if (navigator.connection?.saveData) {
       vid.pause();
     }
   });
+} else {
+  const revealSection = document.getElementById('scene-walk-reveal');
+  const revealVid = document.getElementById('reveal-video-element');
+  if (revealSection && revealVid && 'IntersectionObserver' in window) {
+    const vidObs = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          revealVid.play().catch(() => {});
+        } else {
+          revealVid.pause();
+        }
+      });
+    }, { rootMargin: '300px 0px' });
+    vidObs.observe(revealSection);
+  }
 }
 
 const infoModalOverlay = document.getElementById('info-modal-overlay');

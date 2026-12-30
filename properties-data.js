@@ -72,7 +72,7 @@ export const propertiesDb = {
       {
         "name": "Luxury Foothills Villa",
         "occupancy": "20 Guests",
-        "inclusions": "Exclusive Villa Use, Organic Breakfast, Farm Tour, Airport Transfer",
+        "inclusions": "Exclusive Villa Use, Farm Tour, Airport Transfer",
         "img": "./properties/luxury-farm-stay/pool-villa-loungers.webp",
         "areaSqFt": null,
         "bedConfiguration": "King Bed",
@@ -94,7 +94,7 @@ export const propertiesDb = {
       {
         "name": "Heritage Orchard Suite",
         "occupancy": "6 Guests",
-        "inclusions": "Organic Breakfast, Chef-led Fruit Baking Session, Orchard Walk",
+        "inclusions": "Chef-led Fruit Baking Session, Orchard Walk",
         "img": "./properties/luxury-farm-stay/teak-bedroom-suite.webp",
         "areaSqFt": null,
         "bedConfiguration": "King Bed",
@@ -143,9 +143,7 @@ export const propertiesDb = {
     "dining": {
       "description": "Mountain farm-to-table cuisine prepared fresh daily with locally sourced ingredients.",
       "mealPlansAvailable": [
-        "CP",
-        "MAP",
-        "AP"
+        "EP"
       ],
       "dietaryAccommodations": [
         "Vegetarian",
@@ -229,7 +227,7 @@ export const propertiesDb = {
       {
         "name": "Glacial River Cottage",
         "occupancy": "2 Guests",
-        "inclusions": "Gourmet Dinner & Breakfast, Riverside Walk Guided Tour",
+        "inclusions": "Riverside Walk Guided Tour",
         "img": "./properties/camp-cottages/cottage-stone-bedroom.webp",
         "areaSqFt": null,
         "bedConfiguration": "King Bed",
@@ -251,7 +249,7 @@ export const propertiesDb = {
       {
         "name": "Luxury Riverside Dome",
         "occupancy": "2 Guests",
-        "inclusions": "Gourmet Dinner & Breakfast, High-Altitude Stargazing Experience",
+        "inclusions": "High-Altitude Stargazing Experience",
         "img": "./properties/camp-cottages/deluxe-timber-suite.webp",
         "areaSqFt": null,
         "bedConfiguration": "King Bed",
@@ -292,9 +290,7 @@ export const propertiesDb = {
     "dining": {
       "description": "Mountain farm-to-table cuisine prepared fresh daily with locally sourced ingredients.",
       "mealPlansAvailable": [
-        "CP",
-        "MAP",
-        "AP"
+        "EP"
       ],
       "dietaryAccommodations": [
         "Vegetarian",
@@ -374,7 +370,7 @@ export const propertiesDb = {
       {
         "name": "Monastery View Room",
         "occupancy": "2 Guests",
-        "inclusions": "Traditional Home Breakfast, Guided Monastery Stroll",
+        "inclusions": "Guided Monastery Stroll",
         "img": "./properties/mountain-homestay/lahauli-attic-bedroom.webp",
         "areaSqFt": null,
         "bedConfiguration": "King Bed",
@@ -396,7 +392,7 @@ export const propertiesDb = {
       {
         "name": "High-Altitude Attic Suite",
         "occupancy": "2 Guests",
-        "inclusions": "Traditional Bukhari Setup, Local Herbal Teas, Home Cooked Dinners",
+        "inclusions": "Traditional Bukhari Setup, Local Herbal Teas",
         "img": "./properties/mountain-homestay/deluxe-bedroom-suite.webp",
         "areaSqFt": null,
         "bedConfiguration": "King Bed",
@@ -445,9 +441,7 @@ export const propertiesDb = {
     "dining": {
       "description": "Mountain farm-to-table cuisine prepared fresh daily with locally sourced ingredients.",
       "mealPlansAvailable": [
-        "CP",
-        "MAP",
-        "AP"
+        "EP"
       ],
       "dietaryAccommodations": [
         "Vegetarian",
@@ -525,7 +519,7 @@ export const propertiesDb = {
       {
         "name": "Duplex Cedar Cottage",
         "occupancy": "3 Guests",
-        "inclusions": "Gourmet Breakfast, Forest Trail Guide",
+        "inclusions": "Forest Trail Guide",
         "img": "./properties/forest-cottages/duplex-loft-stairs.webp",
         "areaSqFt": null,
         "bedConfiguration": "King Bed",
@@ -547,7 +541,7 @@ export const propertiesDb = {
       {
         "name": "Forest Ridge Suite",
         "occupancy": "2 Guests",
-        "inclusions": "Organic Breakfast, Riverside Walk Guided Tour",
+        "inclusions": "Riverside Walk Guided Tour",
         "img": "./properties/forest-cottages/attic-loft-bedroom.webp",
         "areaSqFt": null,
         "bedConfiguration": "King Bed",
@@ -596,9 +590,7 @@ export const propertiesDb = {
     "dining": {
       "description": "Mountain farm-to-table cuisine prepared fresh daily with locally sourced ingredients.",
       "mealPlansAvailable": [
-        "CP",
-        "MAP",
-        "AP"
+        "EP"
       ],
       "dietaryAccommodations": [
         "Vegetarian",
@@ -676,7 +668,7 @@ export const propertiesDb = {
       {
         "name": "Canopy Jacuzzi Suite",
         "occupancy": "2 Guests",
-        "inclusions": "Continental Breakfast, Private BBQ Setup on Deck",
+        "inclusions": "Private BBQ Setup on Deck",
         "img": "./properties/luxury-tree-house/tree-trunk-canopy-bedroom.webp",
         "areaSqFt": null,
         "bedConfiguration": "King Bed",
@@ -698,7 +690,7 @@ export const propertiesDb = {
       {
         "name": "Pine Forest Loft",
         "occupancy": "2 Guests",
-        "inclusions": "Continental Breakfast, Stargazing Telescope Use",
+        "inclusions": "Stargazing Telescope Use",
         "img": "./properties/luxury-tree-house/cedar-loft-bedroom.webp",
         "areaSqFt": null,
         "bedConfiguration": "King Bed",
@@ -739,9 +731,7 @@ export const propertiesDb = {
     "dining": {
       "description": "Mountain farm-to-table cuisine prepared fresh daily with locally sourced ingredients.",
       "mealPlansAvailable": [
-        "CP",
-        "MAP",
-        "AP"
+        "EP"
       ],
       "dietaryAccommodations": [
         "Vegetarian",
@@ -821,7 +811,7 @@ export const propertiesDb = {
       {
         "name": "Frontier Glamping Dome",
         "occupancy": "2 Guests",
-        "inclusions": "Traditional Buffet Breakfast & Dinner, Guided border trail stroll",
+        "inclusions": "Guided border trail stroll",
         "img": "./properties/frontier-camp/luxury-glamping-tent-interior.webp",
         "areaSqFt": null,
         "bedConfiguration": "King Bed",
@@ -843,7 +833,7 @@ export const propertiesDb = {
       {
         "name": "Shyok Riverfront Dome",
         "occupancy": "2 Guests",
-        "inclusions": "Traditional Buffet Breakfast & Dinner, Balti Culinary Curation Experience",
+        "inclusions": "Balti Culinary Curation Experience",
         "img": "./properties/frontier-camp/camp-marigold-pathway.webp",
         "areaSqFt": null,
         "bedConfiguration": "King Bed",
@@ -884,9 +874,7 @@ export const propertiesDb = {
     "dining": {
       "description": "Mountain farm-to-table cuisine prepared fresh daily with locally sourced ingredients.",
       "mealPlansAvailable": [
-        "CP",
-        "MAP",
-        "AP"
+        "EP"
       ],
       "dietaryAccommodations": [
         "Vegetarian",
@@ -969,7 +957,7 @@ export const propertiesDb = {
       {
         "name": "Deodar Valley Hut",
         "occupancy": "2 Guests",
-        "inclusions": "Gourmet Breakfast, Forest walk, Telescope Session",
+        "inclusions": "Forest walk, Telescope Session",
         "img": "./properties/mountain-huts/ridge-stone-cottages-mist.webp",
         "areaSqFt": null,
         "bedConfiguration": "King Bed",
@@ -991,7 +979,7 @@ export const propertiesDb = {
       {
         "name": "Ridge View Stone Cabin",
         "occupancy": "2 Guests",
-        "inclusions": "Gourmet Breakfast, Bukhari Heater Setup, Private Guide",
+        "inclusions": "Bukhari Heater Setup, Private Guide",
         "img": "./properties/mountain-huts/veranda-dining-hall-interior.webp",
         "areaSqFt": null,
         "bedConfiguration": "King Bed",
@@ -1032,9 +1020,7 @@ export const propertiesDb = {
     "dining": {
       "description": "Mountain farm-to-table cuisine prepared fresh daily with locally sourced ingredients.",
       "mealPlansAvailable": [
-        "CP",
-        "MAP",
-        "AP"
+        "EP"
       ],
       "dietaryAccommodations": [
         "Vegetarian",
@@ -1111,7 +1097,7 @@ export const propertiesDb = {
       {
         "name": "Ridge Camp Hut",
         "occupancy": "2 Guests",
-        "inclusions": "All meals included, Guided sunset ridge trek",
+        "inclusions": "Guided sunset ridge trek",
         "img": "./properties/camp-huts/stone-cottages-terrace.webp",
         "areaSqFt": null,
         "bedConfiguration": "King Bed",
@@ -1133,7 +1119,7 @@ export const propertiesDb = {
       {
         "name": "High Forest Safari Tent",
         "occupancy": "2 Guests",
-        "inclusions": "All meals included, Stargazing Circle Curation",
+        "inclusions": "Stargazing Circle Curation",
         "img": "./properties/camp-huts/terraced-stone-steps-pathway.webp",
         "areaSqFt": null,
         "bedConfiguration": "King Bed",
@@ -1174,9 +1160,7 @@ export const propertiesDb = {
     "dining": {
       "description": "Mountain farm-to-table cuisine prepared fresh daily with locally sourced ingredients.",
       "mealPlansAvailable": [
-        "CP",
-        "MAP",
-        "AP"
+        "EP"
       ],
       "dietaryAccommodations": [
         "Vegetarian",
@@ -1237,8 +1221,8 @@ export const siteFaqs = [
   },
   {
     "id": "faq-meals-included",
-    "question": "Are meals included in the stays?",
-    "answer": "Most sanctuaries feature fresh organic breakfast. Bespoke meal packages (CP, MAP, AP) can be arranged with our culinary teams prior to arrival.",
+    "question": "Are meals included in the stay tariffs?",
+    "answer": "All sanctuaries are booked on an EP (Room Only) basis. Freshly prepared local meals and bespoke dining experiences can be arranged on request at the property.",
     "category": "dining",
     "isGlobal": true
   },

@@ -1,9 +1,7 @@
 {
   "propertySlug": "camp-huts",
   "mealPlansAvailable": [
-    "CP",
-    "MAP",
-    "AP"
+    "EP"
   ],
   "description": "Mountain farm-to-table cuisine prepared fresh daily with locally sourced ingredients.",
   "specialExperiences": [],

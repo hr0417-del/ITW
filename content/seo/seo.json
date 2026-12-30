@@ -2,63 +2,63 @@
   "luxury-farm-stay": {
     "metaTitle": "ITW Luxury Farm Stay | Into The Wild - Slow Travel Sanctuaries",
     "metaDescription": "A private agricultural oasis nestled in the foothills of Dehradun.",
-    "canonicalUrl": "https://hr0417-del.github.io/ITW/properties/luxury-farm-stay/",
+    "canonicalUrl": "https://itwstays.in/properties/luxury-farm-stay/",
     "ogImage": "./properties/luxury-farm-stay/hero.webp",
     "ogType": "website"
   },
   "camp-cottages": {
     "metaTitle": "ITW Camp & Cottages | Into The Wild - Slow Travel Sanctuaries",
     "metaDescription": "Sleep beside the rushing Bhaga River on the Manali-Leh Highway.",
-    "canonicalUrl": "https://hr0417-del.github.io/ITW/properties/camp-cottages/",
+    "canonicalUrl": "https://itwstays.in/properties/camp-cottages/",
     "ogImage": "./properties/camp-cottages/hero.webp",
     "ogType": "website"
   },
   "mountain-homestay": {
     "metaTitle": "ITW Mountain Homestay | Into The Wild - Slow Travel Sanctuaries",
     "metaDescription": "Authentic Himalayan lifestyle facing the Kardang Monastery.",
-    "canonicalUrl": "https://hr0417-del.github.io/ITW/properties/mountain-homestay/",
+    "canonicalUrl": "https://itwstays.in/properties/mountain-homestay/",
     "ogImage": "./properties/mountain-homestay/hero.webp",
     "ogType": "website"
   },
   "forest-cottages": {
     "metaTitle": "ITW Forest Cottages | Into The Wild - Slow Travel Sanctuaries",
     "metaDescription": "Cozy duplex stone cabins built deep inside pine woods.",
-    "canonicalUrl": "https://hr0417-del.github.io/ITW/properties/forest-cottages/",
+    "canonicalUrl": "https://itwstays.in/properties/forest-cottages/",
     "ogImage": "./properties/forest-cottages/hero.avif",
     "ogType": "website"
   },
   "luxury-tree-house": {
     "metaTitle": "ITW Luxury Tree House | Into The Wild - Slow Travel Sanctuaries",
     "metaDescription": "Live above the canopy in a high-elevation jacuzzi deck.",
-    "canonicalUrl": "https://hr0417-del.github.io/ITW/properties/luxury-tree-house/",
+    "canonicalUrl": "https://itwstays.in/properties/luxury-tree-house/",
     "ogImage": "./properties/luxury-tree-house/hero.avif",
     "ogType": "website"
   },
   "frontier-camp": {
     "metaTitle": "ITW Frontier Camp | Into The Wild - Slow Travel Sanctuaries",
     "metaDescription": "A luxury dome outpost nestled on the edge of the Shyok River.",
-    "canonicalUrl": "https://hr0417-del.github.io/ITW/properties/frontier-camp/",
+    "canonicalUrl": "https://itwstays.in/properties/frontier-camp/",
     "ogImage": "./properties/frontier-camp/hero.webp",
     "ogType": "website"
   },
   "mountain-huts": {
     "metaTitle": "ITW Mountain Huts | Into The Wild - Slow Travel Sanctuaries",
     "metaDescription": "Wake up above the clouds inside an ancient oak woodland.",
-    "canonicalUrl": "https://hr0417-del.github.io/ITW/properties/mountain-huts/",
+    "canonicalUrl": "https://itwstays.in/properties/mountain-huts/",
     "ogImage": "./properties/mountain-huts/hero.webp",
     "ogType": "website"
   },
   "camp-huts": {
     "metaTitle": "ITW Camp & Huts | Into The Wild - Slow Travel Sanctuaries",
     "metaDescription": "Dwell under the stars, surrounded by high altitude ridges.",
-    "canonicalUrl": "https://hr0417-del.github.io/ITW/properties/camp-huts/",
+    "canonicalUrl": "https://itwstays.in/properties/camp-huts/",
     "ogImage": "./properties/camp-huts/hero.webp",
     "ogType": "website"
   },
   "homepage": {
     "metaTitle": "Into The Wild — Cinematic Slow Travel Sanctuaries & Retreats",
     "metaDescription": "Private slow luxury wilderness retreats in Uttarakhand, Himachal Pradesh, and Ladakh. Designed for stillness.",
-    "canonicalUrl": "https://hr0417-del.github.io/ITW/",
+    "canonicalUrl": "https://itwstays.in/",
     "ogImage": "./properties/luxury-farm-stay/hero.webp",
     "ogType": "website"
   }

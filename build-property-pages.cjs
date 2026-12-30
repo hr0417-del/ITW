@@ -9,7 +9,7 @@ const path = require('path');
 async function generate() {
   const { propertiesDb, propertySlugs, sitePolicies = [], siteSettings = {} } = await import('./properties-data.js');
 
-  const BASE_URL = 'https://hr0417-del.github.io/ITW';
+  const BASE_URL = 'https://itwstays.in';
   const officialEmail = siteSettings.officialEmail || 'itwstays@gmail.com';
 
   // 1. Generate Individual Property Pages

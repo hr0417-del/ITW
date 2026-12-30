@@ -37,17 +37,17 @@ async function runValidation() {
 
   // Check 3: Sitemap contents
   const sitemapContent = fs.readFileSync(path.join(distDir, 'sitemap.xml'), 'utf8');
-  assert(sitemapContent.includes('https://hr0417-del.github.io/ITW/'), 'sitemap.xml contains homepage URL');
+  assert(sitemapContent.includes('https://itwstays.in/'), 'sitemap.xml contains homepage URL');
   for (const slug of propertySlugs) {
     assert(
-      sitemapContent.includes(`https://hr0417-del.github.io/ITW/properties/${slug}/`),
+      sitemapContent.includes(`https://itwstays.in/properties/${slug}/`),
       `sitemap.xml contains URL for ${slug}`
     );
   }
 
   // Check 4: Robots.txt content
   const robotsContent = fs.readFileSync(path.join(distDir, 'robots.txt'), 'utf8');
-  assert(robotsContent.includes('Sitemap: https://hr0417-del.github.io/ITW/sitemap.xml'), 'robots.txt specifies correct sitemap URL');
+  assert(robotsContent.includes('Sitemap: https://itwstays.in/sitemap.xml'), 'robots.txt specifies correct sitemap URL');
 
   // Check 5: Inspect each property's generated HTML in dist/
   for (const slug of propertySlugs) {
@@ -65,14 +65,14 @@ async function runValidation() {
 
     // Canonical
     assert(
-      html.includes(`<link rel="canonical" href="https://hr0417-del.github.io/ITW/properties/${slug}/">`),
+      html.includes(`<link rel="canonical" href="https://itwstays.in/properties/${slug}/">`),
       `${slug}: correct GitHub Pages canonical URL`
     );
 
     // Open Graph
     assert(html.includes(`<meta property="og:title" content="${data.name} — ${data.loc}">`), `${slug}: valid og:title`);
-    assert(html.includes(`<meta property="og:url" content="https://hr0417-del.github.io/ITW/properties/${slug}/">`), `${slug}: valid og:url`);
-    assert(html.includes('<meta property="og:image" content="https://hr0417-del.github.io/ITW/'), `${slug}: valid og:image absolute URL`);
+    assert(html.includes(`<meta property="og:url" content="https://itwstays.in/properties/${slug}/">`), `${slug}: valid og:url`);
+    assert(html.includes('<meta property="og:image" content="https://itwstays.in/'), `${slug}: valid og:image absolute URL`);
     assert(html.includes('<meta property="og:type" content="website">'), `${slug}: og:type website`);
 
     // Twitter

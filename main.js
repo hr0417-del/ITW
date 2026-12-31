@@ -29,11 +29,11 @@ const destinationData = {
     tagline: "Where forests whisper.",
     wind: 0.15, river: 0.4, rain: 0.25,
     items: [
-      { cat: "dwell", title: "Tree House Canopy", desc: "Suspended above the valley, listen to the river beneath and pine needles rustling in the wind.", img: "https://images.unsplash.com/photo-1542401886-65d6c61db217?auto=format&fit=crop&w=800&q=80" },
-      { cat: "sanctuary", title: "Stone & Wood Cottage", desc: "Handcrafted stone cottage tucked into a cedar glade. Warm hearths and local slate roofs.", img: "https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=800&q=80" },
-      { cat: "wander", title: "Waterfall Trail", desc: "Follow the hidden mossy path down to the crystal cascade. Let the cold glacial spray awaken you.", img: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" },
-      { cat: "belong", title: "Village Walk", desc: "Meander through old wooden hamlets, sharing conversations and freshly brewed herbal tea.", img: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" },
-      { cat: "gather", title: "Local Cedar Café", desc: "Earthy scents of woodfire coffee, local red rice sourdough, and fireside mountain tunes.", img: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" }
+      { cat: "dwell", title: "Tree House Canopy", desc: "Suspended above the valley, listen to the river beneath and pine needles rustling in the wind.", img: "./properties/luxury-tree-house/tree-trunk-canopy-bedroom.webp" },
+      { cat: "sanctuary", title: "Stone & Wood Cottage", desc: "Handcrafted stone cottage tucked into a cedar glade. Warm hearths and local slate roofs.", img: "./properties/forest-cottages/duplex-loft-stairs.webp" },
+      { cat: "wander", title: "Waterfall Trail", desc: "Follow the hidden mossy path down to the crystal cascade. Let the cold glacial spray awaken you.", img: "./properties/forest-cottages/forest-canopy-corridor.webp" },
+      { cat: "belong", title: "Village Walk", desc: "Meander through old wooden hamlets, sharing conversations and freshly brewed herbal tea.", img: "./properties/forest-cottages/pine-forest-veranda-view.webp" },
+      { cat: "gather", title: "Local Cedar Café", desc: "Earthy scents of woodfire coffee, local red rice sourdough, and fireside mountain tunes.", img: "./properties/forest-cottages/forest-veranda-lounge.webp" }
     ]
   },
   jispa: {
@@ -41,11 +41,11 @@ const destinationData = {
     tagline: "Wake up where the Himalayas begin.",
     wind: 0.35, river: 0.5, rain: 0.0,
     items: [
-      { cat: "dwell", title: "Glacial River Cabin", desc: "Overlooking the sweeping gravel bed of the Bhaga River, crafted in minimal steel and glass.", img: "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80" },
-      { cat: "sanctuary", title: "Mountain Base camp", desc: "Stone huts aligned with high pass paths, offering steam baths and fireside stargazing decks.", img: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" },
-      { cat: "wander", title: "Glacier Moraine Walk", desc: "Trek over raw, wind-swept slate trails and alpine lakes, guided by native high-altitude mountaineers.", img: "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=80" },
-      { cat: "belong", title: "Sea Buckthorn Forage", desc: "Gather deep-orange mountain berries with local farmers under an intense cobalt sky.", img: "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" },
-      { cat: "gather", title: "Nomad Hearth", desc: "Fireside stories of shepherd routes while enjoying local salted butter tea and roasted barley.", img: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" }
+      { cat: "dwell", title: "Glacial River Cabin", desc: "Overlooking the sweeping gravel bed of the Bhaga River, crafted in minimal steel and glass.", img: "./properties/camp-cottages/hero.webp" },
+      { cat: "sanctuary", title: "Mountain Base camp", desc: "Stone huts aligned with high pass paths, offering steam baths and fireside stargazing decks.", img: "./properties/camp-cottages/snow-peaks-mountain-chalets.webp" },
+      { cat: "wander", title: "Glacier Moraine Walk", desc: "Trek over raw, wind-swept slate trails and alpine lakes, guided by native high-altitude mountaineers.", img: "./properties/camp-cottages/baralacha-pass-travelers.webp" },
+      { cat: "belong", title: "Sea Buckthorn Forage", desc: "Gather deep-orange mountain berries with local farmers under an intense cobalt sky.", img: "./properties/camp-cottages/blue-chalets-alpine-lawn.webp" },
+      { cat: "gather", title: "Nomad Hearth", desc: "Fireside stories of shepherd routes while enjoying local salted butter tea and roasted barley.", img: "./properties/camp-cottages/illuminated-chalets-night.webp" }
     ]
   },
   keylong: {
@@ -53,11 +53,11 @@ const destinationData = {
     tagline: "Monastery ridge stillness.",
     wind: 0.3, river: 0.1, rain: 0.0,
     items: [
-      { cat: "dwell", title: "Monastery Chalet", desc: "Draped on the cliffside facing the Kardang monastery. Awaken to Buddhist wind-chimes and deep trumpets.", img: "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" },
-      { cat: "sanctuary", title: "Slate Peak Outpost", desc: "A cozy stone outpost with sweeping mountain views and local wool blankets.", img: "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80" },
-      { cat: "wander", title: "Kardang Ridge Trail", desc: "Climb through juniper fields up to the ancient monastery, overlooking the white-tipped peak.", img: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" },
-      { cat: "belong", title: "Clay Crafting", desc: "Learn to knead and form clay pots with village elders in their mud-plastered workshops.", img: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" },
-      { cat: "gather", title: "Prayer Circle Cafe", desc: "Enjoy organic millet cakes and green mountain tea alongside village storytellers.", img: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" }
+      { cat: "dwell", title: "Monastery Chalet", desc: "Draped on the cliffside facing the Kardang monastery. Awaken to Buddhist wind-chimes and deep trumpets.", img: "./properties/mountain-homestay/hero.webp" },
+      { cat: "sanctuary", title: "Slate Peak Outpost", desc: "A cozy stone outpost with sweeping mountain views and local wool blankets.", img: "./properties/mountain-homestay/lahauli-attic-bedroom.webp" },
+      { cat: "wander", title: "Kardang Ridge Trail", desc: "Climb through juniper fields up to the ancient monastery, overlooking the white-tipped peak.", img: "./properties/mountain-homestay/valley-view-balcony.webp" },
+      { cat: "belong", title: "Clay Crafting", desc: "Learn to knead and form clay pots with village elders in their mud-plastered workshops.", img: "./properties/mountain-homestay/garden-cafe-canopy.webp" },
+      { cat: "gather", title: "Prayer Circle Cafe", desc: "Enjoy organic millet cakes and green mountain tea alongside village storytellers.", img: "./properties/mountain-homestay/rooftop-terrace-panoramic.webp" }
     ]
   },
   turtuk: {
@@ -65,11 +65,11 @@ const destinationData = {
     tagline: "The threshold of Karakoram.",
     wind: 0.4, river: 0.2, rain: 0.0,
     items: [
-      { cat: "dwell", title: "Balti Stone Cabin", desc: "Built with dry-stacked grey granite, looking out on apricot orchards and the Shyok River gorge.", img: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" },
-      { cat: "sanctuary", title: "Valley Oasis Suite", desc: "Surrounded by vertical mountain cliffs. Feel the quietness of the last village before the border.", img: "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" },
-      { cat: "wander", title: "Apricot Orchard Walk", desc: "Stroll beneath blooming fruit trees, gathering fresh walnuts alongside the river canals.", img: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" },
-      { cat: "belong", title: "Balti Kitchen Art", desc: "Grind walnut-chutney on flat stones and bake sourdough balti breads in clay pit ovens.", img: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" },
-      { cat: "gather", title: "Karakoram Hearth", desc: "Listen to histories of old Silk Road travels, shared around warm charcoal burners.", img: "https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=800&q=80" }
+      { cat: "dwell", title: "Balti Stone Cabin", desc: "Built with dry-stacked grey granite, looking out on apricot orchards and the Shyok River gorge.", img: "./properties/frontier-camp/hero.webp" },
+      { cat: "sanctuary", title: "Valley Oasis Suite", desc: "Surrounded by vertical mountain cliffs. Feel the quietness of the last village before the border.", img: "./properties/frontier-camp/luxury-glamping-tent-interior.webp" },
+      { cat: "wander", title: "Apricot Orchard Walk", desc: "Stroll beneath blooming fruit trees, gathering fresh walnuts alongside the river canals.", img: "./properties/frontier-camp/camp-marigold-pathway.webp" },
+      { cat: "belong", title: "Balti Kitchen Art", desc: "Grind walnut-chutney on flat stones and bake sourdough balti breads in clay pit ovens.", img: "./properties/frontier-camp/turtuk-camp-hospitality.webp" },
+      { cat: "gather", title: "Karakoram Hearth", desc: "Listen to histories of old Silk Road travels, shared around warm charcoal burners.", img: "./properties/frontier-camp/illuminated-camp-night-pathway.webp" }
     ]
   },
   chakrata: {
@@ -77,11 +77,11 @@ const destinationData = {
     tagline: "Reclaim your relationship with stillness.",
     wind: 0.2, river: 0.1, rain: 0.3,
     items: [
-      { cat: "dwell", title: "Pine Sanctuary Villa", desc: "Tucked inside deep, ancient oak groves. Rest to the smell of cedar woodsmoke and mountain mist.", img: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80" },
-      { cat: "sanctuary", title: "High Forest Cabin", desc: "A cozy red-sandstone chalet with massive stone fireplaces, and copper bathtubs.", img: "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=800&q=80" },
-      { cat: "wander", title: "Budher Cave Trek", desc: "Descend into limestone caves and meadows carpeted in yellow alpine wildflowers.", img: "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=80" },
-      { cat: "belong", title: "Forest Foraging", desc: "Discover wild mushrooms and ferns with forest rangers under towering deodar tree canopies.", img: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" },
-      { cat: "gather", title: "Tiger Hill Campfire", desc: "Acoustic mountain songs and warm local honey-lemon elixirs beneath high oak boughs.", img: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" }
+      { cat: "dwell", title: "Pine Sanctuary Villa", desc: "Tucked inside deep, ancient oak groves. Rest to the smell of cedar woodsmoke and mountain mist.", img: "./properties/mountain-huts/hero.webp" },
+      { cat: "sanctuary", title: "High Forest Cabin", desc: "A cozy red-sandstone chalet with massive stone fireplaces, and copper bathtubs.", img: "./properties/mountain-huts/ridge-stone-cottages-mist.webp" },
+      { cat: "wander", title: "Budher Cave Trek", desc: "Descend into limestone caves and meadows carpeted in yellow alpine wildflowers.", img: "./properties/mountain-huts/chalet-pathway-valley-walk.webp" },
+      { cat: "belong", title: "Forest Foraging", desc: "Discover wild mushrooms and ferns with forest rangers under towering deodar tree canopies.", img: "./properties/camp-huts/stone-pathway-gardens.webp" },
+      { cat: "gather", title: "Tiger Hill Campfire", desc: "Acoustic mountain songs and warm local honey-lemon elixirs beneath high oak boughs.", img: "./properties/mountain-huts/veranda-dining-hall-interior.webp" }
     ]
   },
   dehradun: {
@@ -89,11 +89,11 @@ const destinationData = {
     tagline: "Comfort in the shade of Sal forests.",
     wind: 0.1, river: 0.2, rain: 0.2,
     items: [
-      { cat: "dwell", title: "Sal Forest Retreat", desc: "Spread across organic tea gardens and green hills. Open brick patios catching warm foothill breezes.", img: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" },
-      { cat: "sanctuary", title: "Orchard Cottage", desc: "Surrounded by mango and litchi orchards, featuring dynamic water fountains and a pool.", img: "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=800&q=80" },
-      { cat: "wander", title: "Tea Orchard Trail", desc: "Walk through green garden ridges, learning traditional tea leaf hand-rolling techniques.", img: "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=80" },
-      { cat: "belong", title: "Clay Tile Baking", desc: "Press and bake clay roof-tiles with local kiln workers in traditional wood-ovens.", img: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" },
-      { cat: "gather", title: "Foothills Lantern Diner", desc: "A quiet, candlelit table under giant mango trees, sampling organic dishes made from farm produce.", img: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" }
+      { cat: "dwell", title: "Sal Forest Retreat", desc: "Spread across organic tea gardens and green hills. Open brick patios catching warm foothill breezes.", img: "./properties/luxury-farm-stay/hero.webp" },
+      { cat: "sanctuary", title: "Orchard Cottage", desc: "Surrounded by mango and litchi orchards, featuring dynamic water fountains and a pool.", img: "./properties/luxury-farm-stay/pool-villa-loungers.webp" },
+      { cat: "wander", title: "Tea Orchard Trail", desc: "Walk through green garden ridges, learning traditional tea leaf hand-rolling techniques.", img: "./properties/luxury-farm-stay/stone-cottage-porch.webp" },
+      { cat: "belong", title: "Clay Tile Baking", desc: "Press and bake clay roof-tiles with local kiln workers in traditional wood-ovens.", img: "./properties/luxury-farm-stay/veranda-coffee-terrace.webp" },
+      { cat: "gather", title: "Foothills Lantern Diner", desc: "A quiet, candlelit table under giant mango trees, sampling organic dishes made from farm produce.", img: "./properties/luxury-farm-stay/evening-bbq-bonfire.webp" }
     ]
   }
 };
@@ -940,26 +940,19 @@ document.querySelectorAll('.region-filter-btn').forEach(btn => {
   });
 });
 
-// Bind Featured Property Cards (Left-click opens instant drawer; Cmd/Ctrl/Shift/Middle click allows standard new-tab navigation)
+// Featured Property Cards navigate directly to their dedicated sanctuary page (/properties/<slug>/)
 document.querySelectorAll('.property-card').forEach(card => {
   const slug = card.getAttribute('data-slug');
   const prop = slug ? propertiesDb[slug] : null;
-  const actionEl = card.querySelector('.property-card-action');
-  if (prop && actionEl && !card.querySelector('.property-price-hint')) {
+  const contentEl = card.querySelector('.property-content');
+  if (prop && contentEl && !card.querySelector('.property-price-hint')) {
     const hint = document.createElement('span');
     hint.className = 'property-price-hint';
     hint.textContent = prop.startingPrice
       ? `From ₹${Number(prop.startingPrice).toLocaleString('en-IN')} / night`
       : 'Tariff on Request';
-    actionEl.parentNode.insertBefore(hint, actionEl);
+    contentEl.appendChild(hint);
   }
-
-  card.addEventListener('click', (e) => {
-    if (!e.ctrlKey && !e.metaKey && !e.shiftKey && e.button === 0) {
-      e.preventDefault();
-      openPropertyOverlay(slug);
-    }
-  });
 });
 
 // Handle hash routing on page load & hashchange

@@ -48,7 +48,6 @@ async function generate() {
             <div class="property-content">
               <span class="property-location">${otherData.loc}, ${otherData.dest}</span>
               <h3 class="property-name">${otherData.name}</h3>
-              <p class="property-desc">${otherData.quote}</p>
             </div>
           </a>
         `;
@@ -333,52 +332,6 @@ ${cardsHtml}
       </div>
     </section>` : ''}
 
-    <!-- Amenities Grid -->
-    <section class="prop-amenities-section">
-      <h2 class="prop-amenities-title">Amenities</h2>
-      <div class="prop-amenities-grid">
-        ${(data.amenities || []).map(ame => `
-          <div class="amenity-item">
-            <span class="amenity-dot"></span>
-            <span>${ame}</span>
-          </div>
-        `).join('')}
-      </div>
-    </section>
-
-    <!-- Curated Experiences -->
-    <section class="prop-experiences-section">
-      <h2 class="prop-experiences-title">Curated Experiences</h2>
-      <div class="prop-experiences-grid">
-        ${(data.experiences || []).map(exp => `
-          <div class="experience-detail-item">
-            <span class="exp-bullet"></span>
-            <span>${exp}</span>
-          </div>
-        `).join('')}
-      </div>
-    </section>
-
-    <!-- Customize Stay -->
-    ${(data.services && data.services.length > 0) ? `
-    <section class="prop-customize-section">
-      <h2 class="prop-customize-title">Customize Your Stay</h2>
-      <p class="prop-customize-desc">Select from our bespoke on-site services to tailor your experience.</p>
-      <div class="prop-services-grid">
-        ${data.services.map(ser => `
-          <div class="service-item">
-            <svg class="service-check" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" style="color: var(--color-copper); margin-right: 0.75rem; flex-shrink: 0;">
-              <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
-            </svg>
-            <span>${ser}</span>
-          </div>
-        `).join('')}
-      </div>
-      <div style="margin-top: 2rem;">
-        <a href="https://wa.me/917404385783?text=${encodeURIComponent(`Hi ITW Team, I am interested in customizing my stay at ${data.name}. I would like to enquire about: ${(data.services || []).join(', ')}.`)}" class="prop-direct-book-btn" id="prop-customize-trigger" target="_blank" rel="noopener">Enquire on WhatsApp</a>
-      </div>
-    </section>` : ''}
-
     <!-- Sanctuary Location -->
     <section class="prop-map-section">
       <h2 class="prop-map-title">Sanctuary Location</h2>
@@ -419,23 +372,24 @@ ${cardsHtml}
       </div>
     </section>` : ''}
 
-    <!-- Guest Policies & Dining Note -->
+    <!-- Guest Policies & Dining Accordion -->
     ${(sitePolicies.length > 0 || data.dining) ? `
     <section class="prop-policies-section">
-      <h2 class="prop-reviews-title" style="margin-bottom: 1.5rem;">Sanctuary Policies &amp; Dining</h2>
-      <div class="prop-reviews-grid">
-        ${data.dining?.description ? `
-        <div class="glass-card" style="padding: 1.75rem; border-radius: 4px; background: rgba(30, 36, 32, 0.25); border: 1px solid rgba(247, 243, 236, 0.06);">
-          <h3 style="font-family: var(--font-serif); font-size: 1.15rem; color: var(--color-copper); margin-bottom: 0.6rem;">Dining &amp; Meal Plans</h3>
-          <p style="font-size: 0.92rem; color: var(--color-stone); opacity: 0.85; line-height: 1.6;">${data.dining.description}</p>
-          ${data.dining.mealPlansAvailable?.length ? `<p style="font-size: 0.8rem; color: var(--color-copper); margin-top: 0.65rem;">Available Plans: ${data.dining.mealPlansAvailable.join(' • ')}</p>` : ''}
-        </div>` : ''}
-        ${sitePolicies.map(pol => `
-        <div class="glass-card" style="padding: 1.75rem; border-radius: 4px; background: rgba(30, 36, 32, 0.25); border: 1px solid rgba(247, 243, 236, 0.06);">
-          <h3 style="font-family: var(--font-serif); font-size: 1.15rem; color: var(--color-copper); margin-bottom: 0.6rem;">${pol.title}</h3>
-          <p style="font-size: 0.92rem; color: var(--color-stone); opacity: 0.85; line-height: 1.6;">${pol.content}</p>
-        </div>`).join('')}
-      </div>
+      <details class="prop-policies-accordion glass-card">
+        <summary class="prop-policies-summary">Sanctuary Policies &amp; Dining &bull; EP Room Only &bull; Check-in 14:00 / Out 11:00</summary>
+        <div class="prop-reviews-grid" style="margin-top: 1.5rem;">
+          ${data.dining?.description ? `
+          <div class="glass-card" style="padding: 1.5rem; border-radius: 4px; background: rgba(30, 36, 32, 0.25); border: 1px solid rgba(247, 243, 236, 0.06);">
+            <h3 style="font-family: var(--font-serif); font-size: 1.1rem; color: var(--color-copper); margin-bottom: 0.5rem;">Dining (${(data.dining.mealPlansAvailable || ['EP']).join(', ')})</h3>
+            <p style="font-size: 0.9rem; color: var(--color-stone); opacity: 0.85; line-height: 1.55;">${data.dining.description}</p>
+          </div>` : ''}
+          ${sitePolicies.map(pol => `
+          <div class="glass-card" style="padding: 1.5rem; border-radius: 4px; background: rgba(30, 36, 32, 0.25); border: 1px solid rgba(247, 243, 236, 0.06);">
+            <h3 style="font-family: var(--font-serif); font-size: 1.1rem; color: var(--color-copper); margin-bottom: 0.5rem;">${pol.title}</h3>
+            <p style="font-size: 0.9rem; color: var(--color-stone); opacity: 0.85; line-height: 1.55;">${pol.content}</p>
+          </div>`).join('')}
+        </div>
+      </details>
     </section>` : ''}
 
     <!-- Booking CTA Bar -->

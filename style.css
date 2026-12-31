@@ -6095,3 +6095,35 @@ a.property-card {
     padding: 1.5rem 1.15rem;
   }
 }
+
+/* Collapsible Policies Accordion */
+.prop-policies-accordion {
+  padding: 1.25rem 1.5rem;
+  border-radius: 4px;
+  background: rgba(30, 36, 32, 0.25);
+  border: 1px solid rgba(247, 243, 236, 0.08);
+}
+
+.prop-policies-summary {
+  cursor: pointer;
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  color: var(--color-copper);
+  letter-spacing: 0.02em;
+  list-style: none;
+}
+
+.prop-policies-summary::-webkit-details-marker {
+  display: none;
+}
+
+.prop-policies-summary::after {
+  content: '+';
+  float: right;
+  font-family: var(--font-sans);
+  font-size: 1.2rem;
+}
+
+.prop-policies-accordion[open] .prop-policies-summary::after {
+  content: '−';
+}

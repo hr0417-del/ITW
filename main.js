@@ -819,10 +819,6 @@ function openPropertyOverlay(slug) {
     ${pillarsHtml}
     ${galleryHtml}
     ${roomsHtml}
-    ${amenitiesHtml}
-    ${experiencesHtml}
-    ${customizeHtml}
-    ${nearbyHtml}
     ${mapHtml}
     ${reviewsHtml}
 

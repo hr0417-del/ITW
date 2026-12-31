@@ -816,7 +816,6 @@ function openPropertyOverlay(slug) {
       <p class="prop-description-body">${data.about}</p>
     </div>
 
-    ${pillarsHtml}
     ${galleryHtml}
     ${roomsHtml}
     ${mapHtml}

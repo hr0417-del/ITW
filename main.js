@@ -833,12 +833,6 @@ function openPropertyOverlay(slug) {
           </svg>
           Enquire via WhatsApp
         </button>
-        <a href="./properties/${slug}/" class="prop-direct-page-btn" title="Open dedicated sanctuary page">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
-            <path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/>
-          </svg>
-          Dedicated Page
-        </a>
       </div>
     </div>
   `;
@@ -927,6 +921,23 @@ propertyOverlay.addEventListener('click', (e) => {
   if (e.target === propertyOverlay) {
     closePropertyOverlay();
   }
+});
+
+// Region Filter Tabs on Homepage Featured Stays
+document.querySelectorAll('.region-filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const region = btn.getAttribute('data-region');
+    document.querySelectorAll('.region-filter-btn').forEach(b => {
+      const active = b === btn;
+      b.classList.toggle('active', active);
+      b.setAttribute('aria-selected', String(active));
+    });
+    document.querySelectorAll('#scene-featured .property-card').forEach(card => {
+      const slug = card.getAttribute('data-slug');
+      const propDest = propertiesDb[slug]?.dest || '';
+      card.classList.toggle('hidden', region !== 'all' && propDest !== region);
+    });
+  });
 });
 
 // Bind Featured Property Cards (Left-click opens instant drawer; Cmd/Ctrl/Shift/Middle click allows standard new-tab navigation)

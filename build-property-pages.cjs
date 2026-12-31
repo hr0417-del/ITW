@@ -248,6 +248,11 @@ async function generate() {
     <section class="prop-intro-section">
       <p class="prop-tagline-quote">"${data.quote}"</p>
       <p class="prop-description-body">${data.about}</p>
+      <div class="prop-logistics-strip">
+        <span>${data.loc}, ${data.dest}</span>
+        ${data.travel?.vehicleAdvisory ? `<span>&bull; ${data.travel.vehicleAdvisory}</span>` : ''}
+        <span>&bull; ${data.travel?.permitRequired ? 'Permit Required (ILP / PAP)' : 'No Permit Required'}</span>
+      </div>
     </section>
 
     ${pillarsSectionHtml}
